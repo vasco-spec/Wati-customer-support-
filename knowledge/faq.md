@@ -78,6 +78,9 @@ Two different cases, so first ask which one the customer means:
 ### "Adicionei um motorista novo e não aparece" / "new driver not showing"
 **Answer:** if the driver isn't there, either they **didn't work last week**, or the **Uber/Bolt data isn't synchronised yet**. If the Uber or Bolt box is yellow, wait and refresh. EN draft: "If the new driver is not showing, it means he didn't work last week, or the Uber/Bolt data is not synchronised yet. You can check it at the top of the page: if the Uber or Bolt box is green ("Ver dados"), the data is already there. If it's yellow, please wait a bit and refresh the page." (confirmed by Vasco, 16 Nov 2026)
 
+### "O Total do motorista aparece 0 €" / "porque é que o total está a zero?"
+Most likely the driver's **debt** absorbs the week's value. Tell the customer to check the **Dívida** and **Dívida Sem. Passada** columns for that driver. **Answer:** "Quando o Total de um motorista aparece a 0 €, normalmente é por causa da dívida. Veja as colunas Dívida e Dívida Sem. Passada desse motorista: o mais provável é que a dívida acumulada absorva o valor da semana e por isso o total fique a zero." (confirmed by Vasco, 30 Nov 2026)
+
 ### "O motorista aparece com dois nomes diferentes" (e.g. in an old Auto vs the drivers list)
 The driver was added **manually** with one name, and the platform (Uber/Bolt) has him under another, so two records appear. **Answer:** "Isto acontece porque o motorista foi adicionado manualmente com um nome diferente do que tem na plataforma. Recomendamos colocar sempre o nome do motorista igual ao da plataforma (Uber/Bolt)." (confirmed by Raffa, 28 Nov 2026)
 
