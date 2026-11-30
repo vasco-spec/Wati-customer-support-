@@ -477,8 +477,11 @@ Send the **driver app link** and say a **salesperson will get in touch** to arra
 ➡️ **Prices (confirmed by Vasco, 24 Nov 2026): all our prices exclude VAT (+23%). Minimum 32 € /month; 2 € per driver per week, plus VAT.** Always add that VAT is deductible, so it is not a cost for the company. For new leads still offer the demo call (Milton). **A customer's current monthly amount: always check the HubSpot deal `amount` (ex-VAT); HubSpot is the ground truth** (confirmed by Vasco, 24 Nov 2026).
 
 ### "Têm viaturas paradas / precisam de motoristas" (driver placement)
-We can advertise the fleet's cars to the drivers in our base (approved template `driver_vehicle_announcement`: make/model, year, zone, rent). **Success fee: 10% of the first rent**, charged once and only if we place a driver (e.g. car at 250 €/week → 25 €). Ask for make and model, year, zone and rent per car (confirmed by Vasco, 24 Nov 2026). How it works: we find drivers interested in the car and **connect them with the fleet owner** (we pass the fleet the interested driver's contact) (confirmed by Vasco, 25 Nov 2026).
+We can advertise the fleet's cars to the drivers in our base (approved template `driver_vehicle_announcement`: make/model, year, zone, rent). **Success fee: 15% of the first weekly rent payment**, charged once and only if we place a driver (e.g. car at 250 €/week → 37,50 €) (was 10%; 15% confirmed by Vasco, 30 Nov 2026). Ask for make and model, year, zone and rent per car (confirmed by Vasco, 24 Nov 2026). How it works: we find drivers interested in the car and **connect them with the fleet owner** (we pass the fleet the interested driver's contact) (confirmed by Vasco, 25 Nov 2026).
 **Answer:** "Podemos marcar uma chamada rápida de demonstração para lhe mostrar a plataforma e explicar os preços. Que horário lhe dá jeito?"
+
+**Once the fleet has the driver's contact**, questions about the driver (is he a good driver, experience, which car he wants, availability) → don't check with the team, just tell them to talk to the driver directly (confirmed by Vasco, 30 Nov 2026).
+**Answer:** "Sobre a experiência do motorista e a viatura que pretende, o melhor é falar diretamente com ele. Assim fica a conhecê-lo e combinam tudo."
 
 ### "Têm app para iOS/Android?" (fleet back office)
 **Answer:** "Não temos app, mas a nossa plataforma funciona no browser do telemóvel."
