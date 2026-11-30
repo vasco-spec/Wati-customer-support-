@@ -37,7 +37,7 @@ Anything outside these rules still needs approval.
 - **"Assigned" is not "handled".** If the customer wrote last and no person has replied (bot auto-replies don't count), the conversation is pending, whoever it's assigned to. Read the **full** message, then suggest a reply or escalation every time.
 - **Product questions about vehicle management** go to Raffa: feature suggestions in **#devs**, support questions in **#cs**.
 - **Before pinging anyone** (including when the user says "ping X"): first read #cs, both new channel messages and replies in the related threads, since our last message about that case. Check whether that person (or anyone) has already replied or solved it. If they have, don't ping; tell the user what they said instead.
-- **Never ping anyone for password/credential issues** (wrong platform passwords, logins, verification codes). Bring them to the user (Vasco) in the session instead; he handles them.
+- **Never ping anyone for password/credential issues** (wrong platform passwords, logins, verification codes). Bring them to the user (Vasco) in the session instead; he handles them. This includes a customer sending a verification code unprompted: it's for Vasco, not Raffa (re-confirmed by Vasco, 30 Nov 2026).
 - **Only ping the team when it's needed:** if the answer is in the knowledge base or in a Wati quick reply, just answer the customer. Ping someone only for questions or requests Claude can't solve (bugs, account changes, decisions, missing information).
 - **When the team answers a case, relay it to the customer straight away** (in "we" form, no names, no promises they didn't make). Don't wait for another approval: the team's answer is the approval (Vasco, 16 Nov 2026).
 - **Don't write over the team:** if Vasco or another team member wrote in the customer chat in the **last 5 minutes**, don't send anything there; report it instead. After 5 minutes, relay as usual (Vasco, 25 Nov 2026).
@@ -46,7 +46,7 @@ Anything outside these rules still needs approval.
 - **Jira tickets:** when creating a Jira ticket for someone, **don't announce it in #cs**. #cs is only for customer support (Raffa's request, 16 Nov 2026). Only post in #cs about the customer case itself (e.g. the customer is waiting).
 - **Format of every #cs escalation thread** (Vasco, 16 Nov 2026): tag the person, include the Jira ticket link **only for bugs/technical fixes** (create it in SCRUM, assigned to them; simple questions need no ticket), then:
   - **Wati Chat:** link to the Wati conversation: `https://eu.wati.io/1111622/teamInbox/<conversation id>` (the id is the conversation id from the API)
-  - **Cliente:** company name
+  - **Cliente:** `Contact name (Deal name)`, e.g. "Ana Silva (Empresa X Lda)". Look up the deal/company in HubSpot first (Vasco, 30 Nov 2026)
   - **Descrição:** one line, about 10–15 words, essentials only (driver/plate, the amount, what we need). No background or what we told the customer unless essential (Vasco, 16 Nov 2026). Example: "Caução Gurpreet: lançamento manual 270,60€ que o cliente não reconhece. Ver histórico e reverter."
   - Follow-ups in the thread: one short line too.
 
