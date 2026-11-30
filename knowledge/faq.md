@@ -41,6 +41,9 @@ Each source (Bolt, Uber, Prio, Prio Electric, Via Verde…) has a box. **Green "
 In **Plataformas**, these platforms show "Upload manual" with an upload button and "Atualizado até <date>".
 **Answer (team's standard text):** "Caso a plataforma em causa não tenha integração automática, pode adicionar o ficheiro Excel/CSV que extrair do portal dessa mesma plataforma. No separador Plataformas, no cartão da plataforma, clique no botão de upload. Este vídeo explica bem: https://www.loom.com/share/385bcbc064be4d2c8f319fed7ab17c62" (confirmed by Vasco, 16 Nov 2026)
 
+### "Conseguimos incorporar os carregamentos da app Tesla?"
+No: Tesla does not allow syncing through its app. There's a Wati quick reply with a video for this; use it (Vasco answered with it, 30 Nov 2026). **Answer:** "A Tesla não permite sincronização através da app." + the quick-reply video.
+
 ### "Não encontro a POP na lista de plataformas" / "Quando vamos ter integração da POP?"
 POP is supported. In Plataformas (https://galgosheets-backoffice-v2.netlify.app/platforms), top right, "Adicionar Plataformas". If POP isn't in the list, ask them to **refresh the page** (about 20 customers have already added it). (Confirmed by Vasco, 17 Nov 2026.)
 
