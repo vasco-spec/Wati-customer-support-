@@ -88,6 +88,10 @@ Two different cases, so first ask which one the customer means:
 ### "Esta dívida acumulada não está certa" / "o motorista não devia ter esta dívida"
 Check the driver with `ver_dividas_motorista`: Dívida Acumulada = debt carried from past weeks + this week's negative total. Explain the breakdown. If the customer says a carried debt from a past week shouldn't be there, **they delete it manually in the Mapa de Dívidas, in the week where it was registered**; it then disappears from the accumulated debt. Send the debt video https://www.loom.com/share/4b80573326ea4fc89eb6e134a4862d6f (confirmed by Vasco, 30 Nov 2026).
 
+### "O motorista quer que lhe devolva o IVA que lhe foi retido"
+No. The IVA is owed by the **company** to the State (Finanças); that's why it is always deducted from the drivers. The fleet doesn't have to give it back to the driver (confirmed by Sandra/accounting, 30 Nov 2026).
+**Answer:** "O IVA é a empresa que tem de o pagar ao Estado, e é por isso que esse valor é sempre retirado aos motoristas. O IVA retido não é um valor que tenha de devolver ao motorista."
+
 ### "Este motorista não paga IVA" / Total lower than expected by exactly the Uber/Bolt IVA
 The IVA deducted from Uber and Bolt is controlled per driver by the customer, not by us: **Veículos e Cartões → column "IVA Plataformas"**. If the driver doesn't pay VAT, the customer sets it to **0%** and recalculates. If a customer's own sum differs from the Total by exactly the "Uber IVA"/"Bolt IVA" values, this is the reason (confirmed by Vasco, 30 Nov 2026).
 **Answer:** "Nesse caso, basta ir a Veículos e Cartões e, na linha desse motorista, pôr 0% na coluna IVA Plataformas. Assim deixa de ser descontado o IVA da Uber e da Bolt. Depois volte a calcular os pagamentos."
