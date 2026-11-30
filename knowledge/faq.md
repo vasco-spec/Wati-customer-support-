@@ -78,6 +78,9 @@ Two different cases, so first ask which one the customer means:
 ### "Adicionei um motorista novo e não aparece" / "new driver not showing"
 **Answer:** if the driver isn't there, either they **didn't work last week**, or the **Uber/Bolt data isn't synchronised yet**. If the Uber or Bolt box is yellow, wait and refresh. EN draft: "If the new driver is not showing, it means he didn't work last week, or the Uber/Bolt data is not synchronised yet. You can check it at the top of the page: if the Uber or Bolt box is green ("Ver dados"), the data is already there. If it's yellow, please wait a bit and refresh the page." (confirmed by Vasco, 16 Nov 2026)
 
+### "Esta dívida acumulada não está certa" / "o motorista não devia ter esta dívida"
+Check the driver with `ver_dividas_motorista`: Dívida Acumulada = debt carried from past weeks + this week's negative total. Explain the breakdown. If the customer says a carried debt from a past week shouldn't be there, **they delete it manually in the Mapa de Dívidas, in the week where it was registered**; it then disappears from the accumulated debt. Send the debt video https://www.loom.com/share/4b80573326ea4fc89eb6e134a4862d6f (confirmed by Vasco, 30 Nov 2026).
+
 ### "O Total do motorista aparece 0 €" / "porque é que o total está a zero?"
 Most likely the driver's **debt** absorbs the week's value. Tell the customer to check the **Dívida** and **Dívida Sem. Passada** columns for that driver, and give the breakdown from `ver_dividas_motorista`.
 
