@@ -536,3 +536,7 @@ No. With the odometer total, they'd have to enter every week both last week's an
 
 ### "Fiz uma cobrança por débito direto (GoCardless). Como retiro o dinheiro?"
 The payout is automatic to the bank account they registered; there's no "withdraw" option. It can take **up to 3 days**. In the **Payments** tab: **Confirmed** = the customer was charged; **Paid out** = the money was transferred to their account. **Answer:** "O dinheiro pode demorar até 3 dias a chegar à sua conta, a transferência é automática. Pode ver o estado de cada cobrança no separador Pagamentos: quando aparece "Confirmado" o cliente já foi cobrado, e quando aparece "Pago" (paid out) o valor já foi transferido para a sua conta." (confirmed by Vasco, 26 Nov 2026)
+
+### "Pagamentos em lote falharam: Revolut 'Request rate limit has been reached'" / "Há limite de transferências por lote?"
+Revolut allows **60 transfers per minute** (it used to be 180; lowered by Revolut's API Console changes). Batches above 60 fail for the rest with that error. Wait a minute and resend only the failed ones; check in Revolut that no driver got two transfers (confirmed by Raffa, 30 Nov 2026).
+**Answer:** "A Revolut permite no máximo 60 transferências por minuto. Se o lote tiver mais de 60 pagamentos, os restantes falham com esse erro. Basta esperar um minuto e reenviar só os que falharam."
