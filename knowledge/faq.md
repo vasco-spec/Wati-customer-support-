@@ -85,6 +85,10 @@ Two different cases, so first ask which one the customer means:
 ### "Esta dívida acumulada não está certa" / "o motorista não devia ter esta dívida"
 Check the driver with `ver_dividas_motorista`: Dívida Acumulada = debt carried from past weeks + this week's negative total. Explain the breakdown. If the customer says a carried debt from a past week shouldn't be there, **they delete it manually in the Mapa de Dívidas, in the week where it was registered**; it then disappears from the accumulated debt. Send the debt video https://www.loom.com/share/4b80573326ea4fc89eb6e134a4862d6f (confirmed by Vasco, 30 Nov 2026).
 
+### "Este motorista não paga IVA" / Total lower than expected by exactly the Uber/Bolt IVA
+The IVA deducted from Uber and Bolt is controlled per driver by the customer, not by us: **Veículos e Cartões → column "IVA Plataformas"**. If the driver doesn't pay VAT, the customer sets it to **0%** and recalculates. If a customer's own sum differs from the Total by exactly the "Uber IVA"/"Bolt IVA" values, this is the reason (confirmed by Vasco, 30 Nov 2026).
+**Answer:** "Nesse caso, basta ir a Veículos e Cartões e, na linha desse motorista, pôr 0% na coluna IVA Plataformas. Assim deixa de ser descontado o IVA da Uber e da Bolt. Depois volte a calcular os pagamentos."
+
 ### "O Total do motorista aparece 0 €" / "porque é que o total está a zero?"
 Most likely the driver's **debt** absorbs the week's value. Tell the customer to check the **Dívida** and **Dívida Sem. Passada** columns for that driver, and give the breakdown from `ver_dividas_motorista`.
 
