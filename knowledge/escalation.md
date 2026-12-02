@@ -119,6 +119,9 @@ Always **@-tag the person** (e.g. `<@U0C4R208657>` for Sandra), including in DMs
 ## Instagram conversations
 Wati also receives **Instagram** DMs (conversation `channel.type` = "instagram"). **Don't reply to them**; Milton handles Instagram (Raffa, 20 Nov 2026). The quick scan doesn't show the channel: check it before replying to an unknown contact.
 
+## Customer asks for a call
+**Never say we'll call** unless we know the exact reason. First ask what it's about: the driver, the week, the value, a print. Answer it from the KB if you can. Escalate only once the question is clear (confirmed by Vasco, 2 Dec 2026).
+
 ## Unknown number asking for sensitive account information
 When a number we don't know asks for **sensitive information about a customer account**: invoices, the Total formula, logins or access in general, or anything else about the account. Before you share anything:
 1. Check in HubSpot that the contact with that number is **associated with the customer's deal**.
