@@ -69,6 +69,10 @@ Yes, we can send it, but we charge the cost of the extra WhatsApp messages: only
 ### "Removo um motorista e ele volta a aparecer"
 If a driver keeps coming back after being removed, it's because **he still has earnings that week**. Even if he didn't work, **any adjustment** that week (Uber/Bolt) stops the system from deleting him. Once he has no more transactions, he can be removed. (Vasco, 16 Nov 2026)
 
+### "Há algum relatório com o valor bruto da Uber por motorista?"
+Yes. The **Uber "Ganhos dos motoristas" report** (downloaded in Uber itself) has the gross and every other value itemised. The week can also be downloaded from our back office in Cálculo, but Uber's report is the best one for the full breakdown (confirmed by Raffa, 2 Dec 2026).
+**Answer:** "Sim: na própria Uber, o relatório de Ganhos dos motoristas tem o valor bruto e os restantes valores discriminados. Também pode descarregar a semana no nosso backoffice, no Cálculo dos pagamentos, mas para ver todos os valores discriminados o melhor é descarregar o relatório diretamente na Uber."
+
 ### "O IVA da Uber não bate com 6% do bruto" (fleet uses "IVA indicado pelas plataformas")
 With **"IVA indicado pelas plataformas"**, the VAT is the **real VAT the fleet has to pay**, so it's correct; it's roughly the gross minus tips and tolls. It won't match a simple 6%. Most fleets **don't** choose this option: drivers don't understand VAT, the fleet can't explain it, and drivers think they're being cheated. So most fleets calculate it **on the net (Ganhos Líquidos)** or **on gross minus tips and tolls**. Send the explanation (2 short messages) plus the screenshot `knowledge/images/iva-6-plataformas-opcoes.png` (confirmed by Vasco, 17 Nov 2026).
 
