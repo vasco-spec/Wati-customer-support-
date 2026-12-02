@@ -119,6 +119,13 @@ Always **@-tag the person** (e.g. `<@U0C4R208657>` for Sandra), including in DMs
 ## Instagram conversations
 Wati also receives **Instagram** DMs (conversation `channel.type` = "instagram"). **Don't reply to them**; Milton handles Instagram (Raffa, 20 Nov 2026). The quick scan doesn't show the channel: check it before replying to an unknown contact.
 
+## Unknown number asking for sensitive account information
+When a number we don't know asks for **sensitive information about a customer account**: invoices, the Total formula, logins or access in general, or anything else about the account. Before you share anything:
+1. Check in HubSpot that the contact with that number is **associated with the customer's deal**.
+2. If it isn't, **don't send anything yet**. Send a WhatsApp to the deal's contact whose buying role is **Legal and compliance** (`hs_buying_role` = `LEGAL_AND_COMPLIANCE`). Give the new person's name and number, and ask whether we can share the information with them. Use the `mensagem_branco` template if their 24h window is closed.
+3. Send the information only after that contact says yes. Tell the requester we're confirming with the account holder.
+(confirmed by Vasco, 2 Dec 2026)
+
 ## Always escalate (never resolve alone)
 
 - Anything that requires **logging in to a customer's platform** or entering a verification code.
