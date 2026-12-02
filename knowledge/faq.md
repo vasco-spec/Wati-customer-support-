@@ -162,6 +162,10 @@ Via Verde data is synchronised from Via Verde: **as long as a plate is present i
 Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to the team; send this answer (confirmed by Vasco, 16 Nov 2026).
 **Answer:** "Quando um motorista aparece em 2 linhas, é porque o sistema não conseguiu juntar o ID da Uber e da Bolt (o motorista tem nomes diferentes nas 2 plataformas). Este vídeo explica como juntar os dois: https://www.loom.com/share/9f072c9f6b514d5f846a67abf782529c"
 
+### "Posso inativar um motorista em vez de o excluir?"
+**No.** Drivers can't be deactivated, only deleted. Deleting is safe: if the driver has earnings again, the system adds them back automatically (confirmed by Vasco, 2 Dec 2026).
+**Answer:** "Não existe a opção de inativar: só de excluir. Pode excluir o motorista à vontade: se ele voltar a ter ganhos, o sistema volta a adicioná-lo automaticamente."
+
 ### "Como excluo/apago um motorista que já não trabalha comigo?"
 **Answer:** "Basta excluir da lista de motoristas. Este vídeo explica bem: https://www.loom.com/share/2e77d84c328f4edd914f1965217a3188" (new video, Vasco 18 Nov 2026; the old one e3b1a53e… shows a 3-dots menu that no longer exists)
 
