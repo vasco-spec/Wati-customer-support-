@@ -266,6 +266,10 @@ There's no export button yet. For now, print the page from the browser and save 
 ### "Como funcionam as cauções?" / "abater caução"
 **Answer:** "Este vídeo explica bem: https://www.loom.com/share/d7435feb0a994958a320900e37d80f6a (e para abater/alterar: https://www.loom.com/share/6b64dd7dfdea4e3da3a0a203c9e2e6d3)"
 
+### "Devolvi a caução mas o motorista continua comigo: como fica a 0?"
+In the **Mapa de Cauções**, click the driver's caução and then **"Abater caução"**. Send the manual caução video (confirmed by Vasco, 2 Dec 2026).
+**Answer:** "Para registar a devolução da caução e ela ficar a 0: vá ao Mapa de Cauções, clique na caução desse motorista e depois em \"Abater caução\". Este vídeo mostra como gerir as cauções manualmente: https://www.loom.com/share/6b64dd7dfdea4e3da3a0a203c9e2e6d3"
+
 ### "Porque é que a caução acumulada deste motorista está com este valor?"
 Open the **Mapa de Cauções** and click on the driver: it shows each movement, including values **added manually** (e.g. a manual 270,60€ that pushed the total above the maximum). Answer: "Para ver o que se passa com as cauções basta entrar no Mapa de Cauções e carregar em cima do motorista." (confirmed by Vasco, 16 Nov 2026)
 
