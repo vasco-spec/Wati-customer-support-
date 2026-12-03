@@ -493,6 +493,10 @@ Send the **driver app link** and say a **salesperson will get in touch** to arra
 ### "Qual o preço? Têm período de teste?"
 ➡️ **Prices (confirmed by Vasco, 24 Nov 2026): all our prices exclude VAT (+23%). Minimum 32 € /month; 2 € per driver per week, plus VAT.** Always add that VAT is deductible, so it is not a cost for the company. For new leads still offer the demo call (Milton). **A customer's current monthly amount: always check the HubSpot deal `amount` (ex-VAT); HubSpot is the ground truth** (confirmed by Vasco, 24 Nov 2026).
 
+### "Quanto custa o apoio à inscrição no IMT (licença de operador TVDE) e nas apps?"
+➡️ **220 € + IVA** (confirmed by Vasco, 3 Dec 2026). Same VAT rule as above.
+**Answer:** "O serviço de apoio à inscrição no IMT e nas apps custa 220 € + IVA. O IVA é dedutível, por isso não é um custo para a empresa. Se quiser avançar, diga-nos e explicamos os próximos passos."
+
 ### "Têm viaturas paradas / precisam de motoristas" (driver placement)
 We can advertise the fleet's cars to the drivers in our base (approved template `driver_vehicle_announcement`: make/model, year, zone, rent). **Success fee: 15% of the first weekly rent payment**, charged once and only if we place a driver (e.g. car at 250 €/week → 37,50 €) (was 10%; 15% confirmed by Vasco, 30 Nov 2026). Ask for make and model, year, zone and rent per car (confirmed by Vasco, 24 Nov 2026). How it works: we find drivers interested in the car and **connect them with the fleet owner** (we pass the fleet the interested driver's contact) (confirmed by Vasco, 25 Nov 2026).
 **Answer:** "Podemos marcar uma chamada rápida de demonstração para lhe mostrar a plataforma e explicar os preços. Que horário lhe dá jeito?"
