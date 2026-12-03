@@ -300,6 +300,10 @@ Open the **Mapa de Cauções** and click on the driver: it shows each movement, 
 Two places: (1) **Mapa de Cauções**: delete the caução value registered in the **previous week**; (2) **Veículos e Cartões**: clear the driver's **Caução Semanal** and **Caução Total** columns (confirmed by Vasco, 23 Nov 2026).
 **Answer:** "Para cancelar a caução desse motorista: 1. No Mapa de Cauções, apague o valor da caução registado na semana anterior. 2. Em Veículos e Cartões, apague os valores das colunas Caução Semanal e Caução Total desse motorista."
 
+### "Como devolvo parte da caução a um motorista só na próxima semana?" (e.g. return 30 €)
+In the **Mapa de Cauções**. A future week can only be used once it exists: wait until **Monday** to register it in the new week. Before that, the most they can do is register a **caução deduction (abate de caução)** in the latest existing week (confirmed by Vasco, 3 Dec 2026).
+**Answer:** "Isso faz-se no Mapa de Cauções. Para ficar na próxima semana, tem de esperar por segunda-feira para o registar. Por agora, o máximo que pode fazer é registar um abate de caução na semana de <última semana>."
+
 ### "Como ponho uma caução faseada (ex: 50€/semana) num motorista novo?"
 - **Usual way (lead with this):** go to the **Mapa de Cauções** and register the deposit in the column of the **week being paid** (e.g. "09/11" when paying on 16/11). It becomes available from the following week.
 - **Second option:** if the driver was added through **"Registar auto"**, the deposit can also be set up there.
