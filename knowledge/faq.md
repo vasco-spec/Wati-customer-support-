@@ -63,6 +63,10 @@ POP amounts can include **cancellation fees** for trips that didn't happen. Exam
 ### "A POP (ou outra plataforma) indica que ainda não está sincronizada"
 If the fleet had **no trips** on that platform that week, it's normal for it to show as not synchronised. **Answer:** "Teve viagens na POP esta semana? Se não teve, é normal aparecer como não sincronizada." (Vasco, 16 Nov 2026)
 
+### "Posso ter 2 ou 3 escalões de comissão para um motorista?" (tiers, conditional rules)
+➡️ **Yes.** We allow rules for **every column**: tiers (escalões), conditions, anything. The customer just asks and **we configure it** (confirmed by Vasco, 3 Dec 2026). Ask for the details (thresholds, percentages, which drivers), then pass them to the team.
+**Answer:** "Sim, é possível. Podemos configurar regras para qualquer coluna: escalões, condições, o que precisar. Basta dizer-nos como quer os escalões (por exemplo, a partir de que valores muda a percentagem) e nós configuramos."
+
 ### "Um motorista fez parte da semana a slot e parte a comissão (carros diferentes)"
 Ask whether it will happen often. If not: do it **manually this week**, and from next week keep that driver on **only one** model (commission or slot). Draft: "Isto é algo que vai acontecer com frequência? Se não, esta semana pode fazer manualmente e, a partir da próxima semana, mantenha para esse motorista só comissão ou só slot." (confirmed by Vasco, 16 Nov 2026)
 
