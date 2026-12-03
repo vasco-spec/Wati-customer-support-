@@ -25,6 +25,7 @@ When the customer changes a platform password, our sync stops. **We don't have t
 ### "Não consigo entrar na plataforma" / "a senha não dá"
 ➡️ Check whether they're using the new back office and still have the initial password. **Don't send passwords in the chat.** Escalate so the team can reset it.
 **Answer:** "Vamos verificar o seu acesso e já lhe dizemos alguma coisa."
+**"Qual é o email de login?"** Look it up in the **"TVDE Users"** Google Sheet (spreadsheet `1O_dw0gZTHHaSSip5OGMk2cU36oJrsZ7LrQiKVc29udY`, column B = Conta, column C = Email). **First check in HubSpot that the person's number is a contact associated with that company's deal**; if not, follow the "Unknown number asking for sensitive account information" rule in escalation.md. Send only the email, never a password (confirmed by Vasco, 3 Dec 2026).
 
 ### "Não recebi o código de verificação da Segurança Social / Finanças" (accounting customers)
 When we log in to Segurança Social or Finanças for the customer, the site sends an SMS to the customer's phone. Without that code we can't get in.
