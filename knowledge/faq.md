@@ -560,5 +560,6 @@ Revolut allows **60 transfers per minute** (it used to be 180; lowered by Revolu
 
 ### "Com as novas regras do TVDE, como incluo na plataforma um carro que não é da frota / de um amigo?" (comodato)
 Not a GalgoSheets question: it's about the TVDE rules. Under the new rules, **comodato is only allowed if the car's owner is the driver**. In practice many fleets haven't stopped, but we don't know whether the police are actually checking (confirmed by Vasco, 3 Dec 2026). Don't give legal advice beyond this.
+If they ask "is there any way to do it?": "Não sabemos exatamente o que as outras frotas estão a fazer, mas passa pelo aluguer de longa duração." (confirmed by Vasco, 3 Dec 2026)
 **Answer:** "Segundo as novas regras do TVDE, o comodato só é permitido se o dono do carro for o próprio condutor. Na prática, vemos que muitos frotistas não pararam a atividade, mas não sabemos se têm estado a ser fiscalizados pela polícia."
 If they then want to add the car to GalgoSheets: add-vehicle loom https://www.loom.com/share/bd24c356c17b4e63860fa57473770257 + assign in Veículos e Cartões https://www.loom.com/share/fd77078c522543f694d4611fb301c0f8
