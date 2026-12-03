@@ -166,6 +166,7 @@ Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to 
 **No.** Drivers can't be deactivated, only deleted. Deleting is safe: if the driver has earnings again, the system adds them back automatically (confirmed by Vasco, 2 Dec 2026).
 **Answer:** "Não existe a opção de inativar: só de excluir. Pode excluir o motorista à vontade: se ele voltar a ter ganhos, o sistema volta a adicioná-lo automaticamente."
 **Debts, cauções, parcelamentos aren't lost:** when the driver comes back with earnings, all their debts, cauções and installments come back too (confirmed by Raffa, 2 Dec 2026). Answer: "Quando o motorista volta a aparecer com faturação, todos os dados de dívidas, cauções e parcelamentos voltam. Por isso pode excluí-lo sem perder essa informação."
+**Want to keep tracking a deleted driver's debt?** No need to wait for them to come back: after deleting, the debts etc. are still visible, e.g. the Mapa de Dívidas has a filter for inactive drivers (confirmed by Raffa, 3 Dec 2026). Answer: "Mesmo depois de excluir o motorista, continua a conseguir acompanhar as dívidas dele. No Mapa de Dívidas, por exemplo, há um filtro para motoristas inativos. Assim ele deixa de aparecer nos ativos e não atrapalha o fecho."
 
 ### "Como excluo/apago um motorista que já não trabalha comigo?"
 **Answer:** "Basta excluir da lista de motoristas. Este vídeo explica bem: https://www.loom.com/share/2e77d84c328f4edd914f1965217a3188" (new video, Vasco 18 Nov 2026; the old one e3b1a53e… shows a 3-dots menu that no longer exists)
