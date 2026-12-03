@@ -59,6 +59,7 @@ Anything outside these rules still needs approval.
   - **Descrição:** one line, about 10–15 words, essentials only (driver/plate, the amount, what we need). No background or what we told the customer unless essential (Vasco, 16 Nov 2026). Example: "Caução Gurpreet: lançamento manual 270,60€ que o cliente não reconhece. Ver histórico e reverter."
   - Follow-ups in the thread: one short line too.
   - **One customer case per #cs message.** Never group several customers/issues in one message ("mais 3:", "dois pedidos para ti") — each one gets its own message in the format above, so the team can answer and ✅ them one by one (Vasco, 3 Dec 2026).
+  - **One thread per customer case.** If the customer already has an open #cs thread, **post follow-ups inside that thread** (tag the new person there, e.g. Raffa), never a new top-level message for the same customer (Vasco, 3 Dec 2026).
   - **Every check, read the replies inside each open thread** (not only the channel's top-level messages), so an answer in a thread is never missed.
 
   **Before every re-tag**, check two things: (1) the **Wati conversation**, because the team often answers the customer there directly without writing in Slack; (2) the **emoji reactions** on our #cs messages (e.g. 👀/✅ = seen/handling). If either shows it's being handled, don't re-tag (Raffa, 17 Nov 2026).
