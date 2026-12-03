@@ -554,3 +554,8 @@ The payout is automatic to the bank account they registered; there's no "withdra
 ### "Pagamentos em lote falharam: Revolut 'Request rate limit has been reached'" / "Há limite de transferências por lote?"
 Revolut allows **60 transfers per minute** (it used to be 180; lowered by Revolut's API Console changes). Batches above 60 fail for the rest with that error. Wait a minute and resend only the failed ones; check in Revolut that no driver got two transfers (confirmed by Raffa, 30 Nov 2026).
 **Answer:** "A Revolut permite no máximo 60 transferências por minuto. Se o lote tiver mais de 60 pagamentos, os restantes falham com esse erro. Basta esperar um minuto e reenviar só os que falharam."
+
+### "Com as novas regras do TVDE, como incluo na plataforma um carro que não é da frota / de um amigo?" (comodato)
+Not a GalgoSheets question: it's about the TVDE rules. Under the new rules, **comodato is only allowed if the car's owner is the driver**. In practice many fleets haven't stopped, but we don't know whether the police are actually checking (confirmed by Vasco, 3 Dec 2026). Don't give legal advice beyond this.
+**Answer:** "Segundo as novas regras do TVDE, o comodato só é permitido se o dono do carro for o próprio condutor. Na prática, vemos que muitos frotistas não pararam a atividade, mas não sabemos se têm estado a ser fiscalizados pela polícia."
+If they then want to add the car to GalgoSheets: add-vehicle loom https://www.loom.com/share/bd24c356c17b4e63860fa57473770257 + assign in Veículos e Cartões https://www.loom.com/share/fd77078c522543f694d4611fb301c0f8
