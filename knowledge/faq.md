@@ -142,6 +142,10 @@ Yes. Vehicles are **added automatically** when they appear in Via Verde **and th
 The car has had **no Via Verde charges** yet, so it wasn't added automatically. The customer can add it manually: in the **Matrículas** column, open the driver's plate dropdown and click **"+ Criar matrícula"**. (Confirmed by Vasco, 19 Nov 2026.)
 **Answer (EN):** "The cars that are not showing are the ones with no Via Verde charges yet. Cars are added automatically when there are Via Verde charges on that plate." + "You can also add them manually: in the plates (Matrículas) column, open the dropdown for the driver and click \"+ Criar matrícula\"."
 
+### "Posso continuar a usar a planilha antiga da GalgoSheets?"
+➡️ **Yes, no problem.** But always ask what they use it for: it shows what's missing in the new system, and it's a great opportunity to ask for feedback (confirmed by Vasco, 3 Dec 2026). **General rule: whenever a customer works around the system, ask what they need.**
+**Answer:** "Sim, pode continuar a usá-la, não há problema nenhum. Que informações costuma registar lá? Assim percebemos o que lhe faz falta no sistema novo e podemos melhorá-lo."
+
 ### "Troquei a matrícula mas a Via Verde continua a mostrar a matrícula antiga"
 Via Verde data is synchronised from Via Verde: **as long as a plate is present in the customer's Via Verde account, we keep importing it**. Ask what they mean by "changing" the plate and for an example (old plate, new plate, driver) (confirmed by Vasco, 23 Nov 2026). **Once a plate is added it stays in the list for good; that doesn't mean there are charges on it.** Answer: "Depois de uma matrícula ser adicionada, ela fica sempre na lista. Isso não quer dizer que haja cobranças nessas matrículas."
 **Answer:** "Os dados da Via Verde são sincronizados diretamente da Via Verde: enquanto uma matrícula estiver presente na sua conta Via Verde, nós continuamos a importá-la. O que quer dizer exatamente com trocar a matrícula? Pode dar-nos um exemplo (a matrícula antiga, a nova e o motorista)?"
