@@ -133,6 +133,7 @@ When a number we don't know asks for **sensitive information about a customer ac
    **Send it to the phone number registered on that HubSpot contact**, never to a Wati chat picked by name. Identify people by phone number first; the name is only a secondary check (Vasco, 3 Dec 2026).
 3. Send the information only after that contact says yes. Tell the requester we're confirming with the account holder.
    **The yes must be written and must confirm the phone number**, not just the name (names are not unique). E.g. "Sim, o +351 9xx xxx xxx pode ter acesso". If they only confirm the name, ask them to confirm the number (Vasco, 3 Dec 2026).
+   **Always strict:** a bare "sim" or "ok" is not enough, even when our question already named the number. Ask them to confirm the number explicitly, e.g. "Obrigado! Só para ficar registado: confirma que o número +351 9xx xxx xxx pode ter acesso aos dados da <empresa>?" (confirmed by Vasco, 3 Dec 2026).
 (confirmed by Vasco, 2 Dec 2026)
 
 ## Always escalate (never resolve alone)
