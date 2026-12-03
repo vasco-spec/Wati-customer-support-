@@ -130,6 +130,7 @@ Wati also receives **Instagram** DMs (conversation `channel.type` = "instagram")
 When a number we don't know asks for **sensitive information about a customer account**: invoices, the Total formula, logins or access in general, or anything else about the account. Before you share anything:
 1. Check in HubSpot that the contact with that number is **associated with the customer's deal**.
 2. If it isn't, **don't send anything yet**. Send a WhatsApp to the deal's contact whose buying role is **Legal and compliance** (`hs_buying_role` = `LEGAL_AND_COMPLIANCE`). Give the new person's name and number, and ask whether we can share the information with them. Use the `mensagem_branco` template if their 24h window is closed.
+   **Send it to the phone number registered on that HubSpot contact**, never to a Wati chat picked by name. Identify people by phone number first; the name is only a secondary check (Vasco, 3 Dec 2026).
 3. Send the information only after that contact says yes. Tell the requester we're confirming with the account holder.
    **The yes must be written and must confirm the phone number**, not just the name (names are not unique). E.g. "Sim, o +351 9xx xxx xxx pode ter acesso". If they only confirm the name, ask them to confirm the number (Vasco, 3 Dec 2026).
 (confirmed by Vasco, 2 Dec 2026)
