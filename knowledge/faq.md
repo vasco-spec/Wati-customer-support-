@@ -149,6 +149,7 @@ The car has had **no Via Verde charges** yet, so it wasn't added automatically. 
 ### "Posso continuar a usar a planilha antiga da GalgoSheets?"
 ➡️ **Yes, no problem.** But always ask what they use it for: it shows what's missing in the new system, and it's a great opportunity to ask for feedback (confirmed by Vasco, 3 Dec 2026). **General rule: whenever a customer works around the system, ask what they need.**
 **Answer:** "Sim, pode continuar a usá-la, não há problema nenhum. Que informações costuma registar lá? Assim percebemos o que lhe faz falta no sistema novo e podemos melhorá-lo."
+If they keep vehicle/driver info there, suggest the **Autos simplificados** (everything centralized, much easier; it's a matter of getting used to it) and send the loom https://www.loom.com/share/212a7d23c1314239920b895efe623132 (confirmed by Vasco, 3 Dec 2026).
 
 ### "Troquei a matrícula mas a Via Verde continua a mostrar a matrícula antiga"
 Via Verde data is synchronised from Via Verde: **as long as a plate is present in the customer's Via Verde account, we keep importing it**. Ask what they mean by "changing" the plate and for an example (old plate, new plate, driver) (confirmed by Vasco, 23 Nov 2026). **Once a plate is added it stays in the list for good; that doesn't mean there are charges on it.** Answer: "Depois de uma matrícula ser adicionada, ela fica sempre na lista. Isso não quer dizer que haja cobranças nessas matrículas."
@@ -504,6 +505,7 @@ Send the **driver app link** and say a **salesperson will get in touch** to arra
 ### "Quanto custa a app de Registo de Horas (Time Tracker)?"
 ➡️ **1 € por motorista por mês + IVA** (confirmed by Vasco, 3 Dec 2026). Same VAT rule as above.
 **Answer:** "A app de Registo de Horas custa 1 € por motorista por mês + IVA. O IVA é dedutível, por isso não é um custo para a empresa."
+**Can the fleet owner/operator see the users of the app?** Not yet: the fleet owner has no access for now. The integration with the fleet back office is in progress; ask Raffa for the status/estimate before giving a date (confirmed by Vasco, 3 Dec 2026).
 
 ### "Quanto custa o apoio à inscrição no IMT (licença de operador TVDE) e nas apps?"
 ➡️ **220 € + IVA** (confirmed by Vasco, 3 Dec 2026). Same VAT rule as above.
