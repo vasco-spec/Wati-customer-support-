@@ -304,6 +304,10 @@ Two places: (1) **Mapa de Cauções**: delete the caução value registered in t
 In the **Mapa de Cauções**. A future week can only be used once it exists: wait until **Monday** to register it in the new week. Before that, the most they can do is register a **caução deduction (abate de caução)** in the latest existing week (confirmed by Vasco, 3 Dec 2026).
 **Answer:** "Isso faz-se no Mapa de Cauções. Para ficar na próxima semana, tem de esperar por segunda-feira para o registar. Por agora, o máximo que pode fazer é registar um abate de caução na semana de <última semana>."
 
+### "O motorista vai ver no relatório o abate/devolução da caução ou a dívida que registei à mão?"
+No. **Manual changes in the Mapa de Cauções and the Mapa de Dívidas don't show on the driver's report** (confirmed by Vasco, 4 Dec 2026). Tell the customer to let the driver know directly.
+**Answer:** "As alterações manuais no Mapa de Cauções (e no Mapa de Dívidas) não aparecem no relatório do motorista, por isso convém avisá-lo diretamente."
+
 ### "Como ponho uma caução faseada (ex: 50€/semana) num motorista novo?"
 - **Usual way (lead with this):** go to the **Mapa de Cauções** and register the deposit in the column of the **week being paid** (e.g. "09/11" when paying on 16/11). It becomes available from the following week.
 - **Second option:** if the driver was added through **"Registar auto"**, the deposit can also be set up there.
