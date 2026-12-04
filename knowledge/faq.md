@@ -503,8 +503,8 @@ Send the **driver app link** and say a **salesperson will get in touch** to arra
 **Answer:** "Pode ver como funciona na nossa aplicação: https://galgosheets-drivers.netlify.app — Também podemos fazer uma reunião virtual, pelo Google Meet, para lhe mostrar os serviços. Um dos nossos comerciais vai entrar em contacto consigo."
 
 ### "O meu contabilista não consegue entrar na GalgoSheets" / "como dou acesso ao meu contabilista?"
-The customer invites their own accountant from the app: **Contabilidade tab → "Contabilista" box → "Convidar contabilista"**, then enter the accountant's email. The accountant gets an invitation to see the invoices on that page (confirmed by Vasco, 4 Dec 2026). Don't escalate.
-**Answer:** "Para dar acesso ao seu contabilista, vá ao separador Contabilidade e, no quadro \"Contabilista\", clique em \"Convidar contabilista\" e indique o email dele. Vai receber um convite para aceder às suas faturas nessa página."
+The customer invites their own accountant from the app: **Contabilidade tab → "Contabilista" box → "Convidar contabilista"**, then enter the accountant's email. **The accountant does NOT receive any email** (an invitation email is requested in SCRUM-204; no date): they just log in with the email the customer invited and the password the customer created (confirmed by Vasco, 4 Dec 2026). Don't escalate.
+**Answer:** "Para dar acesso ao seu contabilista, vá ao separador Contabilidade e, no quadro \"Contabilista\", clique em \"Convidar contabilista\" e indique o email dele. Depois, o contabilista entra com esse email e a password que definiu (não recebe nenhum email)."
 
 ### Booking the accountant
 ➡️ Offer a virtual meeting, propose a time, and **escalate to schedule it**. Don't confirm a time on the accountant's behalf.
