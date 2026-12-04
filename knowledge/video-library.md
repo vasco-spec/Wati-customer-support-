@@ -74,3 +74,8 @@ These are the videos the team already sends to customers, collected from WhatsAp
 - https://www.loom.com/share/6dd146838b8d42f982e8578c48d7c48e
 - https://www.loom.com/share/f46f28e4b6dd42cbb25849582b01cd9f
 | Reset the app password (we never handle passwords) | https://www.loom.com/share/cc4433e5285e4efc82728803ad245883 | new |
+
+## Product Videos folder (Drive, public link)
+All product videos are in the Drive folder "Product Videos" (https://drive.google.com/drive/folders/1ry_YI637aipUAsO6pYatAXdLfl73gu1E), with an index sheet (https://docs.google.com/spreadsheets/d/13PCtkbgJkIvj7MyIYJ-I-H5aSTGhaADVTVAr-g2jSZo). Use these when customers ask for videos (confirmed by Vasco, 4 Dec 2026).
+- **Anunciar viaturas (Viaturas > Anúncios > Publicar anúncio → driver sees it on viaturas.galgosheets.com → request reaches the fleet):** https://drive.google.com/file/d/1N8FBK0nqmRvifBCdH-zxyp0MxtwFg03N/view. Send it with a request for feedback.
+- **Registo de Horas (Time Tracker) demo:** https://drive.google.com/file/d/13HIXPApmEaUjLamT1s5gYly2s4nNfVIm/view
