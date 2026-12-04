@@ -518,8 +518,8 @@ The customer invites their own accountant from the app: **Contabilidade tab → 
 ➡️ **Prices (confirmed by Vasco, 24 Nov 2026): all our prices exclude VAT (+23%). Minimum 32 € /month; 2 € per driver per week, plus VAT.** Always add that VAT is deductible, so it is not a cost for the company. For new leads still offer the demo call (Milton). **A customer's current monthly amount: always check the HubSpot deal `amount` (ex-VAT); HubSpot is the ground truth** (confirmed by Vasco, 24 Nov 2026).
 
 ### "Quanto custa a app de Registo de Horas (Time Tracker)?"
-➡️ **1 € por motorista por mês + IVA** (confirmed by Vasco, 3 Dec 2026). Same VAT rule as above.
-**Answer:** "A app de Registo de Horas custa 1 € por motorista por mês + IVA. O IVA é dedutível, por isso não é um custo para a empresa."
+➡️ **1,5 € por motorista por mês + IVA** (confirmed by Vasco, 4 Dec 2026; replaces the 1 € of 3 Dec). Same VAT rule as above.
+**Answer:** "A app de Registo de Horas custa 1,5 € por motorista por mês + IVA. O IVA é dedutível, por isso não é um custo para a empresa."
 **Can the fleet owner/operator see the users of the app?** Not yet: the fleet owner has no access for now. The integration with the fleet back office is in progress; ask Raffa for the status/estimate before giving a date (confirmed by Vasco, 3 Dec 2026). Raffa (3 Dec): back-office access expected **next week**; the fleet owner will see **all drivers associated with the company** who use the app. Give it as an estimate, not a promise.
 
 ### "Quanto custa o apoio à inscrição no IMT (licença de operador TVDE) e nas apps?"
