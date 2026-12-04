@@ -307,7 +307,7 @@ In the **Mapa de Cauções**. A future week can only be used once it exists: wai
 ### "O motorista vai ver no relatório o abate/devolução da caução ou a dívida que registei à mão?"
 No. **Manual changes in the Mapa de Cauções and the Mapa de Dívidas don't show on the driver's report** (confirmed by Vasco, 4 Dec 2026). Tell the customer to let the driver know directly.
 They **are reflected in the driver's total** for that week (e.g. a caução abate), just not shown as a line on the report (confirmed by Vasco, 4 Dec 2026).
-If the customer wants the driver to see it ("dá para colocar nas notas?"): **we can add an "Observações" column** where they write whatever they want for the driver. Offer it and, if they say yes, pass it to the team to add (confirmed by Vasco, 4 Dec 2026).
+If the customer wants the driver to see it ("dá para colocar nas notas?"): **we can add an "Observações" column** where they write whatever they want for the driver. Offer it and, if they say yes, tag Vasco to add it (small configuration changes are always Vasco; confirmed by Vasco, 4 Dec 2026).
 **Answer:** "As alterações manuais no Mapa de Cauções (e no Mapa de Dívidas) não aparecem no relatório do motorista, por isso convém avisá-lo diretamente."
 
 ### "Como ponho uma caução faseada (ex: 50€/semana) num motorista novo?"
