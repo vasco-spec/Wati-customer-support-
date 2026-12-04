@@ -165,7 +165,7 @@ When a number we don't know asks for **sensitive information about a customer ac
 
 ## Looking up a fleet's data (GalgoSheets_Support, read-only)
 - **Find the company:** `procurar_empresa` by legal name or NIF. The Wati company name is often a nickname (e.g. "Uber Novais", "Meyvip"): take `legal_name` / `vat` from the HubSpot deal and search with those.
-- **See the Total formula:** `ver_formulas_total(companyId, semana DD-MM-AAAA)` (week = Monday). Returns the stored expression and a readable version, e.g. `(uber Líquido − uber IVA + bolt Líquido − bolt IVA + pop Líquido − pop IVA) − (Slot)`. Use it to check which columns enter the Total (missing platform, % vs fixed slot, IVA terms) before escalating formula questions to Vasco (confirmed by Vasco, 23 Nov 2026).
+- **See the Total formula:** `ver_formulas_total(companyId, semana DD-MM-AAAA)` (week = Monday). Returns the stored expression and a readable version, e.g. `(uber Líquido − uber IVA + bolt Líquido − bolt IVA + pop Líquido − pop IVA) − (Slot)`. Use it to check which columns enter the Total (missing platform, % vs fixed slot, IVA terms) before escalating formula questions to Vasco (confirmed by Vasco, 23 Nov 2026). **When a customer asks whether a column is already in their formula** ("Já tem a fórmula?"), check `ver_formulas_total` for the latest week and answer yourself, even if the chat is assigned to Vasco (confirmed by Vasco, 4 Dec 2026).
 - Drivers: `procurar_motorista` (name/phone/email) → `estado` ativo/apagado; per-driver week result and report PDF: `ver_resultado_semana`, `ver_relatorio_semanal`.
 - It does **not** show imported platform rows (Uber/Bolt/POP/Prio values) — for those, ask Raffa.
 
