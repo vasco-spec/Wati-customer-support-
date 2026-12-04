@@ -521,6 +521,7 @@ The customer invites their own accountant from the app: **Contabilidade tab → 
 ➡️ **1,5 € por motorista por mês + IVA** (confirmed by Vasco, 4 Dec 2026; replaces the 1 € of 3 Dec). Same VAT rule as above.
 **Answer:** "A app de Registo de Horas custa 1,5 € por motorista por mês + IVA. O IVA é dedutível, por isso não é um custo para a empresa."
 **Android or iOS?** Android only for now; it runs on the driver's phone, no tablet needed (confirmed by Vasco, 4 Dec 2026). Answer: "De momento só está disponível para Android. Corre no telemóvel do motorista."
+**"Fechei o dia e quero voltar a trabalhar mais 1–2 horas"**: closing the day is permanent and can't be reopened. Instead of closing the day, the driver adds a stop/pause (e.g. for dinner) and resumes later (confirmed by Vasco, 4 Dec 2026). Answer: "Em vez de fechar o dia, registe uma pausa (por exemplo, para jantar) e depois retome o turno. Fechar o dia é definitivo: depois de fechado, já não dá para reabrir."
 **Can the fleet owner/operator see the users of the app?** Not yet: the fleet owner has no access for now. The integration with the fleet back office is in progress; ask Raffa for the status/estimate before giving a date (confirmed by Vasco, 3 Dec 2026). Raffa (3 Dec): back-office access expected **next week**; the fleet owner will see **all drivers associated with the company** who use the app. Give it as an estimate, not a promise.
 
 ### "Quanto custa o apoio à inscrição no IMT (licença de operador TVDE) e nas apps?"
