@@ -121,7 +121,7 @@ Slack: Raffa is `@Raffael Perrutte`. In Jira (project SCRUM) Raffa's account is 
 Always **@-tag the person** (e.g. `<@U0C4R208657>` for Sandra), including in DMs and in thread replies, so they get a notification (Vasco, 20 Nov 2026). Replies often come **inside the thread** of our message: read the thread, not only the channel.
 
 ## Instagram conversations
-Wati also receives **Instagram** DMs (conversation `channel.type` = "instagram"). **Reply to them like any other conversation** (Vasco, 3 Dec 2026; replaces the old "don't reply, Milton handles Instagram" rule). Sales leads still go to Milton after the first reply. Instagram has no templates: outside the 24h window we can't write.
+Wati also receives **Instagram** DMs (conversation `channel.type` = "instagram"). **Reply to them like any other conversation** (Vasco, 3 Dec 2026; replaces the old "don't reply, Milton handles Instagram" rule). Sales leads still go to Milton after the first reply. Instagram has no templates: outside the 24h window we can't write. **Always ask Instagram leads for their phone number** so Milton can contact them (confirmed by Milton, 4 Dec 2026). Leads who are starting out or opening their own fleet: Milton should also offer help with company creation and accounting (Vasco, 4 Dec 2026).
 
 ## Customer asks for a call
 **Never say we'll call** unless we know the exact reason. First ask what it's about: the driver, the week, the value, a print. Answer it from the KB if you can. Escalate only once the question is clear (confirmed by Vasco, 2 Dec 2026).
