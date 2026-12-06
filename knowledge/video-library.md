@@ -78,4 +78,5 @@ These are the videos the team already sends to customers, collected from WhatsAp
 ## Product Videos folder (Drive, public link)
 All product videos are in the Drive folder "Product Videos" (https://drive.google.com/drive/folders/1ry_YI637aipUAsO6pYatAXdLfl73gu1E), with an index sheet (https://docs.google.com/spreadsheets/d/13PCtkbgJkIvj7MyIYJ-I-H5aSTGhaADVTVAr-g2jSZo). Use these when customers ask for videos (confirmed by Vasco, 4 Dec 2026).
 - **Anunciar viaturas (Viaturas > Anúncios > Publicar anúncio → driver sees it on viaturas.galgosheets.com → request reaches the fleet):** https://drive.google.com/file/d/1N8FBK0nqmRvifBCdH-zxyp0MxtwFg03N/view. Send it with a request for feedback.
+  - **Selling point:** GalgoSheets runs **online ads on the customer's behalf** promoting their vehicles to drivers, so the fleet saves the money it would spend on ads to recruit drivers (confirmed by Vasco, 6 Dec 2026). Don't promise a number of drivers or results.
 - **Registo de Horas (Time Tracker) demo:** https://drive.google.com/file/d/13HIXPApmEaUjLamT1s5gYly2s4nNfVIm/view
