@@ -508,6 +508,17 @@ Send the **driver app link** and say a **salesperson will get in touch** to arra
 The customer invites their own accountant from the app: **Contabilidade tab → "Contabilista" box → "Convidar contabilista"**, then enter the accountant's email. **The accountant does NOT receive any email** (an invitation email is requested in SCRUM-204; no date): they just log in with the email the customer invited and the password the customer created (confirmed by Vasco, 4 Dec 2026). Don't escalate.
 **Answer:** "Para dar acesso ao seu contabilista, vá ao separador Contabilidade e, no quadro \"Contabilista\", clique em \"Convidar contabilista\" e indique o email dele. Depois, o contabilista entra com esse email e a password que definiu (não recebe nenhum email)."
 
+### "Como importo o extrato bancário?" / "onde ponho o extrato?"
+In the back office: **Contabilidade → Movimentos** (https://galgosheets-backoffice-v2.netlify.app/contabilidade-movimentos). The first time, add the bank accounts (CGD, Millennium, Santander…). Then **"Importar extrato"**: drag the file in or click **"Escolher ficheiros"** (confirmed by Vasco, 6 Dec 2026).
+- Accepts **Excel, CSV or PDF** from homebanking; a clear screenshot/photo also works. For long periods prefer Excel/CSV (no limit on movements).
+- Several files and several accounts at once: each goes to its own account and **repeated movements are ignored**.
+- If the system can't tell the account (e.g. Revolut CSV has no IBAN) the import shows **"Escolher conta"**.
+- **"Anular"** under "Importações recentes" removes an import's movements.
+- Warning **"Os saldos do extrato não batem certo"**: check a few values or re-import in Excel.
+- Afterwards the system **suggests the invoice for each payment**; the customer just accepts.
+- Where to download it: the dialog's **"Onde encontro o extrato?"** has per-bank steps (CGD: Caixadirecta › Consultar saldos e movimentos › "Gravar em XLS"; Millennium: Saldos e movimentos › Download Excel/CSV; Santander particulares PDF, empresas "Tabulado"; Novo Banco particulares só PDF, empresas Movimentos › Exportar Excel; BPI: Contas › Movimentos › Exportar; ActivoBank: no site, Movimentos › Exportar Excel; Revolut: Conta › Extrato › Excel/CSV).
+**Answer:** "Pode importar o extrato no separador Contabilidade → Movimentos: https://galgosheets-backoffice-v2.netlify.app/contabilidade-movimentos . Da primeira vez, adicione a sua conta bancária; depois clique em \"Importar extrato\" e arraste o ficheiro (Excel, CSV ou PDF do homebanking). Os movimentos repetidos são ignorados, por isso pode importar à vontade."
+
 ### Booking the accountant
 ➡️ Offer a virtual meeting, propose a time, and **escalate to schedule it**. Don't confirm a time on the accountant's behalf.
 
