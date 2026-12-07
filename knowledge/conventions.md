@@ -106,3 +106,9 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 - Before answering, look up the conversation ID and the CompanyId in every row, closed ones included. The same problem reopens its row; a different problem gets a new row with the original case number in "Relacionado com".
 - "Última msg tratada" is the time of the last customer message already handled. Only read what came after it, plus a few earlier messages for context.
 - Each action goes in the `Registo` tab (date/time, case, what was done). Never store message text, passwords or codes in the sheet.
+
+## When a case is done (confirmed by Vasco, 2026-12-07)
+
+- Closing a conversation means the issue was taken care of. An open issue means an open conversation, and the other way round: the cases sheet and the open chats in Wati must match.
+- A case is done, and the conversation is closed, when it ends in a thank-you, in "will do that suggestion", or in "we will take care of that bug later" with the Jira ticket already created, as long as it is not an immediate issue still to be solved. Mark the row Fechado in the sheet and keep the Jira key on it.
+- An issue that still needs action now (an answer, a fix the customer is waiting on today, a value to correct) keeps both the row and the conversation open.
