@@ -172,7 +172,7 @@ Via Verde data is synchronised from Via Verde: **as long as a plate is present i
 
 ### "Preciso do total mensal de cada motorista" (e.g. to issue receipts)
 Answer it directly, no escalation: tell them to turn on the **Mapa de Recibos Verdes** feature (Configurações); it shows the total per driver for the receipts. (The Histórico only shows week by week.) (Confirmed by Vasco, 7 Dec 2026.)
-**Answer:** "Ative o Mapa de Recibos Verdes nas Configurações; depois fica no menu Calcular Pagamentos → Mapa de Recibos Verdes, onde consegue acompanhar o total de cada motorista para os recibos."
+**Answer:** "Ative o Mapa de Recibos Verdes nas Configurações; depois fica no menu Calcular Pagamentos → Mapa de Recibos Verdes, onde consegue acompanhar o total de cada motorista para os recibos: https://app.galgosheets.com/mapa-recibos-verdes"
 
 ### "Tenho 2 motoristas diferentes com o mesmo nome" / "como renomeio um motorista?"
 Two **different people** with the same name (the opposite of a duplicate, so **don't send the merge video**): the customer renames one of them in the **Motoristas** page. If the customer just says "tenho 2 X", ask whether they are the same person or two different people before answering (confirmed by Vasco, 7 Dec 2026).
