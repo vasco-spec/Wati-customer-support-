@@ -339,6 +339,10 @@ Add the installments **manually in the Mapa de Parcelamentos**, then **delete th
 Usually not a bug: the periods were saved but the table hasn't refreshed. Tell the customer to **refresh the page (F5)**; the Matrículas column then shows **"Múltiplos períodos"** (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Já ficou associado. Atualize a página (F5) e vai ver \"Múltiplos períodos\" na coluna das matrículas."
 
+### "No período da Via Verde dá para pôr horários?"
+Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the customer only sees dates, tell them to refresh the page (F5) (confirmed by Raffa, 7 Dec 2026).
+**Answer:** "Já é possível. Basta atualizar a página (F5) e já consegue pôr as horas no período."
+
 ### "Este cartão (Prio/combustível) não aparece" / "não o encontro para associar"
 **If a card isn't present, it's because it has no consumption** registered yet. Once it has consumption, it appears and can be assigned to the driver in Veículos e Cartões (confirmed by Vasco, 23 Nov 2026). **If the card does have consumption, it is in GalgoSheets**: it's probably already assigned to a driver, so the customer can't find it in the unassigned list. Ask Vasco to look it up in the account and tell the customer which driver it's on (e.g. "o cartão já está associado ao motorista X").
 **Answer:** "Se o cartão não aparece para associar, é porque ainda não tem consumos registados no sistema. Assim que tiver consumos, o cartão aparece e pode associá-lo ao motorista."
