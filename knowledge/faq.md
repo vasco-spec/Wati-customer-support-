@@ -170,6 +170,10 @@ Via Verde data is synchronised from Via Verde: **as long as a plate is present i
 
 ## 3. Drivers in the system
 
+### "Preciso do total mensal de cada motorista" (e.g. to issue receipts)
+Answer it directly, no escalation: the **Histórico** tab has each driver's values per week (confirmed by Vasco, 7 Dec 2026).
+**Answer:** "Pode ver isso no separador Histórico: aí tem os valores de cada motorista por semana, para somar o total de cada mês."
+
 ### "Tenho 2 motoristas diferentes com o mesmo nome" / "como renomeio um motorista?"
 Two **different people** with the same name (the opposite of a duplicate, so **don't send the merge video**): the customer renames one of them in the **Motoristas** page. If the customer just says "tenho 2 X", ask whether they are the same person or two different people before answering (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Para os distinguir, vá à página Motoristas, abra um dos motoristas e altere o nome dele aí (por exemplo, acrescentando o outro apelido)."
