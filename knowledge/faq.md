@@ -402,6 +402,10 @@ Usually not a bug: the periods were saved but the table hasn't refreshed. Tell t
 Yes. In "Associar matrículas por período (Via Verde)", if no period was saved, the dialog **pre-fills the whole allowed period**. It starts at the **earliest toll in this week's Via Verde extract** (Via Verde bills late) and ends at the end of the week. A plate associated to a driver counts for that whole period. Only change the dates if the vehicle was with another driver during it. Toll differences vs the week usually come from these older tolls (confirmed in the frontend code, 7 Dec 2026).
 **Answer:** "Sim, as datas estão certas. É o período permitido: a Via Verde cobra com atraso, por isso o extrato desta semana traz portagens de semanas anteriores. Com a matrícula associada ao motorista, as portagens desse período todo contam para ele. Só precisa de mudar as datas se a viatura tiver estado com outro motorista nesse período."
 
+### "Portagens atrasadas da Via Verde de motoristas que já saíram: o que faço?"
+When Via Verde sends late charges, the most the fleet can do is check the history to see who had the vehicle that day and settle it with that driver (confirmed by Vasco, 7 Dec 2026).
+**Answer:** "Infelizmente quando a Via Verde manda cobranças atrasadas, o máximo que dá para fazer é ver no histórico quem tinha a viatura nesse dia e acertar o valor diretamente com esse motorista."
+
 ### "No período da Via Verde dá para pôr horários?"
 Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the customer only sees dates, tell them to refresh the page (F5) (confirmed by Raffa, 7 Dec 2026).
 **Answer:** "Já é possível. Basta atualizar a página (F5) e já consegue pôr as horas no período."
