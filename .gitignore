@@ -4,3 +4,12 @@ dist/
 *.log
 /canned-replies.json
 out/
+
+# Support tool output (customer data): run tools/ from the scratchpad, never commit these
+*.json.bak
+quick*.json
+open.json
+pending.json
+unread.json
+followups.json
+history/

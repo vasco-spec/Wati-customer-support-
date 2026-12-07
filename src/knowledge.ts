@@ -48,7 +48,8 @@ export function splitSections(file: string, markdown: string): KnowledgeSection[
 }
 
 export async function loadKnowledge(dir: string): Promise<KnowledgeSection[]> {
-  const files = (await readdir(dir)).filter((f) => f.endsWith(".md")).sort();
+  // INDEX.md only lists headings; searching it would duplicate every hit.
+  const files = (await readdir(dir)).filter((f) => f.endsWith(".md") && f !== "INDEX.md").sort();
   const all: KnowledgeSection[] = [];
   for (const f of files) all.push(...splitSections(f, await readFile(join(dir, f), "utf8")));
   return all;

@@ -1,0 +1,30 @@
+# Support tools
+
+Small scripts the support loop runs. They call the Wati V3 API (directly, or through the `wati-support` MCP server in `../dist`, so run `npm run build` first).
+
+Run them **from the scratchpad, not from the repo**: they write their output (`quick.json`, `open.json`, `followups.json`, downloaded images/audio) to the current directory, and that output contains customer data.
+
+```bash
+export NODE_USE_ENV_PROXY=1 WATI_API_TOKEN=proxy-injected WATI_API_HOST=https://eu-api.wati.io
+T=/home/user/Wati-customer-support-/tools
+```
+
+| Script | What it does |
+|---|---|
+| `quick.mjs` | Scans open/pending conversations from the last 3 days → `quick.json` |
+| `quickreport.py` | Reads `quick.json`, prints new/changed chats and window-closing times |
+| `waiting.sh` | Every open chat whose last message is from the customer (plus `FOLLOWUP-DUE` lines) |
+| `conv.mjs <n> <conv>` | Last `n` messages of a conversation |
+| `safesend.sh <conv> <file> "<start>"` | Sends `file` only if the customer's last message starts with `<start>` and no team member wrote in the last 5 messages |
+| `send.mjs <conv> <file>` | Sends a text file as a message (no checks: check first) |
+| `closeinactive.mjs [hours]` | Inactivity rules: closes finished chats, prints `FOLLOWUP-DUE` / `MILTON-DUE`; `--mark-followup <conv>` records a follow-up in `followups.json` (current directory, or `SUPPORT_STATE_DIR`) |
+| `followup.mjs <conv> <afterMsgId> <file> <waitSec>` | Waits, then sends a follow-up only if the customer hasn't written since |
+| `closeora.mjs [--dry]` | Closes chats whose last message is our "Ora essa! 👍", sent 5+ minutes ago |
+| `closeids.mjs <ids…>` | Marks conversations as solved |
+| `open.mjs` | All open conversations → `open.json` |
+| `contact.mjs <phone>` | A contact's Wati record |
+| `getimgs.mjs`, `getdocs.mjs`, `getaudio-all.mjs <conv> <dir>` | Download a chat's images, documents or voice notes to a fresh directory |
+| `transcribe.py <files>` | Transcribes voice notes (needs `faster-whisper`) |
+| `slackbot.mjs <channel> <file> [thread_ts]` | Posts as the GalgoSheets Support bot |
+| `slackdel.mjs <channel> <ts>` | Deletes a Slack message we shouldn't have sent |
+| `kb-index.mjs` | Regenerates `knowledge/INDEX.md` (run inside the repo after editing `knowledge/`) |
