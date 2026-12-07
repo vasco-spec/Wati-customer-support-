@@ -406,6 +406,10 @@ Yes. In "Associar matrículas por período (Via Verde)", if no period was saved,
 When Via Verde sends late charges, the most the fleet can do is check the history to see who had the vehicle that day and settle it with that driver (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Infelizmente quando a Via Verde manda cobranças atrasadas, o máximo que dá para fazer é ver no histórico quem tinha a viatura nesse dia e acertar o valor diretamente com esse motorista."
 
+### "Os motoristas recebem mensagem quando fazemos a transferência?"
+No. Drivers get no message when the transfer is made; that feature isn't available yet. (They only get the report message and, if enabled, the "Pedir comprovativo por WhatsApp após o envio" message.) (confirmed by Raffa, 7 Dec 2026)
+**Answer:** "Quando a transferência é feita os motoristas não recebem mensagem. Neste momento essa funcionalidade ainda não está disponível."
+
 ### "No período da Via Verde dá para pôr horários?"
 Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the customer only sees dates, tell them to refresh the page (F5) (confirmed by Raffa, 7 Dec 2026).
 **Answer:** "Já é possível. Basta atualizar a página (F5) e já consegue pôr as horas no período."
