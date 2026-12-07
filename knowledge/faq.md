@@ -330,6 +330,10 @@ In the **Mapa de Cauções**, click the driver's caução and then **"Abater cau
 ### "Porque é que a caução acumulada deste motorista está com este valor?"
 Open the **Mapa de Cauções** and click on the driver: it shows each movement, including values **added manually** (e.g. a manual 270,60€ that pushed the total above the maximum). Answer: "Para ver o que se passa com as cauções basta entrar no Mapa de Cauções e carregar em cima do motorista." (confirmed by Vasco, 16 Nov 2026)
 
+### "Pus a Caução Semanal a 0 em Veículos e Cartões, mas no Cálculo aparece 50 €"
+Check **when** they changed it: if it was changed **after this week's payment was started**, the Cálculo for the current week already has the old value. Changes in Veículos e Cartões only apply from the **next** week; for the current week, change the value directly in the Cálculo (confirmed by Vasco, 7 Dec 2026). Same logic for other Veículos e Cartões settings.
+**Answer:** "A Caução Semanal foi mudada para 0 € depois de já ter começado o pagamento desta semana, por isso o Cálculo desta semana ainda tinha os 50 €. As alterações em Veículos e Cartões só contam a partir da semana seguinte. Para a semana em curso, altera-se diretamente no Cálculo."
+
 ### "Quero cancelar/retirar a caução de um motorista" (e.g. set to 500€, at 250€, deleting doesn't stick)
 Two places: (1) **Mapa de Cauções**: delete the caução value registered in the **previous week**; (2) **Veículos e Cartões**: clear the driver's **Caução Semanal** and **Caução Total** columns (confirmed by Vasco, 23 Nov 2026).
 **Answer:** "Para cancelar a caução desse motorista: 1. No Mapa de Cauções, apague o valor da caução registado na semana anterior. 2. Em Veículos e Cartões, apague os valores das colunas Caução Semanal e Caução Total desse motorista."
