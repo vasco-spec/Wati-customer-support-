@@ -98,3 +98,11 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 - Weekends: every hour.
 - While a conversation is active, keep an eye on it more often until it goes quiet.
 - Checking a conversation means: read the customer's replies, check whether a team member replied, decide whether it needs a Slack thread, and read any reply on its open Slack thread.
+
+## Open cases list (confirmed by Vasco, 2026-12-07)
+
+- Open cases live in the Google Sheet "Suporte GalgoSheets: casos abertos" (ID `1O9SA8jqS51FLs_x2gqEe0x7MpDIumIWSckG5Rbs5BDY`), tab `Casos`. It holds customer names, so it stays out of this repo.
+- Every check reads `Casos` first and updates it at the end. One row per case (one problem), not per message. Closed rows are kept.
+- Before answering, look up the conversation ID and the CompanyId in every row, closed ones included. The same problem reopens its row; a different problem gets a new row with the original case number in "Relacionado com".
+- "Última msg tratada" is the time of the last customer message already handled. Only read what came after it, plus a few earlier messages for context.
+- Each action goes in the `Registo` tab (date/time, case, what was done). Never store message text, passwords or codes in the sheet.
