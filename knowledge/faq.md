@@ -398,6 +398,10 @@ Yes: create an instalment of type **"Bónus"** in the Mapa de Parcelamentos. **B
 Usually not a bug: the periods were saved but the table hasn't refreshed. Tell the customer to **refresh the page (F5)**; the Matrículas column then shows **"Múltiplos períodos"** (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Já ficou associado. Atualize a página (F5) e vai ver \"Múltiplos períodos\" na coluna das matrículas."
 
+### "As matrículas ficam configuradas automaticamente com datas antigas (ex.: 09/11 a 06/12). Está certo?"
+Yes. In "Associar matrículas por período (Via Verde)", if no period was saved, the dialog **pre-fills the whole allowed period**. It starts at the **earliest toll in this week's Via Verde extract** (Via Verde bills late) and ends at the end of the week. A plate associated to a driver counts for that whole period. Only change the dates if the vehicle was with another driver during it. Toll differences vs the week usually come from these older tolls (confirmed in the frontend code, 7 Dec 2026).
+**Answer:** "Sim, as datas estão certas. É o período permitido: a Via Verde cobra com atraso, por isso o extrato desta semana traz portagens de semanas anteriores. Com a matrícula associada ao motorista, as portagens desse período todo contam para ele. Só precisa de mudar as datas se a viatura tiver estado com outro motorista nesse período."
+
 ### "No período da Via Verde dá para pôr horários?"
 Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the customer only sees dates, tell them to refresh the page (F5) (confirmed by Raffa, 7 Dec 2026).
 **Answer:** "Já é possível. Basta atualizar a página (F5) e já consegue pôr as horas no período."
