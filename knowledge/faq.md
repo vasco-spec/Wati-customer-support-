@@ -170,6 +170,10 @@ Via Verde data is synchronised from Via Verde: **as long as a plate is present i
 
 ## 3. Drivers in the system
 
+### "Tenho 2 motoristas diferentes com o mesmo nome" / "como renomeio um motorista?"
+Two **different people** with the same name (the opposite of a duplicate, so **don't send the merge video**): the customer renames one of them in the **Motoristas** page. If the customer just says "tenho 2 X", ask whether they are the same person or two different people before answering (confirmed by Vasco, 7 Dec 2026).
+**Answer:** "Para os distinguir, vá à página Motoristas, abra um dos motoristas e altere o nome dele aí (por exemplo, acrescentando o outro apelido)."
+
 ### "Tenho o mesmo motorista em 2 linhas / nomes duplicados" / "podem associar o motorista X da Uber e Y da Bolt?"
 **Two IDs from the same platform** (e.g. 2 Bolt IDs for one driver): the customer can't merge those; **Raffa** merges them (ping him in #cs).
 Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to the team; send this answer (confirmed by Vasco, 16 Nov 2026).
