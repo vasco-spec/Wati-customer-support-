@@ -271,6 +271,10 @@ There's no counter for this. In the payments table, click the arrows on the colu
 Values that **don't come from a platform** (bonuses, refunds, rents, insurance, other manual columns) stay in the column until they're cleared. To reset them, the customer clears the column: **click the 3 dots at the top of the column → "Limpar coluna"**. All values in that column are removed. (Confirmed by Vasco, Nov 2026.)
 **Answer:** "Para limpar os valores de bónus, devoluções, rendas, seguros e outros dados que não vêm das plataformas, basta limpar a coluna: no topo da coluna, clique nos 3 pontinhos e escolha a opção 'Limpar coluna'. Todos os valores dessa coluna ficam apagados. Pode fazer isto sempre que iniciar o cálculo de uma nova semana."
 
+### "Não aparece a dívida da semana passada" (driver already paid it)
+In the **Mapa de Dívidas**, the default filter is **"Em aberto"**. Paid debts are under **"Concluídos"** (toggle at the top, next to "Em aberto") (confirmed by Vasco, 7 Dec 2026).
+**Answer:** "No Mapa de Dívidas, no topo, clique em \"Concluídos\" (ao lado de \"Em aberto\"). As dívidas já pagas aparecem aí."
+
 ### "Como corrijo/limpo dívidas ou valores negativos?" / "de onde vem esta dívida?"
 **Answer:** "Pode gerir as dívidas manualmente no Mapa de Dívidas — este vídeo explica bem: https://www.loom.com/share/4b80573326ea4fc89eb6e134a4862d6f. Para perceber de onde vem um valor, comece pelo Histórico de Pagamentos do motorista." **A debt or payment can only be registered in the Mapa de Dívidas on the previous week**, not on older weeks (confirmed by Vasco, 24 Nov 2026).
 Extra: when a driver ends a week negative, the debt carries over to the next week automatically.
