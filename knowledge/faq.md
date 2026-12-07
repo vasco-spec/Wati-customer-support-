@@ -376,6 +376,7 @@ Add the installments **manually in the Mapa de Parcelamentos**, then **delete th
 ### "Dá para parcelar a devolução de IVA no Mapa de Parcelamentos?" (or any amount to ADD to the driver)
 Yes: create an instalment of type **"Bónus"** in the Mapa de Parcelamentos. **Bónus is the only instalment type that adds to the driver** by default (all others subtract). Write in the notes what it is, e.g. "devolução de IVA" (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Dá para fazer no Mapa de Parcelamentos: crie um parcelamento do tipo "Bónus" (é o único tipo que soma ao motorista em vez de descontar) e escreva nas notas que é devolução de IVA."
+**Does a Bónus count towards the driver's recibos verdes?** Yes, and today there is no way to avoid it (e.g. for a devolução de IVA). Not something we can change right now (confirmed by Vasco, 7 Dec 2026).
 
 ### "Como faço parcelamentos?"
 **Answer:** "Para perceber como funciona o Mapa de Parcelamentos: https://www.loom.com/share/54f4510e203940308d50368ef019b3c8 — e para editar manualmente: https://www.loom.com/share/08d3bd480b18479aaff6d926928f0d7d"
