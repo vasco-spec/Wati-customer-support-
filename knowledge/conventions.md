@@ -90,3 +90,11 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 - **Conversations we started (outreach, "extra" cases):** if the customer answered but didn't ask us anything, don't follow up or keep the conversation going. Leave it out of the pending list (Vasco, 17 Nov 2026).
 - **Payment reminders with our IBAN:** use the approved template `closed_won_pagamento_iban` (param `name`). If the customer has already said how/when they'll pay (e.g. in cash), don't send the IBAN: only ask when they plan to pay (Vasco, 17 Nov 2026).
 - **Step-by-step for confused customers:** if the customer doesn't understand, resend the instructions as short numbered steps in simple language, referring to any screenshot the team already sent.
+
+## Support loop schedule (confirmed by Vasco, 2026-12-07)
+
+- Monday 08:00–21:00 and Tuesday 08:00–13:00 (Lisbon): check every 5 minutes.
+- Other weekdays: every 30 minutes from 08:00 to midnight, plus one check at 05:00 and one at 07:00.
+- Weekends: every hour.
+- While a conversation is active, keep an eye on it more often until it goes quiet.
+- Checking a conversation means: read the customer's replies, check whether a team member replied, decide whether it needs a Slack thread, and read any reply on its open Slack thread.
