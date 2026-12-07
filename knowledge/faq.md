@@ -49,6 +49,10 @@ In **Plataformas**, these platforms show "Upload manual" with an upload button a
 No: Tesla does not allow syncing through its app. There's a Wati quick reply with a video for this; use it (Vasco answered with it, 30 Nov 2026). **Answer:** "A Tesla não permite sincronização através da app." + the quick-reply video.
 **But:** if the fleet enrols in **Tesla for Business**, we can sync the charging. Sign-up link (PT): https://accounts.tesla.com/pt_PT/business/get-started. Tell them to let us know once it's done so we help connect it (confirmed by Vasco, 30 Nov 2026).
 
+### "Quando vamos ter integração da Atlante?" / "Vou usar um cartão Atlante, conseguem integrar?"
+Not yet: we're waiting on Atlante to finish the integration on their side. They're slow, so **don't give an estimate** (confirmed by Vasco, 7 Dec 2026).
+**Answer:** "Ainda não. A integração com a Atlante depende deles e estamos à espera que a terminem do lado deles. Como está a ser lenta, não conseguimos dar uma previsão de data."
+
 ### "Não encontro a POP na lista de plataformas" / "Quando vamos ter integração da POP?"
 POP is supported. In Plataformas (https://galgosheets-backoffice-v2.netlify.app/platforms), top right, "Adicionar Plataformas". If POP isn't in the list, ask them to **refresh the page** (about 20 customers have already added it). (Confirmed by Vasco, 17 Nov 2026.)
 
@@ -191,6 +195,10 @@ Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to 
 
 ### "Como excluo/apago um motorista que já não trabalha comigo?"
 **Answer:** "Basta excluir da lista de motoristas. Este vídeo explica bem: https://www.loom.com/share/2e77d84c328f4edd914f1965217a3188" (new video, Vasco 18 Nov 2026; the old one e3b1a53e… shows a 3-dots menu that no longer exists)
+
+### "Tem viaturas para alugar?" / "Quero alugar as minhas viaturas a motoristas" / "conseguiram alguma coisa sobre o aluguer de viaturas?"
+Tell them about the new **Anúncios de Viaturas** feature (confirmed by Vasco, 7 Dec 2026): Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio; drivers request the car there.
+**Answer:** "Temos uma novidade, os Anúncios de Viaturas. Pode anunciar as suas viaturas em Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio, e os motoristas interessados fazem o pedido por lá. Neste vídeo mostramos o processo completo, do anúncio ao pedido do motorista: https://drive.google.com/file/d/1N8FBK0nqmRvifBCdH-zxyp0MxtwFg03N/view"
 
 ### "Qual a diferença entre Aluguer e Aluguer proprietário?"
 **Aluguer** = what's charged to the driver for using the vehicle (subtracted). **Aluguer proprietário** = a feature to **pay the vehicle's owner directly** the amount charged to the driver in Aluguer. Only applies when the **vehicle owner is not the fleet**. The owner of each vehicle is set on the **Viaturas** page (confirmed by Vasco, 23 Nov 2026). **If the owner is an investor (not a driver yet), first create him manually in the Motoristas tab** (add-driver video https://www.loom.com/share/17e078ab4704434eb72a6616adb43f91), then set him as owner in Viaturas (confirmed by Vasco, 23 Nov 2026).

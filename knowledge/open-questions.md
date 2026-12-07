@@ -5,7 +5,7 @@ Please answer these inline, or just tell Claude, and it will update the knowledg
 ## Product
 
 1. What is the vehicle inspections / handovers app called, and what's its URL? Is it part of the back office or separate?
-2. Which integrations are officially supported today (Uber, Bolt, Prio, Prio Electric, Miio, Galp, Radius/Repsol, Via Verde, Tesla, Revolut, banks…)? Any in progress (Atlante, Enable…)?
+2. Which integrations are officially supported today (Uber, Bolt, Prio, Prio Electric, Miio, Galp, Radius/Repsol, Via Verde, Tesla, Revolut, banks…)? Any in progress (Atlante, Enable…)? (Atlante: in progress on their side, no estimate; see faq.md, 7 Dec 2026)
 3. Is the old app (`app-galgosheets.netlify.app`) still in use, or should customers only use the new back office?
 4. What features does the driver app have, and is there a price for drivers?
 
