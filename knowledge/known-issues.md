@@ -16,6 +16,7 @@
 
 | Situation | Why it happens | What to do |
 |---|---|---|
+| Driver says they sent the recibo verde, but the fleet's recibos map shows "sem recibo" | The **recibos verdes feature is disabled** for that company, so uploads aren't picked up. Even after it's activated, **old uploads are not fetched**. | Check the map in the MCP (`ver_recibos_verdes_motorista`); if it's empty, ask Raffa whether the feature is active for the company. Recibos sent before activation won't appear (confirmed by Raffa, 7 Dec 2026). |
 | **Uber data not available yet on Monday morning** (e.g. "a leitura da Uber está com erro") | The weekly Uber import is still running | Tell them to wait and keep refreshing the page; it should be ready **before 10:00**. Draft: "Quando os dados da Uber ainda não estão disponíveis, basta aguardar e ir atualizando a página. Deverão ficar disponíveis antes das 10h." Escalate only if it's still missing after 10:00 (confirmed by Vasco, 16 Nov 2026) |
 | Uber/Bolt/Prio data still not imported after 10:00 on Monday | Platform login expired, or needs a verification code | Escalate. The team requests the code and the customer forwards it |
 | Sync stops after the customer **changes a password** | We log in with the old credentials | Escalate. Manual re-connection with the new password and an SMS code |
