@@ -202,7 +202,8 @@ Tell them about the new **Anúncios de Viaturas** feature (confirmed by Vasco, 7
 
 ### "A frota pode emitir os recibos verdes pelos motoristas (pela App)?"
 Not yet: today **only the driver can issue it, through the App**. The team is working on letting the fleet do it (there's a Jira ticket); don't give a date (confirmed by Raffa, 7 Dec 2026). Before escalating questions like this, check Jira and the frontend code first.
-**Answer:** "Por agora ainda não é possível a frota emitir os recibos verdes pelos motoristas: neste momento só o próprio motorista consegue emitir, através da App. Estamos a trabalhar para isso ser possível. Se precisar de os emitir já, terá de ser no Portal das Finanças."
+Vasco's version (7 Dec 2026): if they want, the fleet can log in to each driver's App and issue it there, but it takes a lot of time; once recibos verdes are embedded in the fleet back office they can do it there.
+**Answer:** "Se quiser, pode entrar na App de cada motorista e emitir por lá, mas vai demorar-lhe muito tempo. Quando tivermos os recibos verdes integrados no backoffice da frota, já vai poder emitir diretamente por lá." (no date)
 
 ### "Como funciona a parceria entre a APTAD e a GalgoSheets?" / "o link pede quota de 72 € + 7 € de jóia"
 APTAD = Associação Portuguesa de Transportadores em Automóveis Descaracterizados, the association of TVDE operators (100+ companies, ~15% of the market, member of CCP). GalgoSheets is a partner; the Nov 2026 email "A sua frota tem voz? Conheça a APTAD" introduced it, with the sign-up link https://inscricao.aptad.pt/. Membership and the fee are paid **directly to APTAD**, are optional and don't change the GalgoSheets account. Associates get "condições exclusivas junto de parceiros como a GalgoSheets": **don't promise any specific discount**; if asked what they are, ask Vasco.
