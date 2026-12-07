@@ -87,6 +87,8 @@ Anything outside these rules still needs approval.
 - **Onboarding/configuration meetings** (setting up a new fleet on GalgoSheets): calendar title is always **"GalgoSheets -> Onboarding"** and they last **1h30**. Check the calendar for a free 1h30 slot before proposing a time (confirmed by Vasco, 22 Nov 2026).
 - **Accountant asks for a client's Portal das Finanças access**: never ask the customer. The access details are already in the team's client sheet ("a folha"); point the accountant there (confirmed by Vasco, 22 Nov 2026).
 - **Weekends:** replying on Saturdays and Sundays is fine, with the same hours as weekdays.
+- **Mondays (payment day): if a customer has been waiting more than 5 minutes with no reply from the team, step in** — answer from the KB, or send a holding reply and escalate. Don't leave Monday chats waiting for a team member (confirmed by Vasco, 7 Dec 2026).
+- **Re-read immediately before each individual send, not once for a batch.** A customer can solve it themselves seconds before (e.g. "já deu") and a holding reply then lands wrong (7 Dec 2026).
 - **Re-read the conversation right before every send.** Customers often add a question (e.g. as an image caption) between the scan and the send.
 - **Check the clock before every send.** Quiet hours also apply when the user approves a message late in the evening: hold it until 9:00 and say so, unless the customer wrote after 21:00.
 - **Quiet hours: no replies after 21:00** (Lisbon time). After 21:00, only reply to a customer who has written to us **after 21:00 that same evening**. Otherwise wait until the morning. This applies to holding replies under the standing rules too.
