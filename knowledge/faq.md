@@ -416,6 +416,12 @@ No. In the Mapa de Dívidas sheet, the type column must say exactly **"Dívida"*
 
 > Essa alteração atrapalha sim: para as dívidas serem lidas corretamente, o tipo tem de estar mesmo como "Dívida". Pode voltar a pôr "Dívida" nesses motoristas, por favor?
 
+### "Depois de sincronizar com as Autos, as matrículas ficam com um ponto verde. O que quer dizer?"
+
+In Calcular Pagamentos, the green dot before a plate in the Via Verde Matrícula column means that plate was imported by **"Sincronizar com Autos"**. Hovering over the dot shows "Importado das Autos: <matrícula>". It's only an indicator (frontend `ViaVerdePlateColumnCell.tsx`, checked 7 Dec 2026).
+
+> O ponto verde quer dizer que essa matrícula foi importada das Autos pela sincronização (se passar o rato por cima do ponto, aparece "Importado das Autos" com a matrícula). Está tudo certo, é só um indicador.
+
 ### "No período da Via Verde dá para pôr horários?"
 Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the customer only sees dates, tell them to refresh the page (F5) (confirmed by Raffa, 7 Dec 2026).
 **Answer:** "Já é possível. Basta atualizar a página (F5) e já consegue pôr as horas no período."
