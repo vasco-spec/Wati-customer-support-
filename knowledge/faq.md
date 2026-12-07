@@ -369,6 +369,10 @@ The Mapa de Dívidas only shows existing weeks. For a debt or charge starting in
 ### "Quero parcelar uma dívida que está no Mapa de Dívidas" (e.g. over 5 weeks)
 Add the installments **manually in the Mapa de Parcelamentos**, then **delete the current debt from the Mapa de Dívidas** (otherwise it's deducted twice). After that the amount leaves "Dívida Acumulada", the installment appears instead, and the driver's report shows e.g. "Parcela 1/10". Send the two installment videos below. (Vasco, 16 Nov 2026)
 
+### "Dá para parcelar a devolução de IVA no Mapa de Parcelamentos?" (or any amount to ADD to the driver)
+No: parcelamentos **subtract** from the driver. For something to add (e.g. a VAT refund), use the **Bónus** column and write in the notes that it's IVA (confirmed by Vasco, 7 Dec 2026).
+**Answer:** "No Mapa de Parcelamentos não dá, porque os parcelamentos descontam ao motorista e a devolução de IVA é para lhe somar. O melhor é adicionar o valor na coluna Bónus e escrever nas notas que é devolução de IVA."
+
 ### "Como faço parcelamentos?"
 **Answer:** "Para perceber como funciona o Mapa de Parcelamentos: https://www.loom.com/share/54f4510e203940308d50368ef019b3c8 — e para editar manualmente: https://www.loom.com/share/08d3bd480b18479aaff6d926928f0d7d"
 
