@@ -452,6 +452,11 @@ When the formula takes the commission **after** IVA (`(ganhos − IVA) × (1 −
 ### "Gerei o ficheiro de pagamentos em lote com valores errados" / "Quero gerar o ficheiro SEPA de novo"
 Drivers already in a file show "Já num ficheiro" and can't be selected again. In **Pagamentos em lote**, the ⋮ button next to "Ficheiros desta semana" has **"Repor estado SEPA"**: it removes that week's SEPA files and the drivers go back to "Por registar" (checked in the frontend code, 7 Dec 2026). **Answer:** "Em Pagamentos em lote, clique nos 3 pontinhos ao lado de "Ficheiros desta semana" e escolha "Repor estado SEPA". Isso remove os ficheiros desta semana e os motoristas voltam a "Por registar". Depois corrija os valores no Cálculo, se for preciso, e gere um novo ficheiro para o banco." If the old file was already uploaded to the bank, those payments have to be cancelled at the bank.
 
+### "Não consigo gerar o ficheiro de pagamentos com a Revolut Business" (button "Enviar pagamentos para a Revolut" is greyed out)
+With a **Revolut Business** conta there is **no file**: payments are sent straight to Revolut through the API. The button stays disabled until the Revolut account is linked and chosen in **Configurações** (the Pagamentos em lote conta → "Ligar a sua conta Revolut", one-time setup with an API certificate), or when no driver is selected (checked in the frontend code, 7 Dec 2026).
+**Answer:** "O botão está cinzento porque a conta Revolut ainda não está ligada. Com a Revolut Business não se gera ficheiro: os pagamentos são enviados diretamente para a Revolut. Em Configurações, na conta de pagamentos em lote, siga os passos de "Ligar a sua conta Revolut" (só é preciso fazer uma vez) e escolha a conta a utilizar. Depois disso o botão fica ativo."
+**ABanca** is not supported in Pagamentos em lote yet (SCRUM-233); don't give a date.
+
 ### "Os motoristas não estão selecionáveis para pagamento"
 **Answer:** "Isso acontece quando os motoristas já estão num ficheiro de pagamento gerado. Pode ver os ficheiros gerados no botão dos ficheiros." ➡️ If they paid from the wrong company, escalate (call).
 
