@@ -9,7 +9,7 @@ Each source (Bolt, Uber, Prio, Prio Electric, Via Verde…) has a box. **Green "
 **First debug question: what is the date of the Prio invoice?** Prio invoices cover a different period from our Monday–Sunday weeks, so most differences are charges that fall in another week (confirmed by Vasco, 7 Dec 2026). Then compare the invoice's charges with the report for the weeks it covers.
 
 ### "Os dados da EDP não aparecem" / EDP box shows "No data"
-**EDP has no automatic sync.** The customer has to add the EDP charges manually (confirmed by Vasco, 7 Dec 2026). Don't say it "syncs on login".
+**EDP has no automatic sync and no file upload.** The customer types the EDP values by hand in the EDP column of the Cálculo tab (confirmed by Vasco, 7 Dec 2026). Don't say it "syncs on login", and don't send the Plataformas upload answer below: that is for other platforms, not EDP.
 
 ### "Como adiciono os dados manualmente?" (platform/fuel supplier without integration, e.g. Alves Bandeira)
 In **Plataformas**, these platforms show "Upload manual" with an upload button and "Atualizado até <date>".
