@@ -41,6 +41,9 @@ When we log in to Segurança Social or Finanças for the customer, the site send
 ### Platform status boxes (top of Calcular Pagamentos)
 Each source (Bolt, Uber, Prio, Prio Electric, Via Verde…) has a box. **Green "Ver dados"** = that week's data is imported. **Yellow/orange ("Sem dados")**: only **Uber** takes time to synchronise on Monday morning (ready before 10:00, see known-issues.md): wait and atualizar a página. **Every other source (Bolt, POP, Via Verde, Prio…) syncs when the customer logs in**: if it isn't green, that source **has no data** for the week (e.g. no trips/charges), not "still syncing" (confirmed by Vasco, 23 Nov 2026).
 
+### "Os dados da EDP não aparecem" / EDP box shows "No data"
+**EDP has no automatic sync.** The customer has to add the EDP charges manually (confirmed by Vasco, 7 Dec 2026). Don't say it "syncs on login".
+
 ### "Como adiciono os dados manualmente?" (platform/fuel supplier without integration, e.g. Alves Bandeira)
 In **Plataformas**, these platforms show "Upload manual" with an upload button and "Atualizado até <date>".
 **Answer (team's standard text):** "Caso a plataforma em causa não tenha integração automática, pode adicionar o ficheiro Excel/CSV que extrair do portal dessa mesma plataforma. No separador Plataformas, no cartão da plataforma, clique no botão de upload. Este vídeo explica bem: https://www.loom.com/share/385bcbc064be4d2c8f319fed7ab17c62" (confirmed by Vasco, 16 Nov 2026)
