@@ -416,6 +416,9 @@ Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the c
 ➡️ Usually the **Revolut/bank authorisation expired**. Escalate.
 **Answer:** "Vamos ver agora — normalmente é a autorização do banco que expirou."
 
+### "Gerei o ficheiro de pagamentos em lote com valores errados" / "Quero gerar o ficheiro SEPA de novo"
+Drivers already in a file show "Já num ficheiro" and can't be selected again. In **Pagamentos em lote**, the ⋮ button next to "Ficheiros desta semana" has **"Repor estado SEPA"**: it removes that week's SEPA files and the drivers go back to "Por registar" (checked in the frontend code, 7 Dec 2026). **Answer:** "Em Pagamentos em lote, clique nos 3 pontinhos ao lado de "Ficheiros desta semana" e escolha "Repor estado SEPA". Isso remove os ficheiros desta semana e os motoristas voltam a "Por registar". Depois corrija os valores no Cálculo, se for preciso, e gere um novo ficheiro para o banco." If the old file was already uploaded to the bank, those payments have to be cancelled at the bank.
+
 ### "Os motoristas não estão selecionáveis para pagamento"
 **Answer:** "Isso acontece quando os motoristas já estão num ficheiro de pagamento gerado. Pode ver os ficheiros gerados no botão dos ficheiros." ➡️ If they paid from the wrong company, escalate (call).
 
