@@ -410,6 +410,12 @@ When Via Verde sends late charges, the most the fleet can do is check the histor
 No. Drivers get no message when the transfer is made; that feature isn't available yet. (They only get the report message and, if enabled, the "Pedir comprovativo por WhatsApp após o envio" message.) (confirmed by Raffa, 7 Dec 2026)
 **Answer:** "Quando a transferência é feita os motoristas não recebem mensagem. Neste momento essa funcionalidade ainda não está disponível."
 
+### "Posso mudar o tipo \"Dívida\" para outro nome (ex.: \"Portagens\") no Mapa de Dívidas?"
+
+No. In the Mapa de Dívidas sheet, the type column must say exactly **"Dívida"**, or the debts aren't read (confirmed by Raffa, 7 Dec 2026).
+
+> Essa alteração atrapalha sim: para as dívidas serem lidas corretamente, o tipo tem de estar mesmo como "Dívida". Pode voltar a pôr "Dívida" nesses motoristas, por favor?
+
 ### "No período da Via Verde dá para pôr horários?"
 Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the customer only sees dates, tell them to refresh the page (F5) (confirmed by Raffa, 7 Dec 2026).
 **Answer:** "Já é possível. Basta atualizar a página (F5) e já consegue pôr as horas no período."
