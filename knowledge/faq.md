@@ -422,6 +422,12 @@ In Calcular Pagamentos, the green dot before a plate in the Via Verde Matrícula
 
 > O ponto verde quer dizer que essa matrícula foi importada das Autos pela sincronização (se passar o rato por cima do ponto, aparece "Importado das Autos" com a matrícula). Está tudo certo, é só um indicador.
 
+### "Posso exportar as despesas de várias semanas (ex.: desde outubro) para Excel?"
+
+Yes. In **Gestão Financeira**, choose the start week and the end week. Then, in the **"Breakdown do Negócio"** card, click **"Exportar"**. It downloads a CSV (`;`-separated, opens in Excel) with one row per week and a column per expense/revenue platform (frontend `GestaoFinanceira.tsx`, checked 7 Dec 2026).
+
+> Na Gestão Financeira escolha a semana de início e a semana de fim. Depois, no quadro "Breakdown do Negócio", clique em "Exportar". Descarrega um ficheiro CSV (abre no Excel) com uma linha por semana e as despesas de cada plataforma.
+
 ### "No período da Via Verde dá para pôr horários?"
 Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the customer only sees dates, tell them to refresh the page (F5) (confirmed by Raffa, 7 Dec 2026).
 **Answer:** "Já é possível. Basta atualizar a página (F5) e já consegue pôr as horas no período."
