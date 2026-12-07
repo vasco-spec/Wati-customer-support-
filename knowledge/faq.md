@@ -409,6 +409,9 @@ Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the c
 ### "O motorista usa 2 carros/cartões" / "carro partilhado"
 **Answer:** "Isso configura-se facilmente em Veículos e Cartões — basta atribuir o cartão/matrícula ao motorista certo. Este vídeo explica (a partir do minuto 0:43): https://www.loom.com/share/247137ff644847fb845bc8d68fc08f88"
 
+### "O IVA no relatório não bate com o IVA calculado" (e.g. report shows 37,90 € but the formula deducts 47,38 €)
+When the formula takes the commission **after** IVA (`(ganhos − IVA) × (1 − comissão)`), the report's IVA line shows the IVA's **effect on the total**, i.e. IVA × (1 − comissão). Example: IVA 47,38 € with 20% commission → line shows 47,38 × 80% = 37,90 €. The report is correct. **Answer:** "O IVA calculado é X €, mas como a comissão é aplicada depois do IVA, a linha do relatório mostra o efeito do IVA no total: X × (1 − comissão) = Y €. O relatório está certo." Before answering, check the formula with `ver_formulas_total` (confirmed by Raffa, 7 Dec 2026).
+
 ### "Esqueci-me de cobrar o slot/valor na semana passada"
 **Answer:** "A semana passada já não é possível alterar, mas pode cobrar esse valor esta semana, introduzindo-o manualmente na coluna do motorista."
 
