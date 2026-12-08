@@ -54,6 +54,8 @@ Always **@-tag the person** (e.g. `<@U0C4R208657>` for Sandra), including in DMs
 ## Instagram conversations
 Wati also receives **Instagram** DMs (conversation `channel.type` = "instagram"). **Reply to them like any other conversation.** **Instagram leads are ours, not Milton's** (Vasco, 7 Dec 2026; replaces the earlier "sales leads go to Milton" rule). Deal with them ourselves: find out whether they are a fleet (or about to open one) or a driver, then explain all the products that fit them: the GalgoSheets back office for fleets, the driver app (recibos verdes, IVA, Segurança Social), accounting services, help setting up a TVDE company, and vehicle ads on viaturas.galgosheets.com. Use prices and details only from `faq-7-sales-billing.md` and `product-overview.md`. Asking for a phone number is still useful, but don't hand the lead to Milton. Instagram has no templates: outside the 24h window we can't write, so the reply waits until the lead writes again.
 
+**Sales follow-up with drivers (leads):** if a driver lead hasn't answered our last message, send a short follow-up **2 hours after our last message** (sent without asking; it is a standing rule). E.g. "Conseguiu ver a app? Se quiser marcar a reunião com a contabilista, diga-me o dia e a hora que lhe dão mais jeito." On Instagram this only works while the 24h window is still open (confirmed by Vasco, 8 Dec 2026).
+
 ## Customer asks for a call
 **Never say we'll call** unless we know the exact reason. First ask what it's about: the driver, the week, the value, a print. Answer it from the KB if you can. Escalate only once the question is clear (confirmed by Vasco, 2 Dec 2026).
 
