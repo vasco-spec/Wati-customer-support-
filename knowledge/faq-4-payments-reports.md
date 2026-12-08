@@ -203,8 +203,9 @@ The "Recibo verde" column shows **"Pendente"** until the driver sends the recibo
 Receipts forwarded **by email** don't count (they can be registered in accounting but stay "Pendente" here).
 
 #### "O recibo tem de ser enviado do telemóvel do motorista, ou posso reencaminhá-lo eu?"
-Two ways (confirmed by Vasco, 8 Dec 2026): (1) the driver sends it from **his own number** to our WhatsApp; or (2) the fleet manager sends it from **their** number, but only after **activating their number in the Contabilidade tab**.
-**Answer:** "Há duas formas: 1. O motorista envia o recibo verde a partir do número dele para o nosso WhatsApp. 2. Envia-o [nome], a partir do seu número. Para isso, primeiro tem de ativar o seu número no separador Contabilidade."
+Two ways to get it into accounting (confirmed by Vasco, 8 Dec 2026): (1) the driver sends it from **his own number** to our WhatsApp; or (2) the fleet manager sends it from **their** number, after **activating their number in the Contabilidade tab**.
+**But only way (1) clears "Pendente" in Pagamentos em lote:** when the fleet manager sends it, the receipt reaches accounting but the system can't tell which driver it belongs to, so it stays "Pendente". When the driver sends it from his own number, the system links it to him (confirmed by Vasco, 8 Dec 2026).
+**Answer:** "Há duas formas: 1. O motorista envia o recibo verde a partir do número dele para o nosso WhatsApp. 2. Envia-o [nome], a partir do seu número. Para isso, primeiro tem de ativar o seu número no separador Contabilidade. Atenção: só quando é o motorista a enviar é que o sistema sabe de quem é o recibo, e só assim deixa de aparecer como "Pendente" em Pagamentos em lote."
 
 ### "Os motoristas não estão selecionáveis para pagamento"
 **Answer:** "Isso acontece quando os motoristas já estão num ficheiro de pagamento gerado. Pode ver os ficheiros gerados no botão dos ficheiros." ➡️ If they paid from the wrong company, escalate (call).
