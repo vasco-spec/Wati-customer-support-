@@ -197,6 +197,10 @@ A customer who picked "Revolut Business" but just wants a file must add a conta 
 Nothing is sent automatically. With **"Revolut"** (file): select the drivers, generate the file, import it into Revolut. With **"Revolut Business"** (API): select the drivers and click **"Enviar pagamentos para a Revolut"**; only the selected drivers are paid, and drivers already paid that week are skipped (checked in the frontend code, 8 Dec 2026).
 **Answer (Revolut Business):** "Sim, é a pedido. Com a Revolut Business, em Pagamentos em lote seleciona os motoristas que quer pagar e clica em "Enviar pagamentos para a Revolut". Só são enviadas as transferências dos motoristas selecionados, e os que já foram pagos nessa semana são ignorados."
 
+### "Os recibos verdes aparecem como Pendente em Pagamentos em lote, mas já os registei"
+The "Recibo verde" column shows **"Pendente"** until the driver sends the recibo verde by **WhatsApp, to the same number where they receive the payment slip (talão)** (confirmed by Vasco, 8 Dec 2026).
+**Answer:** "Aparecem como "Pendente" porque os motoristas ainda não enviaram o recibo verde pelo WhatsApp, no mesmo número onde recebem o talão de pagamento. Assim que cada motorista enviar o recibo para esse número, deixa de estar pendente."
+
 ### "Os motoristas não estão selecionáveis para pagamento"
 **Answer:** "Isso acontece quando os motoristas já estão num ficheiro de pagamento gerado. Pode ver os ficheiros gerados no botão dos ficheiros." ➡️ If they paid from the wrong company, escalate (call).
 
