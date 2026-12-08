@@ -28,6 +28,10 @@ Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to 
 Tell them about the new **Anúncios de Viaturas** feature (confirmed by Vasco, 7 Dec 2026): Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio; drivers request the car there.
 **Answer:** "Temos uma novidade, os Anúncios de Viaturas. Pode anunciar as suas viaturas em Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio, e os motoristas interessados fazem o pedido por lá. Neste vídeo mostramos o processo completo, do anúncio ao pedido do motorista: https://drive.google.com/file/d/1N8FBK0nqmRvifBCdH-zxyp0MxtwFg03N/view"
 
+### "Os 20% só se pagam se o motorista fechar o contrato?" (Anúncios de Viaturas)
+Yes: the 20% is only paid after the deal with the driver is closed (confirmed by Vasco, 8 Dec 2026).
+**Answer:** "Sim, os 20% só são pagos depois de o negócio com o motorista estar fechado."
+
 ### "A frota pode emitir os recibos verdes pelos motoristas (pela App)?"
 Not yet: today **only the driver can issue it, through the App**. The team is working on letting the fleet do it (there's a Jira ticket); don't give a date (confirmed by Raffa, 7 Dec 2026). Before escalating questions like this, check Jira and the frontend code first.
 Vasco's version (7 Dec 2026): if they want, the fleet can log in to each driver's App and issue it there, but it takes a lot of time; once recibos verdes are embedded in the fleet back office they can do it there.
