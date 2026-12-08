@@ -13,9 +13,10 @@ T=/home/user/Wati-customer-support-/tools
 |---|---|
 | `quick.mjs` | Scans open/pending conversations from the last 3 days → `quick.json` |
 | `quickreport.py` | Reads `quick.json`, prints new/changed chats and window-closing times |
-| `waiting.sh` | Every open chat whose last message is from the customer (plus `FOLLOWUP-DUE` lines) |
+| `waiting.sh` | Every open chat whose last message is from the customer (whole message, lines joined with ⏎) (plus `FOLLOWUP-DUE` lines) |
+| `msgs.awk` | Joins `conv.mjs` output into one line per message (used by `safesend.sh` and `waiting.sh`) |
 | `conv.mjs <n> <conv>` | Last `n` messages of a conversation |
-| `safesend.sh <conv> <file> "<start>"` | Sends `file` only if the customer's last message starts with `<start>` and no team member wrote in the last 5 messages |
+| `safesend.sh <conv> <file> "<start>"` | Sends `file` only if the customer's last message starts with `<start>` and no team member wrote in the last 5 minutes (`TEAM_WINDOW_MIN`, default 5); older team messages don't block |
 | `send.mjs <conv> <file>` | Sends a text file as a message (no checks: check first) |
 | `closeinactive.mjs [hours]` | Inactivity rules: closes finished chats, prints `FOLLOWUP-DUE` / `MILTON-DUE`; `--mark-followup <conv>` records a follow-up in `followups.json` (current directory, or `SUPPORT_STATE_DIR`) |
 | `followup.mjs <conv> <afterMsgId> <file> <waitSec>` | Waits, then sends a follow-up only if the customer hasn't written since |
