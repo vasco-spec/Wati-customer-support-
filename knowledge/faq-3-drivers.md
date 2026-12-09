@@ -33,7 +33,9 @@ Yes: the 20% is only paid after the deal with the driver is closed (confirmed by
 **Answer:** "Sim, os 20% só são pagos depois de o negócio com o motorista estar fechado."
 
 ### "O anúncio ficou sem foto" (Anúncios de Viaturas)
-The fleet doesn't add the photo. Tag Raffa (`<@U07M880N858>`) in #cs asking him to add a stock image to that fleet's listing; when he reacts ✅, tell the customer the photo is there (confirmed by Vasco, 9 Dec 2026).
+The fleet doesn't add the photo. **At midnight the system runs a process that looks at the car names without an image and generates an image for them automatically** (confirmed by Raffa, 9 Dec 2026). So a listing published during the day gets its image that night.
+**Answer:** "Sobre a foto do anúncio: o sistema gera automaticamente, durante a noite, uma imagem para as viaturas que não têm foto. Se ainda não a vir amanhã, diga-me."
+If the image is still missing the day after, tag Raffa (`<@U07M880N858>`) in #cs.
 
 ### "A frota pode emitir os recibos verdes pelos motoristas (pela App)?"
 Not yet: today **only the driver can issue it, through the App**. The team is working on letting the fleet do it (there's a Jira ticket); don't give a date (confirmed by Raffa, 7 Dec 2026). Before escalating questions like this, check Jira and the frontend code first.
