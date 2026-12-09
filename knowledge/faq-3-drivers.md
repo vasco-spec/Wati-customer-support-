@@ -32,6 +32,9 @@ Tell them about the new **Anúncios de Viaturas** feature (confirmed by Vasco, 7
 Yes: the 20% is only paid after the deal with the driver is closed (confirmed by Vasco, 8 Dec 2026).
 **Answer:** "Sim, os 20% só são pagos depois de o negócio com o motorista estar fechado."
 
+### "O anúncio ficou sem foto" (Anúncios de Viaturas)
+The fleet doesn't add the photo. Tag Raffa (`<@U07M880N858>`) in #cs asking him to add a stock image to that fleet's listing; when he reacts ✅, tell the customer the photo is there (confirmed by Vasco, 9 Dec 2026).
+
 ### "A frota pode emitir os recibos verdes pelos motoristas (pela App)?"
 Not yet: today **only the driver can issue it, through the App**. The team is working on letting the fleet do it (there's a Jira ticket); don't give a date (confirmed by Raffa, 7 Dec 2026). Before escalating questions like this, check Jira and the frontend code first.
 Vasco's version (7 Dec 2026): if they want, the fleet can log in to each driver's App and issue it there, but it takes a lot of time; once recibos verdes are embedded in the fleet back office they can do it there.
