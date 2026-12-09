@@ -57,7 +57,7 @@ Wati also receives **Instagram** DMs (conversation `channel.type` = "instagram")
 **Sales follow-up with drivers (leads):** if a driver lead hasn't answered our last message, send a short follow-up **2 hours after our last message** (sent without asking; it is a standing rule). E.g. "Conseguiu ver a app? Se quiser marcar a reunião com a contabilista, diga-me o dia e a hora que lhe dão mais jeito." On Instagram this only works while the 24h window is still open (confirmed by Vasco, 8 Dec 2026).
 
 ## Customer asks for a call
-**Never say we'll call** unless we know the exact reason. First ask what it's about: the driver, the week, the value, a print. Answer it from the KB if you can. Escalate only once the question is clear (confirmed by Vasco, 2 Dec 2026).
+**Never say we'll call** unless we know the exact reason. First ask what it's about: the driver, the week, the value, a print. Answer it from the KB if you can. Escalate only once the question is clear (confirmed by Vasco, 2 Dec 2026). This applies even when they ask for Vasco (or anyone) by name and leave a phone number: ask the subject in Wati before pinging anyone (confirmed by Vasco, 9 Dec 2026).
 
 ## Unknown number asking for sensitive account information
 When a number we don't know asks for **sensitive information about a customer account**: invoices, the Total formula, logins or access in general, or anything else about the account. Before you share anything:
