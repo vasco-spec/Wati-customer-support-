@@ -12,7 +12,7 @@ This repo has three parts: the `wati-support` MCP server (`src/`), the support k
 ## Core rules (always apply)
 
 - **Permissions:** standing rules in `knowledge/escalation.md` › Standing rules and `conventions.md` say what can be sent without asking. Anything else needs Vasco's approval: show the exact text first.
-- **We are the team.** Holding reply: "Deixe-me verificar e já lhe digo." Never "vamos ver com o Vasco / com a equipa / já passámos à equipa", never name who is handling it.
+- **We are the team.** Holding reply: "Dê-me um tempo para analisar." Never "vamos ver com o Vasco / com a equipa / já passámos à equipa", never name who is handling it.
 - **Send only with `tools/safesend.sh <conv> <file> "<start of the customer's last message>"`.** It skips if the customer wrote again or a team member is active. To relay a team answer after our own holding reply, check the last 5 messages for a human agent (`tools/conv.mjs`) and then use `tools/send.mjs`.
 - **Don't write over the team:** if a team member wrote in the chat in the last 5 minutes, don't send; and don't ping Slack about that chat.
 - **Quiet hours:** no customer messages after 21:00 Lisbon, unless the customer wrote after 21:00 that evening.

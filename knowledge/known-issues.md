@@ -6,7 +6,7 @@
 
 | Since | Affects | Status / what to tell customers |
 |---|---|---|
-| 7 Dec 2026 | Mapa de Recibos Verdes | Weeks with a negative payment are counted as negative, so the Saldo can go below zero. Should count 0 € (SCRUM-234, with the tech team). Tell customers: "Deixe-me verificar e já lhe digo"; don't promise a fix date. (confirmed by Vasco, 7 Dec 2026) |
+| 7 Dec 2026 | Mapa de Recibos Verdes | Weeks with a negative payment are counted as negative, so the Saldo can go below zero. Should count 0 € (SCRUM-234, with the tech team). Tell customers: "Dê-me um tempo para analisar."; don't promise a fix date. (confirmed by Vasco, 7 Dec 2026) |
 
 ## Weekly rhythm
 
