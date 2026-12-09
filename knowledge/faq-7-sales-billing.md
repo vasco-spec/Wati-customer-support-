@@ -2,6 +2,14 @@
 
 Customer questions in Portuguese, answers as the team gives them. Style rules: answer-style.md.
 
+### "Conseguem igualar o preço de [concorrente]?" (e.g. another fleet app's association/partner price)
+**We never match a competitor's price** (confirmed by Vasco, 9 Dec 2026). Don't promise any discount. Points Vasco used:
+- at that price our company isn't viable: we couldn't keep the support and continuous development we give; cheap apps often just hand over the software without updates or support;
+- many of those apps are tied to a fleet owner, so be careful with the apps on the market;
+- (if it's an association's partner price) that association asked us for a partnership and we decided not to join, we have different views for this market;
+- turn it into an offer: if they want to cut costs, we have accounting services, and customers get a discounted pack Software de Gestão de Pagamentos + Contabilidade → offer a meeting with our accountant (Meet link + attendee).
+Send a holding reply and let Vasco answer if he's around; this is a sales conversation.
+
 ### "Qual o preço? Têm período de teste?"
 ➡️ **Prices (confirmed by Vasco, 24 Nov 2026): all our prices exclude VAT (+23%). Minimum 32 € /month; 2 € per driver per week, plus VAT.** Always add that VAT is deductible, so it is not a cost for the company. For new leads still offer the demo call (Milton). **A customer's current monthly amount: always check the HubSpot deal `amount` (ex-VAT); HubSpot is the ground truth** (confirmed by Vasco, 24 Nov 2026).
 
