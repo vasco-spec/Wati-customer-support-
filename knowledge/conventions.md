@@ -98,6 +98,7 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 - Other weekdays: every 30 minutes from 08:00 to midnight, plus one check at 05:00 and one at 07:00.
 - Weekends: every hour.
 - While a conversation is active, keep an eye on it more often until it goes quiet.
+- **While a Slack ping is waiting for an answer** (a customer asked, we sent a holding reply and pinged #cs or #pedidos-contabilidade), check every 5 minutes from 08:00 to 21:00, whatever the day, so the answer reaches the customer quickly. Go back to the normal schedule once every open ping is answered (Vasco, 2026-12-09).
 - Checking a conversation means: read the customer's replies, check whether a team member replied, decide whether it needs a Slack thread, and read any reply on its open Slack thread.
 
 ## Open cases list (confirmed by Vasco, 2026-12-07)
