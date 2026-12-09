@@ -79,6 +79,9 @@ The reports are sent from a **different number** than this support chat: **+351 
 
 ### "Como automatizo a criação de contratos?" / "não consigo pôr os dados dos motoristas e carros nos contratos"
 **Answer** (the team's quick reply, Nov 2026): "Se quiser saber como automatizar a criação de contratos, tem aqui este vídeo que explica bem: https://www.loom.com/share/24745886536947268e386828879eb140"
+
+### "Têm um modelo de contrato de aluguer de viatura?"
+**Answer:** yes, we can send a Word car-rental contract template (aluguer de veículo sem condutor) for the customer to fill in. Always add, in the same message: "Nota importante: não somos advogados. Este modelo serve apenas como ponto de partida, e recomendamos sempre que peça a um advogado para o rever antes de o usar." Ask Vasco for the current file if you don't have it (confirmed by Vasco, 2026-12-09).
 **Vehicle data in contracts (e.g. comodato):** the automation only fills in the **driver's** data. Vehicle data isn't filled in automatically yet, but the customer can **upload the vehicle documents in the Viaturas tab**. (Confirmed by Vasco, Nov 2026.)
 **Answer:** "De momento a automação preenche apenas os dados do motorista. Os dados do veículo ainda não são preenchidos automaticamente, mas pode carregar os documentos da viatura no separador Viaturas."
 
