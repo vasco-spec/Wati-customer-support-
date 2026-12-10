@@ -29,6 +29,12 @@ Not yet: we're waiting on Atlante to finish the integration on their side. They'
 ### "Não encontro a POP na lista de plataformas" / "Quando vamos ter integração da POP?"
 POP is supported. In Plataformas (https://galgosheets-backoffice-v2.netlify.app/platforms), top right, "Adicionar Plataformas". If POP isn't in the list, ask them to **refresh the page** (about 20 customers have already added it). (Confirmed by Vasco, 17 Nov 2026.)
 
+### "Podem remover a plataforma X?" / "Já não usamos a Miio"
+The customer removes it themselves (confirmed by Vasco, 10 Dec 2026). **Answer:** "Para remover a <plataforma> basta entrar em https://app.galgosheets.com/platforms, clicar na <plataforma>, depois nos 3 pontinhos e em Eliminar."
+
+### "Qual o portal da EDP / EDP Charge para os consumos?"
+EDP has no sync: if the customer only sees the charges in the EDP Charge app, they type the values by hand in the EDP column of the Cálculo (confirmed by Vasco, 10 Dec 2026). We don't know or advise on EDP's own portals.
+
 ### "Podem incluir a VLOZ?"
 VLOZ is **not supported yet** (confirmed by Vasco, 30 Nov 2026). **Answer:** "De momento ainda não temos integração com a VLOZ."
 
