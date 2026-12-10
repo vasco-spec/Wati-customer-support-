@@ -102,6 +102,8 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 - Weekends: every hour.
 - While a conversation is active, keep an eye on it more often until it goes quiet.
 - **While a Slack ping is waiting for an answer** (a customer asked, we sent a holding reply and pinged #cs or #pedidos-contabilidade), check every 5 minutes from 08:00 to 21:00, whatever the day, so the answer reaches the customer quickly. Go back to the normal schedule once every open ping is answered (Vasco, 2026-12-09).
+- **Bugs don't keep a ping open** (confirmed by Vasco, 2026-12-10). For a bug, check Jira for a ticket; if there isn't one, create it (SCRUM, type Bug, label `suporte`). Then tell the customer we have registered it and are working on it, and that we will let them know when it is fixed. From then on the case waits on the ticket, not on a Slack answer, so it doesn't count as an open ping for the 5-minute schedule. Tell the customer when the ticket is done.
+- **Read open threads directly.** A Slack search filtered by time (`after:`) misses replies inside threads. On every check, open the thread of each open ping.
 - Checking a conversation means: read the customer's replies, check whether a team member replied, decide whether it needs a Slack thread, and read any reply on its open Slack thread.
 
 ## Open cases list (confirmed by Vasco, 2026-12-07)
