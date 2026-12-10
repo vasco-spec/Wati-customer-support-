@@ -27,8 +27,8 @@ Check in which week it was charged (Mapa de Cauções / Dívidas shows the week)
 **Answer:** "Basta ir a Cálculo de Pagamentos e selecionar a semana que quer analisar. Este vídeo explica bem: https://www.loom.com/share/f6921e3c20b44f65a680d1c89993509b"
 
 ### "Preciso do histórico de um motorista de meses antes da migração" / "consigo ver no sistema novo?"
-Data from **before the customer migrated** to the new system is **not in the new system**. They can see it in the **old system**: log in at **app-galgosheets.com** with their usual login. (Confirmed by Vasco, 19 Nov 2026.)
-**Answer:** "Esse histórico não está no sistema novo. Para o consultar, basta entrar no sistema antigo em app-galgosheets.com com o seu login."
+Data from **before the customer migrated** to the new system is **not in the new system**. They can see it in the **old system**: https://app-galgosheets.netlify.app/platform (login with the same email), then the history page https://app-galgosheets.netlify.app/history. (Confirmed by Vasco, 19 Nov 2026; link corrected by Vasco, 10 Dec 2026: `app-galgosheets.com` does not open.) If the customer can't log in, don't handle the password: bring it to Vasco.
+**Answer:** "Esse histórico não está no sistema novo. Para o consultar, basta entrar no sistema antigo em https://app-galgosheets.netlify.app/platform com o mesmo email e depois ir ao histórico: https://app-galgosheets.netlify.app/history"
 
 ### "Qual o total da Prio / Via Verde / Uber da semana?" / "How to check the overall Prio from last week"
 In Calcular Pagamentos, every column (consumptions like Prio and Via Verde, earnings like Uber and Bolt) shows **the total for the whole fleet at the top of the column**. For a past week, select that week first. (Confirmed by the team, Nov 2026.)
