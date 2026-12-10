@@ -29,3 +29,5 @@ T=/home/user/Wati-customer-support-/tools
 | `slackbot.mjs <channel> <file> [thread_ts]` | Posts as the GalgoSheets Support bot |
 | `slackdel.mjs <channel> <ts>` | Deletes a Slack message we shouldn't have sent |
 | `kb-index.mjs` | Regenerates `knowledge/INDEX.md` (run inside the repo after editing `knowledge/`) |
+
+- `bcast.mjs <whatsappNumber> [pageSize]`: last messages of a contact including the text of campaigns (broadcasts) we sent, which `conv.mjs` hides. Read it before answering a reply to a campaign.
