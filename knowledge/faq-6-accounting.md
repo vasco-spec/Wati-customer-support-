@@ -55,6 +55,10 @@ New drivers usually work **in a slot for a fleet operator**. If they don't have 
 **What it is:** drivers request their recibos verdes **automatically in an app** (https://galgosheets-drivers.netlify.app); they don't have to issue them by hand. Fleets with many drivers can offer it to them. (Confirmed by Vasco, 18 Nov 2026.)
 **Pitch:** "Temos uma nova funcionalidade que permite aos motoristas pedir os recibos verdes de forma automática, numa app. Como tem muitos motoristas, gostaria de ver como funciona?" If they say yes, book a call (invite to Vasco/Milton and the customer). Only send it to the fleets Vasco names.
 
+### Recibo verde not issued: the TVDE activity isn't open in the driver's AT account
+When the bot posts in #pedidos-contabilidade that the automatic issue failed because the activity ("Atividade exercida") doesn't exist in the account, tell the driver the recibo verde wasn't issued because the TVDE activity isn't open at the Finanças, and offer to open the right TVDE activity for them. Only if they say yes, tell them it costs 30 € (confirmed by Vasco, 11 Dec 2026).
+**Answer:** "O seu recibo verde não foi emitido porque a atividade de TVDE não está aberta nas Finanças. Se quiser, podemos abrir a atividade certa para TVDE por si. Quer que avancemos?" If yes: "Este serviço tem um custo de 30 €."
+
 ### "Devo abrir atividade (trabalhador independente) ou ENI?"
 The team's position (Vasco, Nov 2026):
 - The difference is mostly **legal setup**: trabalhador independente (TI) registers with a **CIRS** activity code, ENI with a **CAE** code. ⚠️ Vasco wrote "Ciara"; we read it as CIRS.
