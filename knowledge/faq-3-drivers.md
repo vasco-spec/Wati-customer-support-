@@ -28,6 +28,10 @@ Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to 
 Tell them about the new **Anúncios de Viaturas** feature (confirmed by Vasco, 7 Dec 2026): Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio; drivers request the car there.
 **Answer:** "Temos uma novidade, os Anúncios de Viaturas. Pode anunciar as suas viaturas em Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio, e os motoristas interessados fazem o pedido por lá. Neste vídeo mostramos o processo completo, do anúncio ao pedido do motorista: https://drive.google.com/file/d/1N8FBK0nqmRvifBCdH-zxyp0MxtwFg03N/view"
 
+### "Onde vejo os motoristas que me contactaram pelo site?" (Anúncios de Viaturas)
+The drivers' requests are in the back office, on the /viaturas page, Anúncios section: select the listing and click "Ver detalhes" to see the name and phone each driver left (confirmed by Raffa, 11 Dec 2026).
+**Answer:** "Os contactos estão no back office, em Viaturas > Anúncios. Selecione o anúncio e clique em "Ver detalhes": aparece o nome e o telefone que cada motorista deixou."
+
 ### "Os 20% só se pagam se o motorista fechar o contrato?" (Anúncios de Viaturas)
 Yes: the 20% is only paid after the deal with the driver is closed (confirmed by Vasco, 8 Dec 2026).
 **Answer:** "Sim, os 20% só são pagos depois de o negócio com o motorista estar fechado."
