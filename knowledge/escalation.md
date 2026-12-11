@@ -60,6 +60,8 @@ Wati also receives **Instagram** DMs (conversation `channel.type` = "instagram")
 - **Booking the influencer demo** (confirmed by Milton, 10 Dec 2026): also ask the influencer for their **email**, and book a **30-minute** meeting inside the "Demo block" or "Call/demo" blocks of Milton's calendar (see his "Weekly plan" calendar). Create the Google Meet with the influencer and Milton as attendees.
 - **If it isn't clear which message they got** (e.g. a bare "Sim"), send a reply that fits both: the driver app plus a question about a day and time for the 15 minutes.
 
+**Leads: always end by suggesting a meeting** (confirmed by Vasco, 11 Dec 2026): every answer to a new lead (fleet or driver, any channel) ends by suggesting a quick meeting and asking what day and time suit them. Instagram drivers are the exception (no meeting; driver-app info only, per Milton above).
+
 **Sales follow-up with drivers (leads):** if a driver lead hasn't answered our last message, send a short follow-up **2 hours after our last message** (sent without asking; it is a standing rule). E.g. "Conseguiu ver a app? Se quiser marcar a reunião com a contabilista, diga-me o dia e a hora que lhe dão mais jeito." On Instagram this only works while the 24h window is still open (confirmed by Vasco, 8 Dec 2026).
 
 ## Customer asks for a call
