@@ -11,6 +11,7 @@ Customer questions in Portuguese, answers as the team gives them. Style rules: a
 Send a holding reply and let Vasco answer if he's around; this is a sales conversation.
 
 ### "Qual o preço? Têm período de teste?"
+**!!! NEVER GIVE PRICES TO A LEAD** (confirmed by Vasco and Milton, 10 Dec 2026). A new lead (fleet or driver) who asks for the price gets no price: only try to book a demo, e.g. "Podemos marcar uma demonstração rápida para lhe mostrar a plataforma e indicar o valor certo para o seu caso. Que dia e horário lhe dá jeito?". The prices below are for existing customers only.
 ➡️ **Prices (confirmed by Vasco, 24 Nov 2026): all our prices exclude VAT (+23%). Minimum 32 € /month; 2 € per driver per week, plus VAT.** Always add that VAT is deductible, so it is not a cost for the company. For new leads still offer the demo call (Milton). **A customer's current monthly amount: always check the HubSpot deal `amount` (ex-VAT); HubSpot is the ground truth** (confirmed by Vasco, 24 Nov 2026).
 
 ### "Quanto custa a app de Registo de Horas (Time Tracker)?"
@@ -18,7 +19,7 @@ Send a holding reply and let Vasco answer if he's around; this is a sales conver
 **Answer:** "A app de Registo de Horas custa 1,5 € por motorista por mês + IVA. O IVA é dedutível, por isso não é um custo para a empresa."
 **Android or iOS?** Android only for now; it runs on the driver's phone, no tablet needed (confirmed by Vasco, 4 Dec 2026). Answer: "De momento só está disponível para Android. Corre no telemóvel do motorista."
 **"Fechei o dia e quero voltar a trabalhar mais 1–2 horas"**: closing the day is permanent and can't be reopened. Instead of closing the day, the driver adds a stop/pause (e.g. for dinner) and resumes later (confirmed by Vasco, 4 Dec 2026). Answer: "Em vez de fechar o dia, registe uma pausa (por exemplo, para jantar) e depois retome o turno. Fechar o dia é definitivo: depois de fechado, já não dá para reabrir."
-**Can the fleet owner/operator see the users of the app?** Not yet: the fleet owner has no access for now. The integration with the fleet back office is in progress; ask Raffa for the status/estimate before giving a date (confirmed by Vasco, 3 Dec 2026). Raffa (3 Dec): back-office access expected **next week**; the fleet owner will see **all drivers associated with the company** who use the app. Give it as an estimate, not a promise.
+**Can the fleet owner/operator see the users of the app?** Not yet: the fleet owner has no access for now. The integration with the fleet back office is in progress; ask Raffa for the status/estimate before giving a date (confirmed by Vasco, 3 Dec 2026). Raffa (3 Dec): back-office access expected **next week**; the fleet owner will see **all drivers associated with the company** who use the app. Give it as an estimate, not a promise. Update: fleet access to the Registo de Horas reports expected **from 11 Dec 2026** (confirmed by Raffa, 10 Dec 2026); still give it as an estimate and ask Raffa where the fleet finds it before explaining. Update 11 Dec 2026: not live yet; Raffa will announce in #cs when the page is deployed. Don't tell customers anything until then (confirmed by Raffa, 11 Dec 2026).
 
 ### "Quanto custa o apoio à inscrição no IMT (licença de operador TVDE) e nas apps?"
 ➡️ **220 € + IVA** (confirmed by Vasco, 3 Dec 2026). Same VAT rule as above.

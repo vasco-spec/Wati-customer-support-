@@ -37,6 +37,10 @@ The fleet doesn't add the photo. **At midnight the system runs a process that lo
 **Answer:** "Sobre a foto do anúncio: o sistema gera automaticamente, durante a noite, uma imagem para as viaturas que não têm foto. Se ainda não a vir amanhã, diga-me."
 If the image is still missing the day after, tag Raffa (`<@U07M880N858>`) in #cs.
 
+### "Dá para colocar a cor do carro no anúncio?" (Anúncios de Viaturas)
+Not yet: the car colour can't be set in the listing (confirmed by Raffa, 11 Dec 2026). Don't give a date.
+**Answer:** "Por enquanto ainda não é possível indicar a cor do carro no anúncio."
+
 ### "A frota pode emitir os recibos verdes pelos motoristas (pela App)?"
 Not yet: today **only the driver can issue it, through the App**. The team is working on letting the fleet do it (there's a Jira ticket); don't give a date (confirmed by Raffa, 7 Dec 2026). Before escalating questions like this, check Jira and the frontend code first.
 Vasco's version (7 Dec 2026): if they want, the fleet can log in to each driver's App and issue it there, but it takes a lot of time; once recibos verdes are embedded in the fleet back office they can do it there.
