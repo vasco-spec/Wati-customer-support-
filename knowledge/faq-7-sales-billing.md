@@ -7,7 +7,7 @@ Customer questions in Portuguese, answers as the team gives them. Style rules: a
 - at that price our company isn't viable: we couldn't keep the support and continuous development we give; cheap apps often just hand over the software without updates or support;
 - many of those apps are tied to a fleet owner, so be careful with the apps on the market;
 - (if it's an association's partner price) that association asked us for a partnership and we decided not to join, we have different views for this market;
-- turn it into an offer: if they want to cut costs, we have accounting services, and customers get a discounted pack Software de Gestão de Pagamentos + Contabilidade → offer a meeting with our accountant (Meet link + attendee).
+- turn it into an offer: if they want to cut costs, we have accounting services, and customers get a discounted pack Software de Gestão de Pagamentos + Contabilidade → offer a meeting (Meet link + attendee; accounting meetings are with Vasco, vasco@galgosheets.com, confirmed 12 Dec 2026).
 Send a holding reply and let Vasco answer if he's around; this is a sales conversation.
 
 ### "Qual o preço? Têm período de teste?"
