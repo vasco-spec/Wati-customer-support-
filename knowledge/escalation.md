@@ -116,3 +116,5 @@ Before passing it to Vasco, ask the customer: (1) what each column does: **adds 
 ## Autos completos accounts and legal-compliance requests
 - **Any request to open an Autos completos account (new user/access for the Autos) → ping Raffa in #cs** (confirmed by Vasco, 4 Dec 2026). This is account creation, not a login problem; login/password problems still go to Vasco.
 - **Feature requests that touch the law** (working hours, driving/rest times, reopening a closed day in the Registo de Horas): never agree or say "faz todo o sentido". Acknowledge neutrally ("Obrigado, vamos analisar") and bring it to Vasco: it must be checked against the law first (confirmed by Vasco, 4 Dec 2026).
+
+- **Questions about GalgoSheets' own invoices to customers** (a missing invoice, e.g. not showing in their accounting) → **Vasco in #cs**, not Sandra (confirmed by Vasco, 13 Dec 2026).

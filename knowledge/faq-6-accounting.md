@@ -103,3 +103,12 @@ In the back office: **Contabilidade → Movimentos** (https://galgosheets-backof
 
 ### Booking the accountant
 ➡️ Offer a virtual meeting, propose a time, and **escalate to schedule it**. Don't confirm a time on the accountant's behalf.
+
+## Driver issues green receipts exempt under art. 53 CIVA: does the fleet still charge VAT?
+**Answer:** "Mesmo que os recibos verdes do motorista sejam isentos de IVA (artigo 53.º), tem de cobrar na mesma o IVA da plataforma." (confirmed by Sandra, 13 Dec 2026)
+
+## Where do accounting clients send the monthly SAF-T (e.g. from Bolt)?
+**Answer:** by email to solucoescomsimplicidade@gmail.com (confirmed by Sandra, 13 Dec 2026).
+
+## Accounting client sends expense invoices/receipts to the support WhatsApp
+They must send them to the **invoices WhatsApp number**, not the support number (confirmed by Vasco, 13 Dec 2026). The number is not in the KB yet: ask Vasco and add it here.
