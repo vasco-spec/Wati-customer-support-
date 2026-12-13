@@ -173,6 +173,10 @@ Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the c
 **If a card isn't present, it's because it has no consumption** registered yet. Once it has consumption, it appears and can be assigned to the driver in Veículos e Cartões (confirmed by Vasco, 23 Nov 2026). **If the card does have consumption, it is in GalgoSheets**: it's probably already assigned to a driver, so the customer can't find it in the unassigned list. Ask Vasco to look it up in the account and tell the customer which driver it's on (e.g. "o cartão já está associado ao motorista X").
 **Answer:** "Se o cartão não aparece para associar, é porque ainda não tem consumos registados no sistema. Assim que tiver consumos, o cartão aparece e pode associá-lo ao motorista."
 
+### "Queremos ficar com o desconto da Prio/Repsol e não o passar ao motorista" / "dá para subir o valor do combustível por litro?"
+The fleet can set a **discount per litre**: a value in cents for each litre of fuel. It can be a **negative discount**, which adds a cost per litre to the driver's base value (so the fleet keeps its Prio/Repsol discount). Video: https://www.loom.com/share/53e362626e1d40c693972429519ff360 (confirmed by Vasco, 13 Dec 2026). Not to be confused with a "Desconto Combustível" column some fleets add to the formula for other campaigns.
+**Answer:** "Pode aplicar um desconto por litro: atribui um valor em cêntimos por cada litro de combustível. Se puser um valor negativo, em vez de desconto é adicionado um custo por litro ao valor base do motorista. Este vídeo explica como: https://www.loom.com/share/53e362626e1d40c693972429519ff360"
+
 ### "O motorista usa 2 carros/cartões" / "carro partilhado"
 **Answer:** "Isso configura-se facilmente em Veículos e Cartões — basta atribuir o cartão/matrícula ao motorista certo. Este vídeo explica (a partir do minuto 0:43): https://www.loom.com/share/247137ff644847fb845bc8d68fc08f88"
 
