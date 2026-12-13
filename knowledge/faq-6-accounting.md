@@ -112,3 +112,12 @@ In the back office: **Contabilidade → Movimentos** (https://galgosheets-backof
 
 ## Accounting client sends expense invoices/receipts to the support WhatsApp
 They must send them to the **invoices WhatsApp number**, not the support number (confirmed by Vasco, 13 Dec 2026). The number is not in the KB yet: ask Vasco and add it here.
+
+## Fleet pays the same driver into different bank accounts: is that a problem?
+**Answer:** "Não tem implicação; só precisa de ter o recibo verde para justificar a saída de dinheiro." (confirmed by Vasco, 13 Dec 2026)
+
+## Can the fleet keep paying drivers based on the GalgoSheets formula?
+**Answer:** Yes (confirmed by Vasco, 13 Dec 2026).
+
+## How do drivers' green receipts reach the accountant / the Contabilidade page?
+**Answer:** "Os recibos verdes, desde que o motorista os envie para o número de WhatsApp onde recebe o recibo de vencimento, passam automaticamente para a página de contabilidade." (confirmed by Vasco, 13 Dec 2026)
