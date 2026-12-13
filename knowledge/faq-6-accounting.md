@@ -107,7 +107,7 @@ In the back office: **Contabilidade → Movimentos** (https://galgosheets-backof
 ## Driver issues green receipts exempt under art. 53 CIVA: does the fleet still charge VAT?
 **Answer:** "Mesmo que os recibos verdes do motorista sejam isentos de IVA (artigo 53.º), tem de cobrar na mesma o IVA da plataforma." (confirmed by Sandra, 13 Dec 2026)
 
-Follow-up "on the amount I pay the driver, do I add VAT?": "Deve continuar a cobrar o IVA aos motoristas. Não tem nada a ver com o recibo verde que o motorista lhe faz." (confirmed by Vasco, 13 Dec 2026)
+Follow-up "on the amount I pay the driver, do I add VAT?": "No valor que paga ao motorista (recibo verde isento, artigo 53.º) não deve acrescentar IVA." (confirmed by Sandra, 13 Dec 2026). The fleet keeps charging VAT to drivers on what it charges them; that has nothing to do with the driver's recibo verde (confirmed by Vasco, 13 Dec 2026).
 
 ## Where do accounting clients send the monthly SAF-T (e.g. from Bolt)?
 **Answer:** they can send it through this WhatsApp (support chat) (confirmed by Vasco, 13 Dec 2026, replacing the earlier email answer solucoescomsimplicidade@gmail.com). Interactions with accounting clients go through the platform.
