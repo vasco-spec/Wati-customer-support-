@@ -92,6 +92,10 @@ Two places: (1) **Mapa de Cauções**: delete the caução value registered in t
 In the **Mapa de Cauções**. A future week can only be used once it exists: wait until **Monday** to register it in the new week. Before that, the most they can do is register a **caução deduction (abate de caução)** in the latest existing week (confirmed by Vasco, 3 Dec 2026).
 **Answer:** "Isso faz-se no Mapa de Cauções. Para ficar na próxima semana, tem de esperar por segunda-feira para o registar. Por agora, o máximo que pode fazer é registar um abate de caução na semana de <última semana>."
 
+### "Vou devolver a caução a um motorista (ex: deixou de trabalhar): como fica no relatório de pagamento?"
+To return a caução **and have it show on the driver's payment report**, register the amount to return in the **"Caução" column with a minus sign** (e.g. -125 €). If they only register it in the Mapa de Cauções, it does **not** show on the payment report (confirmed by Vasco, 13 Dec 2026).
+**Answer:** "Para o abate aparecer no relatório de pagamento do motorista, registe o valor a devolver na coluna \"Caução\" com sinal menos (ex: -125 €). Se registar só no Mapa de Cauções, não aparece no relatório de pagamentos."
+
 ### "O motorista vai ver no relatório o abate/devolução da caução ou a dívida que registei à mão?"
 No. **Manual changes in the Mapa de Cauções and the Mapa de Dívidas don't show on the driver's report** (confirmed by Vasco, 4 Dec 2026). Tell the customer to let the driver know directly.
 They **are reflected in the driver's total** for that week (e.g. a caução abate), just not shown as a line on the report (confirmed by Vasco, 4 Dec 2026).
