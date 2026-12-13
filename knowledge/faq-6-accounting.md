@@ -111,7 +111,7 @@ In the back office: **Contabilidade → Movimentos** (https://galgosheets-backof
 **Answer:** by email to solucoescomsimplicidade@gmail.com (confirmed by Sandra, 13 Dec 2026).
 
 ## Accounting client sends expense invoices/receipts to the support WhatsApp
-They must send them to the **invoices WhatsApp number**, not the support number (confirmed by Vasco, 13 Dec 2026). The number is not in the KB yet: ask Vasco and add it here.
+They must send them to the **invoices WhatsApp number 965 916 524**, not the support number (confirmed by Vasco, 13 Dec 2026).
 
 ## Fleet pays the same driver into different bank accounts: is that a problem?
 **Answer:** "Não tem implicação; só precisa de ter o recibo verde para justificar a saída de dinheiro." (confirmed by Vasco, 13 Dec 2026)
