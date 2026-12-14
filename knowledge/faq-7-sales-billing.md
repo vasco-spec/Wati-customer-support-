@@ -58,7 +58,7 @@ We don't have Multibanco entity/reference payments at the moment. Answer: "De mo
 
 ### "Quero cancelar" / "cobraram-me sem eu querer"
 ➡️ **Always escalate.** Never confirm a cancellation or refund yourself. The team usually asks for feedback and may call.
-**Answer:** "Lamentamos! Vamos passar o seu pedido à equipa, que lhe responde ainda hoje."
+**Answer:** holding reply only ("Bom dia, <nome>. Recebido. Dê-me um tempo para analisar.") + ping Vasco in #cs. Don't name the team (CLAUDE.md core rule).
 
 ### "Vocês fazem integração com [nova plataforma]?" / partnerships
 ➡️ Escalate to Vasco. Offer a meeting.
