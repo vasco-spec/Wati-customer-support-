@@ -129,3 +129,5 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 - An issue that still needs action now (an answer, a fix the customer is waiting on today, a value to correct) keeps both the row and the conversation open.
 
 - **Lead or customer? Don't trust Wati's `lifecyclestage` alone.** A contact marked "lead" in Wati can be an existing customer. Someone asking how to do something in the platform (add a platform, charge Via Verde…) is a customer: answer from the KB straight away (e.g. faq-2 "Como adiciono uma nova plataforma?"), no demo offer and no question to Vasco (confirmed by Vasco, 14 Dec 2026).
+
+- **Leads are always Milton's**, even when Vasco wrote in the chat first: call/meeting times for a lead → book in Milton's calendar (Demo block / free slot) and note it in Milton's #cs thread, never ask Vasco (confirmed by Vasco, 14 Dec 2026).
