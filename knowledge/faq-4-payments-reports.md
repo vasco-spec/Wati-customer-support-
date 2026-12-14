@@ -83,6 +83,10 @@ If the customer deleted the caução from the Mapa by mistake, escalate to Vasco
 No. The caução cannot be passed on to the vehicle owner (confirmed by Vasco, 14 Dec 2026).
 **Answer:** "Sobre a caução: não é possível passar o valor da caução para o proprietário da viatura."
 
+### "Posso creditar um valor ao proprietário da viatura e pôr uma nota?"
+We can add a column for that value to the **owner's report** plus an **"Observações"** column for the note. Offer it; if the customer says yes, tag Vasco to add them (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "Podemos adicionar ao relatório do proprietário uma coluna para esse valor e uma coluna de Observações, onde escreve a nota que quiser. Quer que as adicionemos?"
+
 ### "Devolvi a caução mas o motorista continua comigo: como fica a 0?"
 In the **Mapa de Cauções**, click the driver's caução and then **"Abater caução"**. Send the manual caução video (confirmed by Vasco, 2 Dec 2026).
 **Answer:** "Para registar a devolução da caução e ela ficar a 0: vá ao Mapa de Cauções, clique na caução desse motorista e depois em \"Abater caução\". Este vídeo mostra como gerir as cauções manualmente: https://www.loom.com/share/6b64dd7dfdea4e3da3a0a203c9e2e6d3"

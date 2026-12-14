@@ -24,6 +24,11 @@ Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to 
 
 ### "Como excluo/apago um motorista que já não trabalha comigo?"
 **Answer:** "Basta excluir da lista de motoristas. Este vídeo explica bem: https://www.loom.com/share/2e77d84c328f4edd914f1965217a3188" (new video, Vasco 18 Nov 2026; the old one e3b1a53e… shows a 3-dots menu that no longer exists)
+**If the customer asks us to remove the driver** ("podem apagar o motorista X?"), Vasco deletes it: holding reply + ping Vasco (confirmed by Vasco, 14 Dec 2026).
+
+### "Quero mudar a percentagem (comissão) de um motorista" (e.g. 8% → 50%)
+The customer changes it in the **"Comissão"** column (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "Pode alterar a percentagem desse motorista na coluna Comissão."
 
 ### "Tem viaturas para alugar?" / "Quero alugar as minhas viaturas a motoristas" / "conseguiram alguma coisa sobre o aluguer de viaturas?"
 Tell them about the new **Anúncios de Viaturas** feature (confirmed by Vasco, 7 Dec 2026): Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio; drivers request the car there.
@@ -113,6 +118,10 @@ Yes. When doing the delivery (entrega) or pickup (recolha), the kilometres can b
 ### "É possível editar o auto de entrega quando houve enganos?"
 No. A finished handover (auto de entrega) can't be edited. The customer has to register the vehicle return (recolha) and do the handover again (confirmed by Vasco and Raffa, 19 Nov 2026). Cancelling a handover is already on the team's improvements list, but don't promise a date.
 **Answer:** "Não é possível editar o auto de entrega. Para corrigir, tem de registar a devolução da viatura e fazer a entrega de novo."
+
+### "As recolhas ficaram gravadas como entrega" (pickups saved as handovers)
+The customer does the **pickup (recolha) in the system with the same data as the handover**, so the car is free again (confirmed by Raffa, 14 Dec 2026).
+**Answer:** "O melhor é fazer a recolha no sistema com os mesmos dados da entrega. Assim a viatura fica livre."
 
 ### "Onde mudo o telefone para onde vão os relatórios?"
 **Answer:** "Diretamente no separador Relatórios."

@@ -140,3 +140,6 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 
 ## HubSpot changes → Sales Management session
 Anything related to HubSpot (deal stage, amount, Churn, contacts) is never done by us directly: send_message to the **Sales Management** Claude session (session_01AZaeYzAWhW2gbqVXv6D3J1) with the deal/contact id, the change and the reason, and ask it to reply with what it changed (confirmed by Vasco, 14 Dec 2026).
+
+## Ambiguous questions: ask the customer to clarify first (confirmed by Vasco, 14 Dec 2026)
+GalgoSheets **never pays drivers**: it only processes the platforms' data. When a question is unclear or assumes something we don't do (e.g. "vocês pagaram um prémio aos motoristas?"), ask the customer to clarify **before** pinging anyone. Draft: "Nós não fazemos pagamentos aos motoristas, apenas processamos a informação das plataformas. Pode explicar melhor a que se refere?"
