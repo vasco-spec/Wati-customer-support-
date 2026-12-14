@@ -103,6 +103,8 @@ If the driver has **no Uber/Bolt earnings that week**, the customer can't re-add
 The reports are sent from a **different number** than this support chat: **+351 965916524**. Never say "este número".
 **Answer (team's usual message):** "Há várias razões para o motorista não receber o WhatsApp. Para resolver, o motorista tem de enviar uma mensagem para o +351 965916524 para poder começar a receber as mensagens." If it still fails: "Peça-lhe para desinstalar e voltar a instalar o WhatsApp." ➡️ If it still fails, escalate with the driver's number. (Corrected by Vasco, 17 Nov 2026.)
 
+**If the driver already sent a message and still gets nothing:** the chat may have been marked as spam. Tell the customer to ask the driver to (1) delete the conversation with +351 965916524 completely, (2) add the number again and send it a message, (3) check the number isn't blocked (Definições → Privacidade → Contactos bloqueados), and then let us know so we resend the report. Send this before escalating (confirmed by Vasco, 14 Dec 2026).
+
 ### "Como automatizo a criação de contratos?" / "não consigo pôr os dados dos motoristas e carros nos contratos"
 **Answer** (the team's quick reply, Nov 2026): "Se quiser saber como automatizar a criação de contratos, tem aqui este vídeo que explica bem: https://www.loom.com/share/24745886536947268e386828879eb140"
 
