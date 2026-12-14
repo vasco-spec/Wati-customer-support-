@@ -46,6 +46,10 @@ There's no counter for this. In the payments table, click the arrows on the colu
 Values that **don't come from a platform** (bonuses, refunds, rents, insurance, other manual columns) stay in the column until they're cleared. To reset them, the customer clears the column: **click the 3 dots at the top of the column → "Limpar coluna"**. All values in that column are removed. (Confirmed by Vasco, Nov 2026.)
 **Answer:** "Para limpar os valores de bónus, devoluções, rendas, seguros e outros dados que não vêm das plataformas, basta limpar a coluna: no topo da coluna, clique nos 3 pontinhos e escolha a opção 'Limpar coluna'. Todos os valores dessa coluna ficam apagados. Pode fazer isto sempre que iniciar o cálculo de uma nova semana."
 
+### "Tiro a Taxa à mão mas volta a ser cobrada na semana seguinte" / "Quero deixar de cobrar a Taxa a um motorista"
+**Rule:** columns **calculated by a formula** (e.g. Taxa: 0,60 € when the driver has money to receive) are **recalculated every week for ALL drivers**. A manual edit only lasts for that week. There's no way to exempt one driver permanently: the manual change has to be repeated every week (confirmed by Vasco and Raffa, 14 Dec 2026). Unlike manual columns (above), formula columns don't keep the edited value.
+**Answer:** "A Taxa volta a ser calculada todas as semanas em todos os motoristas. Para não a cobrar a um motorista, é preciso alterá-la manualmente em cada semana."
+
 ### "Os valores das dívidas não estão corretos / não coincidem com o ficheiro antigo"
 Debts are updated on **Wednesday**. If the customer makes changes in the old file (old sheet), the values will never match (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Nós atualizamos as dívidas à quarta-feira. Se fizer alterações no ficheiro antigo, os valores nunca vão bater certo."
