@@ -26,11 +26,18 @@ function availableHours(fromMs, toMs) {
   return n / 60;
 }
 const CLOSING = /^(ora essa|you'?re welcome)|já passámos|ja passamos|basta atualizar a página|já está|ja esta|combinado|obrigado pelo aviso|as nossas desculpas|^okay\.?$|meet\.google\.com|deve falar diretamente|^our accountant explains|passámos a sua sugestão|pode ignorar|foi agendada|já remarcamos|vamos partilhar|tomámos nota|pode demorar até 3 dias|^obrigad[oa] .*até |até às|já foi adicionad/i;
-const q = await (await fetch(`${H}/conversations/query`, { method: "POST", headers: hdr, body: JSON.stringify({
-  time_range: { from: new Date(now - 14 * 864e5).toISOString(), to: new Date(now + 6e4).toISOString() },
-  filters: { statuses: ["new", "open", "pending", "awaiting_response"] },
-  page: { size: 100 }, context: { messages_per_conversation: 0 } }) })).json();
-const items = q.items ?? q.conversations ?? q.data ?? q.results ?? [];
+// Same listing scan.sh/open.mjs use: /conversations/query paged with the cursor (the old single call missed most chats).
+const items = []; let cursor;
+do {
+  const r = await fetch(`${H}/conversations/query`, { method: "POST", headers: hdr, body: JSON.stringify({
+    time_range: { from: new Date(now - 14 * 864e5).toISOString(), to: new Date(now + 6e4).toISOString() },
+    filters: { statuses: ["new", "open", "pending", "awaiting_response"] },
+    page: { size: 100, ...(cursor ? { cursor } : {}) }, context: { messages_per_conversation: 0 } }) });
+  const j = await r.json();
+  if (!r.ok) { console.log("ERR", r.status, JSON.stringify(j).slice(0, 300)); break; }
+  items.push(...(j.items ?? []));
+  cursor = j.page?.has_more ? j.page.next_cursor : null;
+} while (cursor);
 const names = {}, chan = {};
 for (let p = 1; p <= 5; p++) {
   let ll = []; for (let t = 0; t < 3; t++) { try { ll = (await (await fetch(`${H}/conversations?page_number=${p}&page_size=100`, { headers: hdr })).json()).conversation_list ?? []; break; } catch { await sleep(1500); } }
@@ -47,7 +54,7 @@ async function close(id, name, why) {
 for (const it of items) {
   const id = it.conversation_id ?? it.id;
   if (!id || seen.has(id) || skip.has(id)) continue;
-  if (chan[id] !== "whatsapp") continue; // never touch Instagram or unknown channels (Vasco 24 Nov)
+  if ((it.channel?.type ?? chan[id] ?? "").toLowerCase() !== "whatsapp") continue; // never touch Instagram or unknown channels (Vasco 24 Nov)
   seen.add(id);
   let raw; try { raw = await (await fetch(`${H}/conversations/${id}/messages?page_number=1&page_size=15`, { headers: hdr })).json(); } catch { console.log(`SKIP ${names[id] ?? id} (bad response)`); continue; }
   const ev = (raw.message_list ?? [])
