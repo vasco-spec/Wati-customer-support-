@@ -153,3 +153,7 @@ Via Verde data is synchronised from Via Verde: **as long as a plate is present i
 
 ### "Aparece um aviso de dados não disponíveis"
 ➡️ Often there were simply no charges that week on that card or platform (e.g. only Prio Electric, no Prio diesel). Check, or escalate.
+
+### "Falta a Via Verde / os carregamentos do motorista X no relatório"
+**Never ping for this. Check it yourself first** with `ver_matricula_cartao_motorista` (companyId + driverId) for the current week. If the driver has the plate (Via Verde) or the card (Prio, Prio Electric…) associated for that week, the data is missing because there are no charges this week or they haven't come in yet. Tell the customer which plates or cards are associated (confirmed by Vasco, 14 Dec 2026). If a card the driver used before is now associated with another driver, say so: the charge appears in that other driver's report.
+**Answer:** "Verificámos: o <motorista> tem a matrícula <X> associada. Se a Via Verde não aparece, é porque esta semana não há cobranças nessa matrícula ou ainda não apareceram."
