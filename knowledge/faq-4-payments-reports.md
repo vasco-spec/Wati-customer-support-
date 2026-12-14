@@ -190,6 +190,9 @@ The fleet can set a **discount per litre**: a value in cents for each litre of f
 **"Depois de inserir o desconto/aumento, aparece automaticamente? Vocês têm de refazer o cálculo?"** Reports don't update by themselves after any change to the calculations: the customer must generate the reports again (confirmed by Vasco, 14 Dec 2026).
 **Answer:** "Sempre que há alterações aos cálculos, o relatório não atualiza automaticamente. Depois de inserir o desconto ou o aumento, tem de voltar a gerar os relatórios."
 
+**"Não quero que os extratos da Repsol/Prio/Prio Electric sejam enviados aos motoristas"** The customer controls this in **Configurações → Tabela de Consumos**; after the change, the reports must be generated again (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "Pode alterar isso em Configurações → Tabela de Consumos. Depois da alteração, tem de voltar a gerar os relatórios."
+
 ### "O motorista usa 2 carros/cartões" / "carro partilhado"
 **Answer:** "Isso configura-se facilmente em Veículos e Cartões — basta atribuir o cartão/matrícula ao motorista certo. Este vídeo explica (a partir do minuto 0:43): https://www.loom.com/share/247137ff644847fb845bc8d68fc08f88"
 
