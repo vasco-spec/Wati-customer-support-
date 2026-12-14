@@ -29,6 +29,10 @@ Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to 
 Tell them about the new **Anúncios de Viaturas** feature (confirmed by Vasco, 7 Dec 2026): Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio; drivers request the car there.
 **Answer:** "Temos uma novidade, os Anúncios de Viaturas. Pode anunciar as suas viaturas em Backoffice GalgoSheets > Viaturas > Anúncios > Publicar anúncio, e os motoristas interessados fazem o pedido por lá. Neste vídeo mostramos o processo completo, do anúncio ao pedido do motorista: https://drive.google.com/file/d/1N8FBK0nqmRvifBCdH-zxyp0MxtwFg03N/view"
 
+### "Vocês alugam viaturas para frota?" / "Têm carros para alugar à minha frota?"
+GalgoSheets doesn't rent vehicles, but we can point them to a rental company we know: Edax Rent (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "Nós não alugamos viaturas, mas conhecemos uma empresa que aluga: a Edax Rent."
+
 ### "I want to list my vehicles on the GalgoSheets public page" (lead, not yet a customer) (Anúncios de Viaturas)
 Listing needs a GalgoSheets account. Tell the lead to create one first, then explain where to publish, and end by suggesting a meeting (confirmed by Vasco, 11 Dec 2026). Reply in the lead's language, no prices.
 **Answer (two messages):** "To list your vehicles, first create your GalgoSheets account here: https://galgosheets-backoffice-v2.netlify.app/login" then "Then, in the back office, go to Viaturas (Vehicles) > Anúncios (Listings) > Publicar anúncio (Publish listing). Your vehicles will appear on our public page (viaturas.galgosheets.com) and interested drivers send you their requests there. Would you like a quick meeting so we can show you how it works? What day and time suit you?"
