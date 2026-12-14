@@ -99,3 +99,7 @@ If they ask "is there any way to do it?": "Não sabemos exatamente o que as outr
 **Answer:** "Na Uber, o processo não mudou. Na Bolt, é preciso alterar na conservatória o documento do veículo para incluir a cedência de utilização ao motorista. O carro pode continuar em nome de outra pessoa (por exemplo, a esposa do motorista), mas no documento do veículo tem de constar explicitamente que o motorista tem a cedência de utilização."
 **Answer:** "Segundo as novas regras do TVDE, o comodato só é permitido se o dono do carro for o próprio condutor. Na prática, vemos que muitos frotistas não pararam a atividade, mas não sabemos se têm estado a ser fiscalizados pela polícia."
 If they then want to add the car to GalgoSheets: add-vehicle loom https://www.loom.com/share/bd24c356c17b4e63860fa57473770257 + assign in Veículos e Cartões https://www.loom.com/share/fd77078c522543f694d4611fb301c0f8
+
+### "O registo dos motoristas/documentos está incluído no valor?" (customer with a signed price, e.g. 115 € + IVA)
+The customer adds drivers and their documents themselves, following the Looms (add drivers 17e078ab, add documents b7c17dd2). If they want us to add and manage the drivers for them, it's an extra 25 € per month (confirmed by Vasco, 14 Dec 2026). Only for existing customers who already have their price; leads and new quotes still get a meeting, never prices by message.
+**Answer:** "<Nome>, sobre os <valor>: se quiser que sejamos nós a adicionar e gerir os motoristas, tem um custo extra de 25 € por mês."
