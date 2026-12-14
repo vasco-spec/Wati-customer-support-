@@ -100,6 +100,7 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 - **Conversations we started (outreach, "extra" cases):** if the customer answered but didn't ask us anything, don't follow up or keep the conversation going. Leave it out of the pending list (Vasco, 17 Nov 2026).
 - **Payment reminders with our IBAN:** use the approved template `closed_won_pagamento_iban` (param `name`). If the customer has already said how/when they'll pay (e.g. in cash), don't send the IBAN: only ask when they plan to pay (Vasco, 17 Nov 2026).
 - **Step-by-step for confused customers:** if the customer doesn't understand, resend the instructions as short numbered steps in simple language, referring to any screenshot the team already sent.
+- **A "failed" send is not final — never resend straight away** (lesson, 14 Dec 2026): Wati can show a message as `failed` ("(#2) Service temporarily unavailable") and minutes later flip it to `delivered`. Resending right away made the customer receive the same message 3 times. After a failed send, wait at least 10 minutes and re-check the status with `conv.mjs` before sending again.
 
 ## Support loop schedule (confirmed by Vasco, 2026-12-07)
 
