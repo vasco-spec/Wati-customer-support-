@@ -8,6 +8,7 @@ The team triggered a login to the customer's platform account. Codes expire with
 
 ### "Vai receber um código" / "Pode pedir o código?"
 **When the team (e.g. Raffa in #cs) asks us to request an SMS/email code from a customer**, use the approved template **`pedir_codigo_sms_plataforma`** (params: `name`, `plataform` = the platform, e.g. "Prio"). It asks the customer to tell us when we can request the code (confirmed by Vasco, 7 Dec 2026). Requests from Raffa in #cs to send these messages: just send them.
+When Raffa asks for **"Credenciais Erradas"** for a platform, send the approved template **`credenciais_erradas_1`** (params: `name` = contact's first name, `platform` = e.g. "Prio"); for **"Pedir SMS"**, `pedir_codigo_sms_plataforma`. Find the contact by company with the contacts list (company_name), then reply in Raffa's thread with what was sent (14 Dec 2026).
 **Answer:** "Vamos pedir agora o acesso. Vai receber um código por SMS ou email da [plataforma]. Assim que receber, envie-nos por aqui, por favor (o código expira em poucos minutos)."
 
 ### "Alterei a password da Uber/Bolt/Prio" / "a Uber deixou de atualizar"
