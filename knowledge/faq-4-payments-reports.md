@@ -74,7 +74,10 @@ Also covers "como tiro o histórico de pagamentos de dívidas (inseridos manualm
 **Answer:** "Este vídeo explica bem: https://www.loom.com/share/d7435feb0a994958a320900e37d80f6a (e para abater/alterar: https://www.loom.com/share/6b64dd7dfdea4e3da3a0a203c9e2e6d3)"
 
 ### "Não veio o valor da caução para o motorista receber"
-First check the driver in Cálculo / MCP (`ver_caucao_motorista`): if **Caução Sem. Passada** and **Caução Acumulada** are 0 (e.g. already abated in the Mapa de Cauções), there is nothing to return on that report. Don't suggest registering a negative caução (confirmed by Vasco, 14 Dec 2026).
+First check the driver in Cálculo / MCP (`ver_caucao_motorista`): **Caução Sem. Passada** and **Caução Acumulada**. If they are 0, check whether the customer abated or deleted the caução in the Mapa de Cauções; if so, it was taken out of the Mapa, not returned to the driver (confirmed by Vasco, 14 Dec 2026). The two ways to return a caução:
+- **Pay it through the payslip:** the caução must be in the Mapa de Cauções; then put the amount with a minus sign in the "Caução" column of the Cálculo (e.g. -290 €).
+- **Pay it outside GalgoSheets:** go to the Mapa de Cauções and click **Abater**. The driver is paid outside and it doesn't appear on the payslip.
+If the customer deleted the caução from the Mapa by mistake, escalate to Vasco (he can add it back).
 
 ### "A caução paga pelo motorista pode ser passada ao proprietário da viatura?"
 No. The caução cannot be passed on to the vehicle owner (confirmed by Vasco, 14 Dec 2026).
