@@ -90,6 +90,10 @@ Send the **driver app link** and say a **salesperson will get in touch** to arra
 The customer invites their own accountant from the app: **Contabilidade tab → "Contabilista" box → "Convidar contabilista"**, then enter the accountant's email. **The accountant does NOT receive any email** (an invitation email is requested in SCRUM-204; no date): they just log in with the email the customer invited and the password the customer created (confirmed by Vasco, 4 Dec 2026). Don't escalate.
 **Answer:** "Para dar acesso ao seu contabilista, vá ao separador Contabilidade e, no quadro \"Contabilista\", clique em \"Convidar contabilista\" e indique o email dele. Depois, o contabilista entra com esse email e a password que definiu (não recebe nenhum email)."
 
+### Asking accounting clients for documents: they upload them in the back office
+When we ask an accounting client for bank statements or invoices, tell them to **upload them in the back office**, never to send them by WhatsApp: bank statements in **Contabilidade → Movimentos → Importar extrato** (https://galgosheets-backoffice-v2.netlify.app/contabilidade-movimentos), invoices in **Contabilidade → Faturas** (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "Pode carregar estes documentos diretamente na GalgoSheets, no separador Contabilidade: os extratos em Contabilidade → Movimentos → Importar extrato e as faturas em Contabilidade → Faturas."
+
 ### "Como importo o extrato bancário?" / "onde ponho o extrato?"
 In the back office: **Contabilidade → Movimentos** (https://galgosheets-backoffice-v2.netlify.app/contabilidade-movimentos). The first time, add the bank accounts (CGD, Millennium, Santander…). Then **"Importar extrato"**: drag the file in or click **"Escolher ficheiros"** (confirmed by Vasco, 6 Dec 2026).
 - Accepts **Excel, CSV or PDF** from homebanking; a clear screenshot/photo also works. For long periods prefer Excel/CSV (no limit on movements).
