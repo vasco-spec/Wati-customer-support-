@@ -27,6 +27,7 @@ T=/home/user/Wati-customer-support-/tools
 | `getimgs.mjs`, `getdocs.mjs`, `getaudio-all.mjs <conv> <dir>` | Download a chat's images, documents or voice notes to a fresh directory |
 | `transcribe.py <files>` | Transcribes voice notes (needs `faster-whisper`) |
 | `slackbot.mjs <channel> <file> [thread_ts]` | Posts as the GalgoSheets Support bot |
+| `slackfile.mjs <channel> <file> [thread_ts] [comment_file]` | Uploads a file as the bot (needs the `files:write` scope on the bot) |
 | `slackdel.mjs <channel> <ts>` | Deletes a Slack message we shouldn't have sent |
 | `kb-index.mjs` | Regenerates `knowledge/INDEX.md` (run inside the repo after editing `knowledge/`) |
 
