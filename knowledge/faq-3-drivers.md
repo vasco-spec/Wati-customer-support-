@@ -10,7 +10,8 @@ Answer it directly, no escalation: tell them to turn on the **Mapa de Recibos Ve
 Two **different people** with the same name (the opposite of a duplicate, so **don't send the merge video**): the customer renames one of them in the **Motoristas** page. If the customer just says "tenho 2 X", ask whether they are the same person or two different people before answering (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Para os distinguir, vá à página Motoristas, abra um dos motoristas e altere o nome dele aí (por exemplo, acrescentando o outro apelido)."
 
-### "Tenho o mesmo motorista em 2 linhas / nomes duplicados" / "podem associar o motorista X da Uber e Y da Bolt?"
+### "Tenho o mesmo motorista em 2 linhas / nomes duplicados" / "o motorista tem 2 IDs (ex.: ID-10 e ID-127), qual uso?" / "podem associar o motorista X da Uber e Y da Bolt?"
+**Default: answer straight away with the Answer below + Loom. Never ping anyone** for a driver who appears twice or with 2 GalgoSheets IDs (ID-x / ID-y): it is a basic question we answer ourselves (confirmed by Vasco, 14 Dec 2026). Only ping Raffa if the customer says explicitly that both lines are from the **same** platform (e.g. 2 Bolt IDs) or the video didn't work for them.
 **Two IDs from the same platform** (e.g. 2 Bolt IDs for one driver): the customer can't merge those; **Raffa** merges them (ping him in #cs).
 Uber + Bolt duplicates: the **customer merges them himself**. Don't escalate to the team; send this answer (confirmed by Vasco, 16 Nov 2026).
 **Answer:** "Quando um motorista aparece em 2 linhas, é porque o sistema não conseguiu juntar o ID da Uber e da Bolt (o motorista tem nomes diferentes nas 2 plataformas). Este vídeo explica como juntar os dois: https://www.loom.com/share/9f072c9f6b514d5f846a67abf782529c"
