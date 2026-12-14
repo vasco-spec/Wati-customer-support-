@@ -157,3 +157,12 @@ Via Verde data is synchronised from Via Verde: **as long as a plate is present i
 ### "Falta a Via Verde / os carregamentos do motorista X no relatório"
 **Never ping for this. Check it yourself first** with `ver_matricula_cartao_motorista` (companyId + driverId) for the current week. If the driver has the plate (Via Verde) or the card (Prio, Prio Electric…) associated for that week, the data is missing because there are no charges this week or they haven't come in yet. Tell the customer which plates or cards are associated (confirmed by Vasco, 14 Dec 2026). If a card the driver used before is now associated with another driver, say so: the charge appears in that other driver's report.
 **Answer:** "Verificámos: o <motorista> tem a matrícula <X> associada. Se a Via Verde não aparece, é porque esta semana não há cobranças nessa matrícula ou ainda não apareceram."
+
+### "Coloquei mais localizadores Cartrack nos carros. Têm de fazer alguma coisa?" (GPS km)
+The customer only has to **assign the plates to the drivers in Veículos e Cartões**. Plates with Cartrack associated then show their km in the **Kms** column of Cálculo (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "Basta atribuir as matrículas aos motoristas em Veículos e Cartões. As matrículas que tiverem Cartrack associado vão mostrar os km na coluna Kms, no Cálculo."
+
+### "Os motoristas receberam um prémio/premiação da Bolt (ou Uber)?"
+GalgoSheets never pays drivers. A Bolt prize **comes included in Bolt Líquido**. If the customer has Uber/Bolt payments broken down, campaigns appear in the **Uber/Bolt Campanhas** column (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "Os prémios da Bolt vêm incluídos no valor Bolt Líquido. Se tiver os pagamentos Uber/Bolt discriminados, aparecem na coluna Bolt Campanhas, onde ficam as campanhas."
+
