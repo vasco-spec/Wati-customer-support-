@@ -35,6 +35,10 @@ The customer removes it themselves (confirmed by Vasco, 10 Dec 2026). **Answer:*
 ### "Qual o portal da EDP / EDP Charge para os consumos?"
 EDP has no sync: if the customer only sees the charges in the EDP Charge app, they type the values by hand in the EDP column of the Cálculo (confirmed by Vasco, 10 Dec 2026). We don't know or advise on EDP's own portals.
 
+### "O valor da EDP que lancei à mão aparece com IVA no relatório" / "tenho de lançar sem IVA?"
+Yes: a manual EDP value must be typed **already without the 23% VAT**. Manual values don't work the same way as the automatic (synced) ones, so the system doesn't take the VAT off (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "O valor da EDP lançado à mão tem de ser lançado já sem os 23% de IVA. O valor manual não funciona da mesma maneira que o automático."
+
 ### "Podem incluir a VLOZ?"
 VLOZ is **not supported yet** (confirmed by Vasco, 30 Nov 2026). **Answer:** "De momento ainda não temos integração com a VLOZ."
 

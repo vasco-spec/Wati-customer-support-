@@ -187,6 +187,9 @@ Yes: "Associar matrículas por período (Via Verde)" accepts times too. If the c
 The fleet can set a **discount per litre**: a value in cents for each litre of fuel. It can be a **negative discount**, which adds a cost per litre to the driver's base value (so the fleet keeps its Prio/Repsol discount). Video: https://www.loom.com/share/53e362626e1d40c693972429519ff360 (confirmed by Vasco, 13 Dec 2026). Not to be confused with a "Desconto Combustível" column some fleets add to the formula for other campaigns.
 **Answer:** "Pode aplicar um desconto por litro: atribui um valor em cêntimos por cada litro de combustível. Se puser um valor negativo, em vez de desconto é adicionado um custo por litro ao valor base do motorista. Este vídeo explica como: https://www.loom.com/share/53e362626e1d40c693972429519ff360"
 
+**"Depois de inserir o desconto/aumento, aparece automaticamente? Vocês têm de refazer o cálculo?"** Reports don't update by themselves after any change to the calculations: the customer must generate the reports again (confirmed by Vasco, 14 Dec 2026).
+**Answer:** "Sempre que há alterações aos cálculos, o relatório não atualiza automaticamente. Depois de inserir o desconto ou o aumento, tem de voltar a gerar os relatórios."
+
 ### "O motorista usa 2 carros/cartões" / "carro partilhado"
 **Answer:** "Isso configura-se facilmente em Veículos e Cartões — basta atribuir o cartão/matrícula ao motorista certo. Este vídeo explica (a partir do minuto 0:43): https://www.loom.com/share/247137ff644847fb845bc8d68fc08f88"
 
