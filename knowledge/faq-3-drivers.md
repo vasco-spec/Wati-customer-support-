@@ -86,6 +86,10 @@ If they mean the **Dívida Acumulada**: yes, it's automatic. They can check it i
 ### "Como adiciono um motorista?"
 **Answer:** "Tem aqui o vídeo: https://www.loom.com/share/17e078ab4704434eb72a6616adb43f91" (new video confirmed by Vasco, 19 Nov 2026; the old 642d7dac… link is dead)
 
+### "Excluí um motorista e quero voltar a adicioná-lo" (e.g. late Via Verde charges after he left)
+If the driver has **no Uber/Bolt earnings that week**, the customer can't re-add him themselves: **Raffa does it manually**. Ask the customer for the driver's name, then ask Raffa (`<@U07M880N858>`) in #cs (confirmed by Vasco, 14 Dec 2026). If the driver has earnings, the system adds him back automatically (see "Posso inativar um motorista…" above).
+**Answer:** "Se o motorista não tiver ganhos na Uber/Bolt nesta semana, não o consegue voltar a adicionar do seu lado. Tratamos nós disso. Qual é o nome do motorista?"
+
 ### "O motorista não recebe o relatório no WhatsApp"
 The reports are sent from a **different number** than this support chat: **+351 965916524**. Never say "este número".
 **Answer (team's usual message):** "Há várias razões para o motorista não receber o WhatsApp. Para resolver, o motorista tem de enviar uma mensagem para o +351 965916524 para poder começar a receber as mensagens." If it still fails: "Peça-lhe para desinstalar e voltar a instalar o WhatsApp." ➡️ If it still fails, escalate with the driver's number. (Corrected by Vasco, 17 Nov 2026.)
