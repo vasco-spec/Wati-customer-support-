@@ -110,6 +110,9 @@ When a number we don't know asks for **sensitive information about a customer ac
 - Drivers: `procurar_motorista` (name/phone/email) → `estado` ativo/apagado; per-driver week result and report PDF: `ver_resultado_semana`, `ver_relatorio_semanal`.
 - It does **not** show imported platform rows (Uber/Bolt/POP/Prio values) — for those, ask Raffa.
 
+### Customer reports a known bug (e.g. charges imported but missing from the driver's report)
+Don't ask the customer which driver it is. Reply straight away: it's a known problem, it's registered and we're fixing it. In the same check, ask the FMD session to work out **per driver** which charges are missing and how much, then send the customer those amounts. Example: Prio Electric charges from the Monday of the week imported but not passed to the driver = SCRUM-250 (confirmed by Vasco, 15 Dec 2026).
+
 ### Customer asks for new columns / a formula change
 Before passing it to Vasco, ask the customer: (1) what each column does: **adds or subtracts** from the driver's total; (2) whether the values are **entered manually** or need an **automation** (e.g. a % of Uber/Bolt revenue). Then read the current formula (`ver_formulas_total`) and send it to Vasco with the answers (confirmed by Vasco, 23 Nov 2026).
 
