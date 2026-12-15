@@ -19,6 +19,8 @@ In **Relatórios**, click the **3 dots** next to the search → **"Atualizar rel
 ### "Alterei X mas o relatório continua igual"
 **Answer:** "Os relatórios não se atualizam sozinhos: depois de qualquer alteração, atualize a página e gere o relatório outra vez."
 
+**After we change or fix a customer's reports** (values corrected, a missing line restored, a file regenerated): always end by asking whether they want us to send the new reports to the drivers, e.g. "Quer que enviemos de novo os relatórios desta semana aos motoristas?" (confirmed by Vasco, 15 Dec 2026).
+
 ### "Não vejo o desconto de X" / "o relatório não mostra a cobrança" (charge made in an earlier week)
 Check in which week it was charged (Mapa de Cauções / Dívidas shows the week). Then tell the customer to **open that past week in the week selector** (top right of Calcular Pagamentos → Cálculo, "Modo consulta") and look at the column/report there. Always point customers to the past-week selector for this kind of question (confirmed by Vasco, 23 Nov 2026).
 **Answer (example):** "No Cálculo, no seletor de semanas (canto superior direito), escolha a semana de 26/10/2026 e pesquise o motorista. Vai ver na coluna Caução (€) os 20,00 € cobrados nessa semana. O relatório dessa semana também está disponível aí."
