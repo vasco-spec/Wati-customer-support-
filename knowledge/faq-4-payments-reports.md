@@ -31,7 +31,7 @@ Reports of past weeks **can't be sent**. Reports must be sent **by the Sunday** 
 **Answer:** "Não é possível enviar relatórios de semanas passadas. Para chegarem aos motoristas, os relatórios têm de ser enviados até ao domingo dessa semana."
 
 ### "Podem enviar a um motorista todos os relatórios dele?" (e.g. lost his phone)
-There is **no way** today to send or download all of one driver's reports at once; it's registered as an improvement suggestion (confirmed by Vasco, 15 Dec 2026).
+There is **no way** today to send or download all of one driver's reports at once; it's registered as an improvement suggestion, SCRUM-255 (confirmed by Vasco, 15 Dec 2026).
 **Answer:** "De momento não temos forma de enviar de uma só vez todos os relatórios de um motorista. Registámos isso como sugestão de melhoria."
 
 ### "Preciso do histórico de um motorista de meses antes da migração" / "consigo ver no sistema novo?"
