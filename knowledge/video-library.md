@@ -80,3 +80,6 @@ All product videos are in the Drive folder "Product Videos" (https://drive.googl
 - **Anunciar viaturas (Viaturas > Anúncios > Publicar anúncio → driver sees it on viaturas.galgosheets.com → request reaches the fleet):** https://drive.google.com/file/d/1N8FBK0nqmRvifBCdH-zxyp0MxtwFg03N/view. Send it with a request for feedback.
   - **Selling point:** GalgoSheets runs **online ads on the customer's behalf** promoting their vehicles to drivers, so the fleet saves the money it would spend on ads to recruit drivers (confirmed by Vasco, 6 Dec 2026). Don't promise a number of drivers or results.
 - **Registo de Horas (Time Tracker) demo:** https://drive.google.com/file/d/13HIXPApmEaUjLamT1s5gYly2s4nNfVIm/view
+- **Abertura de atividade (accounting service):** https://drive.google.com/file/d/1god1JCc3MWFX3JObYUTSYIZGJInv29RC/view
+- **Dívida às Finanças (accounting service):** https://drive.google.com/file/d/1rVuj_fKQ4sCVbCWBfnbUnH6tn2VDS_am/view
+- The index sheet always has the latest links (old Drive links for these two were trashed, 15 Dec 2026): check it before sending any product video.
