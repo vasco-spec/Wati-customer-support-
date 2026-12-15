@@ -57,10 +57,10 @@ To pause the subscription, move the customer's HubSpot deal to **Churn** (Deals 
 We don't have Multibanco entity/reference payments at the moment. Answer: "De momento não temos entidade e referência disponíveis para pagamento." (EN: "Unfortunately we don't have a payment entity and reference available at the moment.") (Confirmed by Vasco, 17 Nov 2026.)
 
 ### "Quero cancelar" / "cobraram-me sem eu querer"
-➡️ **Always escalate.** Never confirm a cancellation or refund yourself. The team usually asks for feedback and may call.
-**Answer:** holding reply only ("Bom dia, <nome>. Recebido. Dê-me um tempo para analisar.") + ping Vasco in #cs. Don't name the team (CLAUDE.md core rule).
+**First read the reason.** If they're leaving because they stop operating (no more drivers/cars, leaving TVDE, solo driver), use the "Small account leaving the TVDE activity" answer below straight away: no bare holding reply (confirmed by Vasco, 15 Dec 2026).
+For any other reason (price, unhappy, charged without wanting): never confirm a cancellation or refund yourself. Reply acknowledging what they said (e.g. thank them for the feedback, say we understand the reason) + ping Vasco in #cs. Don't name the team (CLAUDE.md core rule).
 
-**Small account leaving the TVDE activity** ("deixámos de operar TVDE, o que é preciso para interromper?"): nothing to do on their side. Answer, e.g.: "Obrigado por nos avisar. Não é preciso fazer nada do vosso lado. Já agora, pensam vender a empresa? Se sim, podemos ajudar a encontrar alguém interessado." If they want to sell → tell Vasco in #cs. Then move the HubSpot deal to **Churn** (confirmed by Vasco, 14 Dec 2026).
+**Small account leaving the TVDE activity** ("deixámos de operar TVDE, o que é preciso para interromper?"): nothing to do on their side. Answer, e.g.: "Obrigado por nos avisar. Não é preciso fazer nada do vosso lado. Já agora, pensam vender a empresa? Se sim, podemos ajudar a encontrar alguém interessado." If they also gave positive feedback, thank them for it first. If they want to sell → tell Vasco in #cs. Then move the HubSpot deal to **Churn** (confirmed by Vasco, 14 Dec 2026).
 
 ### "Vocês fazem integração com [nova plataforma]?" / partnerships
 ➡️ Escalate to Vasco. Offer a meeting.
