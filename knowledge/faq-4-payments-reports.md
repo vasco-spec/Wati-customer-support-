@@ -26,6 +26,14 @@ Check in which week it was charged (Mapa de Cauções / Dívidas shows the week)
 ### "Como vejo relatórios / pagamentos de semanas passadas?"
 **Answer:** "Basta ir a Cálculo de Pagamentos e selecionar a semana que quer analisar. Este vídeo explica bem: https://www.loom.com/share/f6921e3c20b44f65a680d1c89993509b"
 
+### "Não consigo enviar os relatórios de uma semana antiga" (week in "Modo consulta", send button disabled)
+Reports of past weeks **can't be sent**. Reports must be sent **by the Sunday** of that week at the latest (confirmed by Vasco, 15 Dec 2026).
+**Answer:** "Não é possível enviar relatórios de semanas passadas. Para chegarem aos motoristas, os relatórios têm de ser enviados até ao domingo dessa semana."
+
+### "Podem enviar a um motorista todos os relatórios dele?" (e.g. lost his phone)
+There is **no way** today to send or download all of one driver's reports at once; it's registered as an improvement suggestion (confirmed by Vasco, 15 Dec 2026).
+**Answer:** "De momento não temos forma de enviar de uma só vez todos os relatórios de um motorista. Registámos isso como sugestão de melhoria."
+
 ### "Preciso do histórico de um motorista de meses antes da migração" / "consigo ver no sistema novo?"
 Data from **before the customer migrated** to the new system is **not in the new system**. They can see it in the **old system**: https://app-galgosheets.netlify.app/platform (login with the same email), then the history page https://app-galgosheets.netlify.app/history. (Confirmed by Vasco, 19 Nov 2026; link corrected by Vasco, 10 Dec 2026: `app-galgosheets.com` does not open.) If the customer can't log in, don't handle the password: bring it to Vasco.
 **Answer:** "Esse histórico não está no sistema novo. Para o consultar, basta entrar no sistema antigo em https://app-galgosheets.netlify.app/platform com o mesmo email e depois ir ao histórico: https://app-galgosheets.netlify.app/history"
