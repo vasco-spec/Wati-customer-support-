@@ -103,6 +103,9 @@ Most likely the driver's **debt** absorbs the week's value. Tell the customer to
 
 **Answer (with the breakdown):** "Quando o Total de um motorista aparece a 0 €, normalmente é por causa da dívida. Veja as colunas Dívida e Dívida Sem. Passada desse motorista. Neste caso, o [motorista] ficou negativo nas semanas de [datas], por isso tinha [X] € de dívida da semana passada. Esta semana abateram-se [Y] € na coluna Dívida, por isso o total fica a 0 €, e passam [X−Y] € de dívida para a próxima semana." (confirmed by Vasco, 30 Nov 2026)
 
+### "Porque é que a dívida não foi descontada no Auto dessa semana?" (the week's Total was positive)
+If `ver_dividas_motorista` shows "abateu-se 0.00 €" in a week whose Total was positive, the **Dívida** value was most likely **changed manually to 0 €** in that week. The **"M"** marker on the cell shows it was a manual change. **Answer:** "Nessa semana alteraram manualmente a Dívida para 0 €. O \"M\" na célula indica que foi uma alteração manual." (confirmed by Vasco, 15 Dec 2026)
+
 ### "O motorista aparece com dois nomes diferentes" (e.g. in an old Auto vs the drivers list)
 The driver was added **manually** with one name, and the platform (Uber/Bolt) has him under another, so two records appear. **Answer:** "Isto acontece porque o motorista foi adicionado manualmente com um nome diferente do que tem na plataforma. Recomendamos colocar sempre o nome do motorista igual ao da plataforma (Uber/Bolt)." (confirmed by Raffa, 28 Nov 2026)
 
