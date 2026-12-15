@@ -222,6 +222,10 @@ The fleet can set a **discount per litre**: a value in cents for each litre of f
 When the formula takes the commission **after** IVA (`(ganhos − IVA) × (1 − comissão)`), the report's IVA line shows the IVA's **effect on the total**, i.e. IVA × (1 − comissão). Example: IVA 47,38 € with 20% commission → line shows 47,38 × 80% = 37,90 €. The report is correct. **Answer:** "O IVA calculado é X €, mas como a comissão é aplicada depois do IVA, a linha do relatório mostra o efeito do IVA no total: X × (1 − comissão) = Y €. O relatório está certo." Before answering, check the formula with `ver_formulas_total` (confirmed by Raffa, 7 Dec 2026).
 **"O IVA (6%) deve ser pago todo pelo motorista"** on a commission driver: taking the IVA off first and the commission after (`(ganhos − IVA) × (1 − comissão)`) is the correct calculation. Don't treat it as a formula change. Answer: "A fórmula já retira primeiro o IVA de 6% e só depois aplica a comissão, por isso fica certo." (confirmed by Vasco, 15 Dec 2026).
 
+### "O IVA de 6% é pago pelo motorista" (commission drivers, e.g. 50/50)
+A formula of the form `(ganhos − IVA) × (1 − Comissão)` (IVA taken off first, commission applied after) **is the correct calculation for "6% IVA paid by the driver"**. No formula change is needed, and don't describe it as the IVA being shared between fleet and driver (confirmed by Vasco, 15 Dec 2026).
+For a new driver on a different commission (e.g. 50% instead of 40%), the customer just sets the % in that driver's **Comissão** column. Check with `ver_formulas_total` whether the formula also deducts charging/Via Verde from all drivers: if the customer wants those paid by the fleet for only one driver, that does need a formula change (Vasco).
+
 ### "Esqueci-me de cobrar o slot/valor na semana passada"
 **Answer:** "A semana passada já não é possível alterar, mas pode cobrar esse valor esta semana, introduzindo-o manualmente na coluna do motorista."
 
