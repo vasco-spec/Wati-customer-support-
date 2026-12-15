@@ -114,6 +114,10 @@ Check **when** they changed it: if it was changed **after this week's payment wa
 Two places: (1) **Mapa de Cauções**: delete the caução value registered in the **previous week**; (2) **Veículos e Cartões**: clear the driver's **Caução Semanal** and **Caução Total** columns (confirmed by Vasco, 23 Nov 2026).
 **Answer:** "Para cancelar a caução desse motorista: 1. No Mapa de Cauções, apague o valor da caução registado na semana anterior. 2. Em Veículos e Cartões, apague os valores das colunas Caução Semanal e Caução Total desse motorista."
 
+### "Quero que a primeira parcela da caução só seja cobrada na próxima semana" (so it doesn't show as debt this week)
+In **Cálculo**, for this week, set the driver's **"Caução"** field to **0 €** (confirmed by Vasco, 15 Dec 2026).
+**Answer:** "No Cálculo desta semana, no campo \"Caução\" desse motorista, coloque 0 €. Assim a primeira parcela só é cobrada na próxima semana."
+
 ### "Como devolvo parte da caução a um motorista só na próxima semana?" (e.g. return 30 €)
 In the **Mapa de Cauções**. A future week can only be used once it exists: wait until **Monday** to register it in the new week. Before that, the most they can do is register a **caução deduction (abate de caução)** in the latest existing week (confirmed by Vasco, 3 Dec 2026).
 **Answer:** "Isso faz-se no Mapa de Cauções. Para ficar na próxima semana, tem de esperar por segunda-feira para o registar. Por agora, o máximo que pode fazer é registar um abate de caução na semana de <última semana>."
