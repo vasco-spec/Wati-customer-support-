@@ -57,6 +57,10 @@ The fleet doesn't add the photo. **At midnight the system runs a process that lo
 **Answer:** "Sobre a foto do anúncio: o sistema gera automaticamente, durante a noite, uma imagem para as viaturas que não têm foto. Se ainda não a vir amanhã, diga-me."
 If the image is still missing the day after, tag Raffa (`<@U07M880N858>`) in #cs.
 
+### "Posso pôr as condições do aluguer no anúncio?" (caução, autonomia, cartão frota...) (Anúncios de Viaturas)
+The listing has no field for rental conditions. For now the fleet contacts the drivers who show interest in the listing and gives them the conditions directly (confirmed by Raffa, 15 Dec 2026).
+**Answer:** "Por agora o anúncio não tem um campo para as condições do aluguer. A sugestão é contactar os motoristas que mostrarem interesse no anúncio e apresentar-lhes essas condições diretamente. Os contactos deles estão em Viaturas > Anúncios: selecione o anúncio e clique em \"Ver detalhes\"."
+
 ### "Dá para colocar a cor do carro no anúncio?" (Anúncios de Viaturas)
 Not yet: the car colour can't be set in the listing (confirmed by Raffa, 11 Dec 2026). Don't give a date.
 **Answer:** "Por enquanto ainda não é possível indicar a cor do carro no anúncio."
