@@ -120,8 +120,8 @@ First check the platform status boxes (above): on Monday morning a yellow box us
 **Answer:** "Vamos ver a sua conta agora." ➡️ Escalate. Once fixed: "Já está, pode atualizar a página e calcular os pagamentos."
 
 ### "O valor da Uber não bate certo com o que vejo na Uber"
-**Answer:** "Os valores que importamos vêm dos relatórios da Uber. Quando há diferenças face à página de Rendimentos, normalmente são ajustes de semanas anteriores ou devoluções. Confirme por favor que selecionou exatamente o mesmo período (no calendário escolha 'Personalizado' com as datas da semana)."
-➡️ If they still disagree, escalate with the driver's name and week.
+When Uber doesn't match the app, it's because of **Uber adjustments** or **trips close to the week's cut-off** (they fall in another period, so they don't show up here). **We can't know exactly which trips cause it**: that has to be checked by a person, trip by trip. Don't try to reconcile the Uber difference or promise an exact breakdown (confirmed by Vasco, 15 Dec 2026).
+**Answer:** "Quando o valor da Uber não bate certo com a aplicação, deve-se a ajustes da Uber ou a viagens feitas perto do fecho da semana, que entram noutro período e por isso não aparecem aqui. Não conseguimos saber exatamente quais são; isso tem de ser verificado viagem a viagem."
 
 ### "A Via Verde não bate certo" / "o valor debitado é diferente"
 **Answer:** "A Via Verde nunca bate certo a 100% com a semana, porque o período de cobrança da Via Verde está sempre atrasado e há valores já cobrados anteriormente. Não fica a perder — os valores são cobrados ao motorista quando entram no extrato."
