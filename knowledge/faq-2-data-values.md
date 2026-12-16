@@ -21,11 +21,14 @@ In **Plataformas**, these platforms show "Upload manual" with an upload button a
 ### "Conseguimos incorporar os carregamentos da app Tesla?"
 No: Tesla does not allow syncing through its app. There's a Wati quick reply with a video for this; use it (Vasco answered with it, 30 Nov 2026). **Answer:** "A Tesla não permite sincronização através da app." + the quick-reply video.
 **But:** if the fleet enrols in **Tesla for Business**, we can sync the charging. Sign-up link (PT): https://accounts.tesla.com/pt_PT/business/get-started. Tell them to let us know once it's done so we help connect it (confirmed by Vasco, 30 Nov 2026).
-**Tesla for Business is available to clients now** (confirmed by Vasco, 16 Dec 2026): there's no automatic scraper yet, so **our team uploads the data manually** (like POP). A fleet that already has Tesla for Business active doesn't need to wait: tell them it's available, that we upload the data, and ask Vasco to open it on their account.
+**Tesla for Business is available to clients now** (confirmed by Vasco, 16 Dec 2026): the customer adds it in Plataformas like any other platform (see the rule below).
 
 ### "Quando vamos ter integração da Atlante?" / "Vou usar um cartão Atlante, conseguem integrar?"
 Not yet: we're waiting on Atlante to finish the integration on their side. They're slow, so **don't give an estimate** (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Ainda não. A integração com a Atlante depende deles e estamos à espera que a terminem do lado deles. Como está a ser lenta, não conseguimos dar uma previsão de data."
+
+### Customer asks to sync / open / add a platform (any platform)
+Rule (confirmed by Vasco, 16 Dec 2026): **ask the Product Management session whether the platform is available on GalgoSheets.** If it is, give only the basic answer: "Pode adicioná-la em https://galgosheets-backoffice-v2.netlify.app/platforms: no canto superior direito, carregue em \"Adicionar Plataformas\" e escolha a <plataforma>." **Never go into details** (no scrapers, manual uploads, tickets or who does what). If it isn't available, follow the platform's entry here (e.g. VLOZ) or escalate.
 
 ### "Não encontro a POP na lista de plataformas" / "Quando vamos ter integração da POP?"
 POP is supported. In Plataformas (https://galgosheets-backoffice-v2.netlify.app/platforms), top right, "Adicionar Plataformas". If POP isn't in the list, ask them to **refresh the page** (about 20 customers have already added it). (Confirmed by Vasco, 17 Nov 2026.)
