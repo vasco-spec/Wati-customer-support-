@@ -297,3 +297,6 @@ Meaning: on **commission**, the fleet takes a % of the platform net (after VAT) 
 > = Total a receber
 >
 > A quem está à comissão não são descontados carregamentos nem Via Verde.
+
+### The bank rejected some transfers in the batch file (pain.002 with RJCT)
+Tell the customer how many were accepted and how many rejected, with the amounts. To resend only the rejected ones: go to **Pagamentos em Lote**, select only the drivers that were missed and generate the file again just for them (confirmed by Vasco, 16 Dec 2026).
