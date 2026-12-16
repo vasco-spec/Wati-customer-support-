@@ -35,3 +35,6 @@ We pass the driver's contact to the fleet owner, who gets in touch. Answer: "Vam
 
 ### Driver who doesn't pay charging (Prio) or tolls (Via Verde)
 There is a column **NãoCobraCombustivel** for this. When it is 1 for a driver, charging and Via Verde are not charged to that driver. When it is empty or 0, they are charged as normal. The column does not appear on the driver's report: the report simply no longer has those deductions. Explain this to the customer (confirmed by Vasco, 16 Dec 2026).
+
+### "O Cálculo desconta a comissão outra vez" / Cálculo lower than the report for a commission driver
+Not a bug. Check whether the same percentage is set twice: as IVA (in the **IVA Plataforma** column) **and** as commission. The customer has to choose one: either 6% IVA in IVA Plataforma, or 6% commission (confirmed by Vasco, 16 Dec 2026).
