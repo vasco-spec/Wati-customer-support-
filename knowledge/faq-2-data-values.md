@@ -21,6 +21,7 @@ In **Plataformas**, these platforms show "Upload manual" with an upload button a
 ### "Conseguimos incorporar os carregamentos da app Tesla?"
 No: Tesla does not allow syncing through its app. There's a Wati quick reply with a video for this; use it (Vasco answered with it, 30 Nov 2026). **Answer:** "A Tesla não permite sincronização através da app." + the quick-reply video.
 **But:** if the fleet enrols in **Tesla for Business**, we can sync the charging. Sign-up link (PT): https://accounts.tesla.com/pt_PT/business/get-started. Tell them to let us know once it's done so we help connect it (confirmed by Vasco, 30 Nov 2026).
+**Tesla for Business is available to clients now** (confirmed by Vasco, 16 Dec 2026): there's no automatic scraper yet, so **our team uploads the data manually** (like POP). A fleet that already has Tesla for Business active doesn't need to wait: tell them it's available, that we upload the data, and ask Vasco to open it on their account.
 
 ### "Quando vamos ter integração da Atlante?" / "Vou usar um cartão Atlante, conseguem integrar?"
 Not yet: we're waiting on Atlante to finish the integration on their side. They're slow, so **don't give an estimate** (confirmed by Vasco, 7 Dec 2026).
