@@ -191,6 +191,18 @@ In Calcular Pagamentos, the green dot before a plate in the Via Verde Matrícula
 
 > O ponto verde quer dizer que essa matrícula foi importada das Autos pela sincronização (se passar o rato por cima do ponto, aparece "Importado das Autos" com a matrícula). Está tudo certo, é só um indicador.
 
+### "Carreguei em Sincronizar com Autos e não aconteceu nada"
+
+After "Sincronizar com Autos" the customer must click **"Aplicar"**. If no message appears after that, refresh the page (confirmed by Raffa, 16 Dec 2026).
+
+> Depois de carregar em "Sincronizar com Autos", carregue em "Aplicar". Se não aparecer nenhuma mensagem, atualize a página.
+
+### "Posso carregar os ficheiros da Bolt nas Autos?"
+
+Not yet: in Autos, only the Uber upload is available for now (confirmed by Raffa, 16 Dec 2026). Give no date and don't ask PM for a ticket (it's already planned).
+
+> Para já, nas Autos só está disponível o carregamento dos ficheiros da Uber.
+
 ### "Posso exportar as despesas de várias semanas (ex.: desde outubro) para Excel?"
 
 Yes. In **Gestão Financeira**, choose the start week and the end week. Then, in the **"Breakdown do Negócio"** card, click **"Exportar"**. It downloads a CSV (`;`-separated, opens in Excel) with one row per week and a column per expense/revenue platform (frontend `GestaoFinanceira.tsx`, checked 7 Dec 2026).
