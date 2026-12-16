@@ -241,7 +241,7 @@ There are two Revolut options in **Adicionar conta** (Pagamentos em lote):
 - **"Revolut Business"**: the **direct API integration** (no file). The "Enviar pagamentos para a Revolut" button stays disabled until the Revolut account is linked in Configurações ("Ligar a sua conta Revolut").
 A customer who picked "Revolut Business" but just wants a file must add a conta with **"Revolut"** instead (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "A opção "Revolut Business" é para a integração direta com a Revolut. Se quer apenas gerar um ficheiro para depois importar na Revolut, em "Adicionar conta" escolha o banco "Revolut" (em vez de "Revolut Business"). Assim já consegue selecionar os motoristas e gerar o ficheiro."
-**ABanca** is not supported in Pagamentos em lote yet (SCRUM-233); don't give a date.
+**ABanca** is supported in Pagamentos em lote (live, confirmed by Raffa, 16 Dec 2026). It is NOT in the direct bank connection (Contabilidade → Movimentos → Ligar banco); there, import the statement with "Escolher ficheiros" (no date for the direct connection).
 
 ### "O sistema envia as transferências automaticamente ou somos nós que selecionamos?"
 Nothing is sent automatically. With **"Revolut"** (file): select the drivers, generate the file, import it into Revolut. With **"Revolut Business"** (API): select the drivers and click **"Enviar pagamentos para a Revolut"**; only the selected drivers are paid, and drivers already paid that week are skipped (checked in the frontend code, 8 Dec 2026).
