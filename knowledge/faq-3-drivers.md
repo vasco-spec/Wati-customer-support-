@@ -133,3 +133,6 @@ The customer does the **pickup (recolha) in the system with the same data as the
 
 ### "Onde mudo o telefone para onde vão os relatórios?"
 **Answer:** "Diretamente no separador Relatórios."
+
+### Driver asks for help finding a car / a fleet to work with
+Always ask **when he can start** and **in which area he wants to work**, e.g. "Para o ajudarmos a encontrar a viatura certa: a partir de quando pode começar e em que zona quer trabalhar?" (confirmed by Vasco, 16 Dec 2026). You can also point him to https://viaturas.galgosheets.com, where he sees the available vehicles and requests one. With his answer, ask the **Available Vehicles** Claude session for the matching listings (type, budget, region).
