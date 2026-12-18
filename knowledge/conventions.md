@@ -164,7 +164,7 @@ When we ask Vasco something in the Claude session (a decision, an OK, a confirma
 - **Questions about our invoices to the client** → not accounting: Finance GalgoSheets session.
 - **Anything about drivers' 6% or driver payments** → Financial Management Doubts session.
 
-## Clients with an onboarding: report every interaction in #onboarding (confirmed by Vasco, 18 Dec 2026)
+## Clients with an onboarding: report onboarding-related interactions in #onboarding (confirmed by Vasco, 18 Dec 2026)
 - **Every day**, ask the Sales Management session which clients have an onboarding (scheduled or in progress).
-- **Every interaction** with one of those clients (their message, our answer, a reschedule, a question) → ask the Slack Threads session to mention it in **#onboarding** (`C07M87EH90S`), one client per thread.
+- **Only interactions about the onboarding meeting** (scheduling or rescheduling it, preparing for it, questions about what it covers, follow-ups from it) with one of those clients → ask the Slack Threads session to mention it in **#onboarding** (`C07M87EH90S`), one client per thread. Anything else these clients bring (calculations, payments, invoices, accounting, bugs, etc.) is handled as normal, with no #onboarding mention (confirmed by Vasco, 18 Dec 2026).
 - **Use the thread HubSpot already started** ("<Empresa> - Onboarding a começar", posted by the HubSpot app with the client's phone number); it is named after the company, not the person, so match it by phone or by the company on the HubSpot contact. HubSpot posts it **15 minutes before the meeting**. If there is no HubSpot thread (meeting not yet near, or for any other reason) and Customer Support needs to report something, post a new message in #onboarding **tagging Raffa (`<@U07M880N858>`) and Vasco (`<@U07MAMVEG7N>`)**; later updates go in that thread (confirmed by Vasco, 18 Dec 2026).
