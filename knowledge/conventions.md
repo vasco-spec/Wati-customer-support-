@@ -149,3 +149,6 @@ Anything related to HubSpot (deal stage, amount, Churn, contacts) is never done 
 
 ## Ambiguous questions: ask the customer to clarify first (confirmed by Vasco, 14 Dec 2026)
 GalgoSheets **never pays drivers**: it only processes the platforms' data. When a question is unclear or assumes something we don't do (e.g. "vocês pagaram um prémio aos motoristas?"), ask the customer to clarify **before** pinging anyone. Draft: "Nós não fazemos pagamentos aos motoristas, apenas processamos a informação das plataformas. Pode explicar melhor a que se refere?"
+
+## Questions to Vasco in the session: tag him on Slack after 5 minutes (confirmed by Vasco, 18 Dec 2026)
+When we ask Vasco something in the Claude session (a decision, an OK, a confirmation) and he doesn't answer there within 5 minutes, ask the Slack Threads session to post the question in #cs (or #pedidos-contabilidade for accounting) tagging <@U07MAMVEG7N>, one case per message. His answer in the thread counts the same as an answer in the session.
