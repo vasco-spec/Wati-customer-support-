@@ -160,7 +160,7 @@ When we ask Vasco something in the Claude session (a decision, an OK, a confirma
 
 ## Who handles which money/accounting question (confirmed by Vasco, 18 Dec 2026)
 - **A client's own accounting (contabilidade) request** → Contabilidade session.
-- **Requests from the Contabilidade session** (e.g. ask a client for a document, relay a question) are standing: send them without asking Vasco, also as the `mensagem_branco` template when the 24h window is closed. Quiet hours and the password/code rules still apply (confirmed by Vasco, 18 Dec 2026).
+- **Always do what the Contabilidade session asks** (any request: ask a client for a document, relay a question, ask whether to start the accounting, etc.). No approval from Vasco needed, also as the `mensagem_branco` template when the 24h window is closed. Read the client's chat first and report the answer back to Contabilidade. Quiet hours and the password/code rules still apply (confirmed by Vasco, 18 Dec 2026).
 - **Quotes for accounting services** → sales (Sales Management session / Milton).
 - **Questions about our invoices to the client** → not accounting: Finance GalgoSheets session.
 - **Anything about drivers' 6% or driver payments** → Financial Management Doubts session.
