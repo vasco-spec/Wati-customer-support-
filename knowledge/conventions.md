@@ -156,3 +156,9 @@ When we ask Vasco something in the Claude session (a decision, an OK, a confirma
 ## Accounting Slack channels (confirmed by Vasco, 18 Dec 2026)
 - **#pedidos-contabilidade** (`C0CEHG1N718`): quote requests and new accounting requests.
 - **#contabilidade-clientes** (`C0C5U55KRT2`, formerly #contabilidade): only existing accounting clients and clients being migrated to us.
+
+## Who handles which money/accounting question (confirmed by Vasco, 18 Dec 2026)
+- **A client's own accounting (contabilidade) request** → Contabilidade session.
+- **Quotes for accounting services** → sales (Sales Management session / Milton).
+- **Questions about our invoices to the client** → not accounting: Finance GalgoSheets session.
+- **Anything about drivers' 6% or driver payments** → Financial Management Doubts session.
