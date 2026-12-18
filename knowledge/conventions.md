@@ -152,3 +152,7 @@ GalgoSheets **never pays drivers**: it only processes the platforms' data. When 
 
 ## Questions to Vasco in the session: tag him on Slack after 5 minutes (confirmed by Vasco, 18 Dec 2026)
 When we ask Vasco something in the Claude session (a decision, an OK, a confirmation) and he doesn't answer there within 5 minutes, ask the Slack Threads session to post the question in #cs (or #pedidos-contabilidade for accounting) tagging <@U07MAMVEG7N>, one case per message. His answer in the thread counts the same as an answer in the session.
+
+## Accounting Slack channels (confirmed by Vasco, 18 Dec 2026)
+- **#pedidos-contabilidade** (`C0CEHG1N718`): quote requests and new accounting requests.
+- **#contabilidade-clientes** (`C0C5U55KRT2`, formerly #contabilidade): only existing accounting clients and clients being migrated to us.
