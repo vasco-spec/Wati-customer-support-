@@ -163,3 +163,7 @@ When we ask Vasco something in the Claude session (a decision, an OK, a confirma
 - **Quotes for accounting services** → sales (Sales Management session / Milton).
 - **Questions about our invoices to the client** → not accounting: Finance GalgoSheets session.
 - **Anything about drivers' 6% or driver payments** → Financial Management Doubts session.
+
+## Clients with an onboarding: report every interaction in #onboarding (confirmed by Vasco, 18 Dec 2026)
+- **Every day**, ask the Sales Management session which clients have an onboarding (scheduled or in progress).
+- **Every interaction** with one of those clients (their message, our answer, a reschedule, a question) → ask the Slack Threads session to mention it in **#onboarding** (`C07M87EH90S`), one client per thread.
