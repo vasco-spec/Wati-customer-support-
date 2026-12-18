@@ -156,7 +156,7 @@ When we ask Vasco something in the Claude session (a decision, an OK, a confirma
 ## Accounting Slack channels (confirmed by Vasco, 18 Dec 2026)
 - **#pedidos-contabilidade** (`C0CEHG1N718`): quote requests and new accounting requests.
 - **#contabilidade-clientes** (`C0C5U55KRT2`, formerly #contabilidade): only existing accounting clients and clients being migrated to us.
-- **The Slack Threads session watches both channels but relays only what another session can act on:** pings to the bot, replies in threads we opened, customer/client cases (a customer to contact, a document to request, an answer to give), and new rules. Internal team talk is not relayed, e.g. Sandra talking to Vasco and Sergiu about subscriptions, pricing, product ideas or banter (confirmed by Vasco, 18 Dec 2026).
+- **The Slack Threads session listens to the accounting channels only when the bot is pinged** (plus replies in threads the bot opened). Team conversations there (e.g. Sandra talking to Vasco and Sergiu) are not read or relayed to other sessions (confirmed by Vasco, 18 Dec 2026).
 
 ## Who handles which money/accounting question (confirmed by Vasco, 18 Dec 2026)
 - **A client's own accounting (contabilidade) request** → Contabilidade session.
