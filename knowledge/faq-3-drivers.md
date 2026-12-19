@@ -136,3 +136,7 @@ The customer does the **pickup (recolha) in the system with the same data as the
 
 ### Driver asks for help finding a car / a fleet to work with
 Always ask **when he can start** and **in which area he wants to work**, e.g. "Para o ajudarmos a encontrar a viatura certa: a partir de quando pode começar e em que zona quer trabalhar?" (confirmed by Vasco, 16 Dec 2026). You can also point him to https://viaturas.galgosheets.com, where he sees the available vehicles and requests one. With his answer, ask the **Available Vehicles** Claude session for the matching listings (type, budget, region).
+
+### "Vocês fazem a gestão do meu carro TVDE? Entrego-vos o carro e pagam-me um valor por mês?" (private car owner)
+We don't run cars for owners ourselves, but we can point them to fleets that do. Ask for the car's details first (make, model, year, fuel/electric, km) (confirmed by Vasco, 19 Dec 2026).
+**Answer:** "Nós não fazemos essa gestão diretamente, mas podemos indicar-lhe frotas que fazem. Pode dizer-me as características do carro (marca, modelo, ano, combustível/elétrico e quilómetros)?"
