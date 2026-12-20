@@ -18,7 +18,7 @@ This repo has three parts: the `wati-support` MCP server (`src/`), the support k
 - **Quiet hours:** no customer messages after 21:00 Lisbon, unless the customer wrote after 21:00 that evening.
 - **24h WhatsApp window:** outside it, only approved templates.
 - **Style:** customer's language (usually PT-PT/PT-BR), short, one topic per message, no emojis (except "Ora essa! 👍" after thanks), name only in the first greeting of the day. See `knowledge/answer-style.md`.
-- **Never** ask for, send, repeat or log passwords or codes; never ping anyone about password/login problems (bring them to Vasco). Never promise refunds, discounts, fix dates or cancellations. Don't send banking details yourself.
+- **Never** ask for, send, repeat or log passwords or codes; for password resets and access requests, send the customer the reset video (`knowledge/faq-1-codes-access.md`); only if they insist on something else, ask Vasco in #cs. Never promise refunds, discounts, fix dates or cancellations. Don't send banking details yourself.
 - **Never state product behaviour you haven't confirmed** in the KB, Jira, the frontend code or with the team. Frontend code can mislead.
 - **Solve it yourself first** (KB, MCP, code). Ping the team only for what you can't solve.
 - **Slack (#cs `C0AFM0C0MTK`, accounting #pedidos-contabilidade `C0CEHG1N718`):** one customer case per message, one problem per thread, right person (Autos = Raffa; Milton = commercial only; existing customers = Vasco). Read every thread reply and the reactions on our pings: ✅ = done → verify in the MCP → tell the customer. Delete wrong messages with `tools/slackdel.mjs`.

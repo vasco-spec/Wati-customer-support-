@@ -15,6 +15,10 @@ When Raffa asks for **"Credenciais Erradas"** for a platform, send the approved 
 When the customer changes a platform password, our sync stops. **We don't have their passwords, so the customer updates the new password in GalgoSheets themselves** (Plataformas → change credentials). Send the video. If the platform then sends a verification code (Uber SMS can be slow, but it arrives), they forward it to us.
 **Answer:** "A nova senha tem de ser atualizada por si na GalgoSheets, porque nós não temos acesso às senhas. Este vídeo mostra como fazer: https://www.loom.com/share/691652278b694adbb88f64401d9a9709" (confirmed by Vasco, 26 Nov 2026). Never say "vamos voltar a ligar a sua conta" — the team can't without the password.
 
+### Password resets and account-access requests ("quero que mais ninguém aceda à conta", "tirar o acesso a ex-sócios", "esqueci-me da senha")
+**Don't ask Vasco.** Always tell the customer how to reset/change the password, with the reset video (confirmed by Vasco, 20 Dec 2026). **Answer:** "Para que mais ninguém aceda à sua conta GalgoSheets, altere a sua senha. Este vídeo mostra como fazer: https://www.loom.com/share/cc4433e5285e4efc82728803ad245883"
+**Only if the customer insists on something else** (e.g. still wants a user removed, or can't reset) → ask Vasco in #cs via the Slack Threads session. Never put passwords or codes in Slack.
+
 ### "Qual é a minha senha?" / "esqueci-me da password"
 **We don't handle passwords.** Send the customer the video on how to reset the password (confirmed by Vasco, 23 Nov 2026). **Answer:** "Por segurança não temos acesso às senhas. Pode redefinir a sua senha facilmente: este vídeo mostra como https://www.loom.com/share/cc4433e5285e4efc82728803ad245883"
 
