@@ -177,3 +177,6 @@ When we ask Vasco something in the Claude session (a decision, an OK, a confirma
 
 ## Fleet owner agrees to receive an interested driver's contact → send it without asking (confirmed by Vasco, 19 Dec 2026)
 When we ask a fleet owner "Temos uma pessoa interessada no seu <carro>. Quer que passe o seu contacto?" and they say yes, send them the driver's name, phone and what the driver is looking for (model, area, start date) straight away. No need for Vasco's OK. Re-read the chat first and respect quiet hours and the 24h window.
+
+## Requests from the Vehicle Marketplace (Available Vehicles) session → send without asking (confirmed by Vasco, 20 Dec 2026)
+Whatever the Vehicle Marketplace / Available Vehicles session asks us to send to a driver or fleet, send it straight away, with no approval from Vasco, also as the `mensagem_branco` template when the 24h window is closed. Read the chat first, adjust the wording to our style, then report back to that session what was sent. Quiet hours and the password/code rules still apply.
