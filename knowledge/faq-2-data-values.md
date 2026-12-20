@@ -140,6 +140,7 @@ A newly added platform is only synced on Mondays (confirmed by Vasco, 19 Dec 202
 
 ### Tesla for Business added but no charges / cards appear
 The cars must be registered in the Tesla for Business account. If they are still in the normal Tesla account, no charges will appear after the Monday sync (confirmed by Vasco, 20 Dec 2026). Answer: "Já tem os carros registados no Tesla for Business? Na segunda-feira vamos sincronizar os dados do Tesla for Business, mas se os carros ainda estiverem na sua conta normal, os carregamentos não vão aparecer."
+Setup steps (confirmed by Vasco, 20 Dec 2026): create the Tesla for Business account, wait until it is accepted (about 5 days), move the cars to that account; the charges then appear in the weekly syncs. Answer: "Crie a conta Tesla for Business, espere que seja aceite (leva cerca de 5 dias) e passe os carros para essa conta. Depois, nas sincronizações semanais, os carregamentos aparecem na GalgoSheets."
 
 ### "A Via Verde é ativada automaticamente para cada novo veículo?"
 Yes. Vehicles are **added automatically** when they appear in Via Verde **and there are charges on that plate**. No setup is needed. (Confirmed by Vasco, Nov 2026.)
