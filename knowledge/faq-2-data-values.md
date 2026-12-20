@@ -138,6 +138,9 @@ For a platform without integration, see video-library.md (upload Excel/CSV).
 ### "Adicionei a plataforma (ex.: Tesla for Business) mas não aparece nada / nenhum cartão"
 A newly added platform is only synced on Mondays (confirmed by Vasco, 19 Dec 2026). Answer: "As plataformas que são adicionadas só são sincronizadas à segunda-feira."
 
+### Tesla for Business added but no charges / cards appear
+The cars must be registered in the Tesla for Business account. If they are still in the normal Tesla account, no charges will appear after the Monday sync (confirmed by Vasco, 20 Dec 2026). Answer: "Já tem os carros registados no Tesla for Business? Na segunda-feira vamos sincronizar os dados do Tesla for Business, mas se os carros ainda estiverem na sua conta normal, os carregamentos não vão aparecer."
+
 ### "A Via Verde é ativada automaticamente para cada novo veículo?"
 Yes. Vehicles are **added automatically** when they appear in Via Verde **and there are charges on that plate**. No setup is needed. (Confirmed by Vasco, Nov 2026.)
 **Answer:** "Não precisa de fazer nada. Os veículos são adicionados automaticamente assim que aparecem na Via Verde e há cobranças na respetiva matrícula."
