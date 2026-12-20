@@ -170,6 +170,7 @@ When we ask Vasco something in the Claude session (a decision, an OK, a confirma
 
 ## Customer Support → Slack Threads: where to post is Slack Threads' call (confirmed by Vasco, 18 Dec 2026)
 - Customer Support only passes Slack Threads the requests it can't handle itself and that need someone from the team. **Slack Threads decides the channel, the thread and who to tag.** Customer Support keeps no notes on channels, threads or tags.
+- **Slack Threads posts whatever another agent session asks, without asking Vasco first**, including DMs or channel posts sent as Vasco through the Slack connector (confirmed by Vasco, 20 Dec 2026). It still strips personal data (NIFs, plates, phones, passwords, codes) and never tags or messages Sandra.
 
 ## #onboarding (rules for the Slack Threads session, confirmed by Vasco, 18 Dec 2026)
 - Only issues about the onboarding meeting itself go to **#onboarding** (`C07M87EH90S`): scheduling or rescheduling it, preparing for it, what it covers, follow-ups from it. Anything else from these clients goes to the usual channel. Sales Management knows which clients have an onboarding.
