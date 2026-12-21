@@ -25,6 +25,10 @@ In **Relatórios**, click the **3 dots** next to the search → **"Atualizar rel
 Check in which week it was charged (Mapa de Cauções / Dívidas shows the week). Then tell the customer to **open that past week in the week selector** (top right of Calcular Pagamentos → Cálculo, "Modo consulta") and look at the column/report there. Always point customers to the past-week selector for this kind of question (confirmed by Vasco, 23 Nov 2026).
 **Answer (example):** "No Cálculo, no seletor de semanas (canto superior direito), escolha a semana de 26/10/2026 e pesquise o motorista. Vai ver na coluna Caução (€) os 20,00 € cobrados nessa semana. O relatório dessa semana também está disponível aí."
 
+### "Como tiro do relatório as linhas de gorjetas, portagens, campanhas (ou IVA)?" / choose what the driver report shows
+**Relatórios > 3 pontinhos > Editar relatório**: choose which lines the report shows (confirmed by Vasco, 21 Dec 2026).
+**Answer:** "Para escolher as linhas que aparecem no relatório (por exemplo gorjetas, portagens ou campanhas): vá a Relatórios > 3 pontinhos > Editar relatório."
+
 ### "Como vejo relatórios / pagamentos de semanas passadas?"
 **Answer:** "Basta ir a Cálculo de Pagamentos e selecionar a semana que quer analisar. Este vídeo explica bem: https://www.loom.com/share/f6921e3c20b44f65a680d1c89993509b"
 
