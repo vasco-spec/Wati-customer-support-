@@ -108,6 +108,9 @@ In the **Mapa de Cauções**, click the driver's caução and then **"Abater cau
 ### "Porque é que a caução acumulada deste motorista está com este valor?"
 Open the **Mapa de Cauções** and click on the driver: it shows each movement, including values **added manually** (e.g. a manual 270,60€ that pushed the total above the maximum). Answer: "Para ver o que se passa com as cauções basta entrar no Mapa de Cauções e carregar em cima do motorista." (confirmed by Vasco, 16 Nov 2026)
 
+### "A caução acumulada está abaixo do total, o motorista já pagou o resto" / "registei no Mapa de Cauções mas o relatório não muda"
+**First ask in which week the driver paid the extra amount** ("O motorista entregou-lhe esse valor esta semana ou na semana passada?"). Register it in the Mapa de Cauções in **the week it was actually paid**. Example: driver paid 150 € last week → register in the previous week's column (e.g. 07/12, not 14/12); registered in the wrong week, the report doesn't show it. Then Relatórios > 3 pontinhos > Atualizar relatórios (confirmed by Vasco, 21 Dec 2026). If he hasn't paid yet: set the Caução Semanal in Veículos e Cartões.
+
 ### "Pus a Caução Semanal a 0 em Veículos e Cartões, mas no Cálculo aparece 50 €"
 Check **when** they changed it: if it was changed **after this week's payment was started**, the Cálculo for the current week already has the old value. Changes in Veículos e Cartões only apply from the **next** week; for the current week, change the value directly in the Cálculo (confirmed by Vasco, 7 Dec 2026). Same logic for other Veículos e Cartões settings.
 **Answer:** "A Caução Semanal foi mudada para 0 € depois de já ter começado o pagamento desta semana, por isso o Cálculo desta semana ainda tinha os 50 €. As alterações em Veículos e Cartões só contam a partir da semana seguinte. Para a semana em curso, altera-se diretamente no Cálculo."
