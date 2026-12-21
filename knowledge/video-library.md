@@ -22,6 +22,7 @@ These are the videos the team already sends to customers, collected from WhatsAp
 | First-time authorisation (platform/bank) ⚠️ | https://www.loom.com/share/c0dd10bdbc924010a3717da0168fbd25 | 2× |
 | Change platform credentials | https://www.loom.com/share/691652278b694adbb88f64401d9a9709 | 2× |
 | Upload Excel/CSV for platforms without integration | https://www.loom.com/share/385bcbc064be4d2c8f319fed7ab17c62 | 1× |
+| Set up and use Pagamentos em lote (batch payments, any bank in the list) | https://www.loom.com/share/dafdf7ce8ec04e7f879ae34a44490218 | 1× |
 
 ## Drivers
 

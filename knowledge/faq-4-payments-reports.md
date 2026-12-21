@@ -267,6 +267,10 @@ For a new driver on a different commission (e.g. 50% instead of 40%), the custom
 ➡️ Usually the **Revolut/bank authorisation expired**. Escalate.
 **Answer:** "Vamos ver agora — normalmente é a autorização do banco que expirou."
 
+### "Como gero os pacotes de pagamento?" / "Quero configurar os pagamentos em lote"
+Pagamentos em lote works with **any bank in the list** ("Adicionar conta"). It's set up in Calcular Pagamentos (https://app.galgosheets.com/calcular-pagamentos). Send the setup video (confirmed by Vasco, 21 Dec 2026).
+**Answer:** "Os pagamentos em lote funcionam com qualquer banco da lista. Pode configurar em https://app.galgosheets.com/calcular-pagamentos (separador Pagamentos em lote). Este vídeo mostra como fazer: https://www.loom.com/share/dafdf7ce8ec04e7f879ae34a44490218"
+
 ### "Gerei o ficheiro de pagamentos em lote com valores errados" / "Quero gerar o ficheiro SEPA de novo"
 Drivers already in a file show "Já num ficheiro" and can't be selected again. In **Pagamentos em lote**, the ⋮ button next to "Ficheiros desta semana" has **"Repor estado SEPA"**: it removes that week's SEPA files and the drivers go back to "Por registar" (checked in the frontend code, 7 Dec 2026). **Answer:** "Em Pagamentos em lote, clique nos 3 pontinhos ao lado de "Ficheiros desta semana" e escolha "Repor estado SEPA". Isso remove os ficheiros desta semana e os motoristas voltam a "Por registar". Depois corrija os valores no Cálculo, se for preciso, e gere um novo ficheiro para o banco." If the old file was already uploaded to the bank, those payments have to be cancelled at the bank.
 
