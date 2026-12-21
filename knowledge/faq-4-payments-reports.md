@@ -279,7 +279,7 @@ Nothing is sent automatically. With **"Revolut"** (file): select the drivers, ge
 **Answer (Revolut Business):** "Sim, é a pedido. Com a Revolut Business, em Pagamentos em lote seleciona os motoristas que quer pagar e clica em "Enviar pagamentos para a Revolut". Só são enviadas as transferências dos motoristas selecionados, e os que já foram pagos nessa semana são ignorados."
 
 ### "Os recibos verdes aparecem como Pendente em Pagamentos em lote, mas já os registei"
-The "Recibo verde" column shows **"Pendente"** until the driver sends the recibo verde by **WhatsApp, to the same number where they receive the payment slip (talão)** (confirmed by Vasco, 8 Dec 2026).
+The "Recibo verde" column shows **"Pendente"** until the driver sends the recibo verde by **WhatsApp, to the same number where they receive the payment slip (talão)** (confirmed by Vasco, 8 Dec 2026). A recibo the driver sends to the **fleet owner's own number** is **not** read automatically; only recibos sent to the GalgoSheets number are (confirmed by Vasco, 21 Dec 2026).
 **Answer:** "Aparecem como "Pendente" porque os motoristas ainda não enviaram o recibo verde pelo WhatsApp, no mesmo número onde recebem o talão de pagamento. Assim que cada motorista enviar o recibo para esse número, deixa de estar pendente."
 Receipts forwarded **by email** don't count (they can be registered in accounting but stay "Pendente" here).
 
