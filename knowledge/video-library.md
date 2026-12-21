@@ -60,6 +60,7 @@ These are the videos the team already sends to customers, collected from WhatsAp
 | How deposits (cauções) work | https://www.loom.com/share/d7435feb0a994958a320900e37d80f6a | 7× |
 | Deduct from or change deposits | https://www.loom.com/share/6b64dd7dfdea4e3da3a0a203c9e2e6d3 | 2× |
 | How the installments map (Mapa de Parcelamentos) works | https://www.loom.com/share/54f4510e203940308d50368ef019b3c8 | 2× |
+| How to manually change the amount of an installment (e.g. charge half this week, the rest next week) | https://www.loom.com/share/08d3bd480b18479aaff6d926928f0d7d | 1× |
 | Edit installments manually | https://www.loom.com/share/08d3bd480b18479aaff6d926928f0d7d | 4× |
 | Pay drivers directly from the platform to the bank | https://www.loom.com/share/dafdf7ce8ec04e7f879ae34a44490218 | 4× |
 | See previous charges | https://www.loom.com/share/9e53b0bbe36d4153ab69e6ef5ebab5c6 | 1× |

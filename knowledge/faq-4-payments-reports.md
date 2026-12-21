@@ -116,6 +116,10 @@ Check **when** they changed it: if it was changed **after this week's payment wa
 Two places: (1) **Mapa de Cauções**: delete the caução value registered in the **previous week**; (2) **Veículos e Cartões**: clear the driver's **Caução Semanal** and **Caução Total** columns (confirmed by Vasco, 23 Nov 2026).
 **Answer:** "Para cancelar a caução desse motorista: 1. No Mapa de Cauções, apague o valor da caução registado na semana anterior. 2. Em Veículos e Cartões, apague os valores das colunas Caução Semanal e Caução Total desse motorista."
 
+### "Posso alterar o valor de uma parcela?" (e.g. driver has no balance: 240 € instalment → 120 € this week, 120 € next week)
+Yes, the customer can change an installment manually. Send the video (confirmed by Vasco, 21 Dec 2026). Answer directly; don't escalate.
+**Answer:** "Pode alterar o valor dessa parcela manualmente. Este vídeo mostra como fazer: https://www.loom.com/share/08d3bd480b18479aaff6d926928f0d7d"
+
 ### "Quero que a primeira parcela da caução só seja cobrada na próxima semana" (so it doesn't show as debt this week)
 In **Cálculo**, for this week, set the driver's **"Caução"** field to **0 €** (confirmed by Vasco, 15 Dec 2026).
 **Answer:** "No Cálculo desta semana, no campo \"Caução\" desse motorista, coloque 0 €. Assim a primeira parcela só é cobrada na próxima semana."
