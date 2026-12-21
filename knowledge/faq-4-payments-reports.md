@@ -115,6 +115,10 @@ Open the **Mapa de Cauções** and click on the driver: it shows each movement, 
 ### "A caução acumulada está abaixo do total, o motorista já pagou o resto" / "registei no Mapa de Cauções mas o relatório não muda"
 **First ask in which week the driver paid the extra amount** ("O motorista entregou-lhe esse valor esta semana ou na semana passada?"). Register it in the Mapa de Cauções in **the week it was actually paid**. Example: driver paid 150 € last week → register in the previous week's column (e.g. 07/12, not 14/12); registered in the wrong week, the report doesn't show it. Then Relatórios > 3 pontinhos > Atualizar relatórios (confirmed by Vasco, 21 Dec 2026). If he hasn't paid yet: set the Caução Semanal in Veículos e Cartões.
 
+### "Novo Registo de Caução: o botão Adicionar não funciona"
+The "Até atingir um total de (€)" field is at 0. It must hold the driver's total caução; it can't be 0 when the driver already left a value at delivery (at least that value) (confirmed by Vasco, 21 Dec 2026).
+**Answer:** "O botão Adicionar fica bloqueado porque o campo \"Até atingir um total de (€)\" está a 0. Coloque nesse campo o valor total da caução do motorista. Como o motorista já entregou X €, o total tem de ser pelo menos X €."
+
 ### "Pus a Caução Semanal a 0 em Veículos e Cartões, mas no Cálculo aparece 50 €"
 Check **when** they changed it: if it was changed **after this week's payment was started**, the Cálculo for the current week already has the old value. Changes in Veículos e Cartões only apply from the **next** week; for the current week, change the value directly in the Cálculo (confirmed by Vasco, 7 Dec 2026). Same logic for other Veículos e Cartões settings.
 **Answer:** "A Caução Semanal foi mudada para 0 € depois de já ter começado o pagamento desta semana, por isso o Cálculo desta semana ainda tinha os 50 €. As alterações em Veículos e Cartões só contam a partir da semana seguinte. Para a semana em curso, altera-se diretamente no Cálculo."
