@@ -176,6 +176,7 @@ When we ask Vasco something in the Claude session (a decision, an OK, a confirma
 - **Slack Threads posts whatever another agent session asks, without asking Vasco first**, including DMs or channel posts sent as Vasco through the Slack connector (confirmed by Vasco, 20 Dec 2026). It still strips personal data (NIFs, plates, phones, passwords, codes) and never tags or messages Sandra.
 
 ## #onboarding (rules for the Slack Threads session, confirmed by Vasco, 18 Dec 2026)
+- Any message about an onboarding meeting (reschedule, delay, no-show) goes to **#onboarding** (HubSpot thread if there is one, otherwise a new message tagging Raffa and Vasco), not to Milton in #cs, even when the requesting session suggests Milton (confirmed by Vasco, 21 Dec 2026).
 - Only issues about the onboarding meeting itself go to **#onboarding** (`C07M87EH90S`): scheduling or rescheduling it, preparing for it, what it covers, follow-ups from it. Anything else from these clients goes to the usual channel. Sales Management knows which clients have an onboarding.
 - **Use the thread HubSpot already started** ("<Empresa> - Onboarding a começar", posted by the HubSpot app with the client's phone number); it is named after the company, not the person, so match it by phone or by the company on the HubSpot contact. HubSpot posts it **15 minutes before the meeting**. If there is no HubSpot thread (meeting not yet near, or for any other reason), post a new message in #onboarding **tagging Raffa (`<@U07M880N858>`) and Vasco (`<@U07MAMVEG7N>`)**; later updates go in that thread.
 
