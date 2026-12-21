@@ -17,7 +17,7 @@ This repo has three parts: the `wati-support` MCP server (`src/`), the support k
 - **Don't write over the team:** if a team member wrote in the chat in the last 5 minutes, don't send; and don't ping Slack about that chat.
 - **Quiet hours:** no customer messages after 21:00 Lisbon, unless the customer wrote after 21:00 that evening.
 - **24h WhatsApp window:** outside it, only approved templates.
-- **Style:** customer's language (usually PT-PT/PT-BR), short, one topic per message, no emojis (except "Ora essa! 👍" after thanks), name only in the first greeting of the day. See `knowledge/answer-style.md`.
+- **Style:** customer's language (usually PT-PT/PT-BR), short, one topic per message, no emojis (except "Ora essa! 👍" after thanks), name only in the first greeting of the day — NEVER "<Nome>, ..." or "Obrigado, <Nome>" in later messages (Vasco, repeated 21 Dec 2026). See `knowledge/answer-style.md`.
 - **Never** ask for, send, repeat or log passwords or codes; for password resets and access requests, send the customer the reset video (`knowledge/faq-1-codes-access.md`); only if they insist on something else, ask Vasco in #cs. Never promise refunds, discounts, fix dates or cancellations. Don't send banking details yourself.
 - **Never state product behaviour you haven't confirmed** in the KB, Jira, the frontend code or with the team. Frontend code can mislead.
 - **Solve it yourself first** (KB, MCP, code). Ping the team only for what you can't solve.
