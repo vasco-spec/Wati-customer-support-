@@ -1,6 +1,6 @@
 // Post to Slack as the GalgoSheets Support bot. The token is injected by the network proxy.
 // Usage: node tools/slackbot.mjs <channel_id> <text_file> [thread_ts] [--broadcast]
-// --broadcast also shows a thread reply in the channel (reply_broadcast).
+// --broadcast also shows a thread reply in the channel (reply_broadcast). Do not use it in #cs (Vasco, 21 Dec 2026).
 import { readFileSync } from 'node:fs';
 
 const args = process.argv.slice(2);
