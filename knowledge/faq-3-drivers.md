@@ -124,6 +124,10 @@ The reports are sent from a **different number** than this support chat: **+351 
 Yes. When doing the delivery (entrega) or pickup (recolha), the kilometres can be edited in the **first step** (confirmed by the team, 16 Nov 2026). Other auto problems (wrong driver, damages that can't be deleted) go to Raffa.
 **Answer:** "Sim, é possível editar. Quando fizer a entrega ou a recolha, no primeiro passo consegue editar o valor dos KMs."
 
+**"O número máximo de dias que se podem cobrar são 7?" (Autos / aluguer):** in Autos the time between entrega and recolha has no limit; the "Dias" column in Associar Veículos e Cartões, used to charge the rent, goes up to 7 (confirmed by Raffa, 21 Dec 2026). Answer: "Nos Autos o tempo entre a entrega e a recolha não tem limite. Já a coluna \"Dias\" em Associar Veículos e Cartões, usada para cobrar o aluguer, vai até 7 dias (uma semana)."
+
+**Merging drivers and Autos:** merging two records of the same driver now also updates the Autos automatically. The fix for Autos showing a driver under different names is done and being released; say "em breve", no date (confirmed by Raffa, 21 Dec 2026).
+
 ### "É possível editar o auto de entrega quando houve enganos?"
 No. A finished handover (auto de entrega) can't be edited. The customer has to register the vehicle return (recolha) and do the handover again (confirmed by Vasco and Raffa, 19 Nov 2026). Cancelling a handover is already on the team's improvements list, but don't promise a date.
 **Answer:** "Não é possível editar o auto de entrega. Para corrigir, tem de registar a devolução da viatura e fazer a entrega de novo."
