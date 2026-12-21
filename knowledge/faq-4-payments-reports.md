@@ -29,6 +29,10 @@ Check in which week it was charged (Mapa de Cauções / Dívidas shows the week)
 **Relatórios > 3 pontinhos > Editar relatório**: choose which lines the report shows (confirmed by Vasco, 21 Dec 2026).
 **Answer:** "Para escolher as linhas que aparecem no relatório (por exemplo gorjetas, portagens ou campanhas): vá a Relatórios > 3 pontinhos > Editar relatório."
 
+### "Como insiro o logo da empresa nos relatórios?"
+**Configurações > Relatórios** has a logo upload. Also send the report-editing video (confirmed by Vasco, 21 Dec 2026).
+**Answer:** "Pode inserir o logo em Configurações > Relatórios, onde tem a opção para carregar o logo. Este vídeo mostra como editar os relatórios: https://www.loom.com/share/c8eb9feebf644eddab235c474b4a29cc"
+
 ### "Como vejo relatórios / pagamentos de semanas passadas?"
 **Answer:** "Basta ir a Cálculo de Pagamentos e selecionar a semana que quer analisar. Este vídeo explica bem: https://www.loom.com/share/f6921e3c20b44f65a680d1c89993509b"
 
@@ -75,6 +79,10 @@ In the **Mapa de Dívidas**, the default filter is **"Em aberto"**. Paid debts a
 ### "Como corrijo/limpo dívidas ou valores negativos?" / "de onde vem esta dívida?"
 **Answer:** "Pode gerir as dívidas manualmente no Mapa de Dívidas — este vídeo explica bem: https://www.loom.com/share/4b80573326ea4fc89eb6e134a4862d6f. Para perceber de onde vem um valor, comece pelo Histórico de Pagamentos do motorista." **A debt or payment can only be registered in the Mapa de Dívidas on the previous week**, not on older weeks (confirmed by Vasco, 24 Nov 2026).
 Extra: when a driver ends a week negative, the debt carries over to the next week automatically.
+
+### "Dá para deixar a dívida de um motorista cativa / não cobrar por agora?"
+Not possible. For now the only way is to clear the value in the "Dívida" column in Cálculo (confirmed by Vasco, 21 Dec 2026).
+**Answer:** "Neste momento não é possível deixar a dívida cativa. Para já, a única forma é apagar o valor na coluna "Dívida" no Cálculo."
 
 ### "Porque é que o sistema devolveu/pagou X€ a um motorista?"
 Usually a **payment was registered in the Mapa de Dívidas in a week when the driver had no debt**. The driver's popup shows "Dívida registada 0,00 €", "Pagamentos X €", "Crédito da semana −X €", so the system treats it as a credit and pays it back to the driver. (Confirmed by Vasco, Nov 2026.)
