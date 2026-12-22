@@ -192,6 +192,7 @@ Whatever the Vehicle Marketplace / Available Vehicles session asks us to send to
 - Any question from a driver or fleet about the vehicle marketplace (cars for rent, matching drivers with fleets, listings, contact requests) goes to **#vehicle-marketplace** (`C0CUFEKQ68L`), not #cs.
 - Questions about how a fleet's listing is set up (area/districts shown, listing settings, what the fleet should change) are not matchmaking: they go to **#cs** for Vasco (confirmed by Vasco, 21 Dec 2026).
 - **Francisco Silva** (<@U0CU9PMLCPQ>) is the ops person in charge: he calls drivers and does the matchmaking. Tag him there for these questions.
+- Francisco has no WhatsApp access, so in **#vehicle-marketplace only**, posts for him include the driver's/fleet's phone number so he can call. This is the one exception to "no phone numbers in Slack"; everywhere else phone numbers stay out (confirmed by Vasco, 22 Dec 2026).
 
 ## New accounts and account authorisation (confirmed by Vasco, 21 Dec 2026)
 
