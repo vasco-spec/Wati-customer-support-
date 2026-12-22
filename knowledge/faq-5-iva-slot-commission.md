@@ -21,6 +21,13 @@ Typical explanation: IVA included in the total is Total / 1.06. Charging 6% on t
 ### "Quero mudar para slot fixo / comissão / percentagens diferentes por motorista"
 **Answer:** "É possível, sim — inclusive percentagens diferentes por motorista." ➡️ Escalate. The team configures it or shows how.
 
+### "A coluna Slot Cartão Frota pode cobrar só a alguns motoristas?"
+**No.** When the Slot Cartão Frota column is on, it applies to all drivers: drivers **with** fuel-card consumption don't pay; drivers **without** consumption pay the 2%. The team switches it on or off on request (confirmed by Vasco, 22 Dec 2026).
+**Answer:** "Não é possível aplicar só a alguns motoristas: a coluna Slot Cartão Frota, quando está ligada, aplica-se a todos. Quem tem consumos no cartão frota não paga; quem não tiver consumos paga os 2%. Quando quiser voltar a usá-la, é só avisar e voltamos a ligar."
+
+### "O Slot é cobrado sobre que valor?"
+The slot is charged on the value **without IVA**, and without gorjetas and portagens, which go 100% to the driver. Check `ver_formulas_total` and recompute the Total. Known bug: the report line "Slot (%)" shows the % of the full Líquido, not the value actually used in the Total (SCRUM-282) (confirmed by Vasco, 22 Dec 2026).
+
 ### "Se o motorista enviar o recibo verde em PDF, o sistema lê e mostra quanto ele deve de recibo verde?"
 Yes (new feature, Nov 2026). The fleet just needs to turn on the **Mapa de Recibos Verdes** in **Configurações**. Answer: "Sim. Basta ativar o Mapa de Recibos Verdes nas Configurações." (Confirmed by Vasco, 17 Nov 2026.)
 **Where it is after turning it on:** menu **Calcular Pagamentos → Mapa de Recibos verdes**. Send the screenshot `knowledge/images/menu-mapa-recibos-verdes.png` with "Fica no menu Calcular Pagamentos → Mapa de Recibos verdes."
