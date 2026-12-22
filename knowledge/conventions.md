@@ -191,3 +191,8 @@ Whatever the Vehicle Marketplace / Available Vehicles session asks us to send to
 - Any question from a driver or fleet about the vehicle marketplace (cars for rent, matching drivers with fleets, listings, contact requests) goes to **#vehicle-marketplace** (`C0CUFEKQ68L`), not #cs.
 - Questions about how a fleet's listing is set up (area/districts shown, listing settings, what the fleet should change) are not matchmaking: they go to **#cs** for Vasco (confirmed by Vasco, 21 Dec 2026).
 - **Francisco Silva** (<@U0CU9PMLCPQ>) is the ops person in charge: he calls drivers and does the matchmaking. Tag him there for these questions.
+
+## New accounts and account authorisation (confirmed by Vasco, 21 Dec 2026)
+
+- **New accounts** are posted in Slack **#sales** (`C07USTM9LM8`) as "Nova conta criada" with company, email and phone. Look there to find a newly created account (the GalgoSheets MCP may not show it yet).
+- **Account authorisation:** if someone who is not the account holder asks about a company's account, confirm with the account holder that they are authorised before giving any account details (template `mensagem_branco` if the holder's window is closed).
