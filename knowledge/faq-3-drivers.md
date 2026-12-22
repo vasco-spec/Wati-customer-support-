@@ -147,3 +147,7 @@ Always ask **when he can start** and **in which area he wants to work**, e.g. "P
 ### "Vocês fazem a gestão do meu carro TVDE? Entrego-vos o carro e pagam-me um valor por mês?" (private car owner)
 We don't run cars for owners ourselves, but we can point them to fleets that do. Ask for the car's details first (make, model, year, fuel/electric, km) (confirmed by Vasco, 19 Dec 2026).
 **Answer:** "Nós não fazemos essa gestão diretamente, mas podemos indicar-lhe frotas que fazem. Pode dizer-me as características do carro (marca, modelo, ano, combustível/elétrico e quilómetros)?"
+
+### "Quando apago o motorista em Veículos e Cartões, ele é apagado das vistorias?"
+**No.** Removing a driver in Veículos e Cartões does not remove him from the vistorias (confirmed by Raffa, 22 Dec 2026).
+**Answer:** "Não. Apagar o motorista em Veículos e Cartões não o apaga das vistorias."
