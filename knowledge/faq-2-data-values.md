@@ -46,6 +46,9 @@ Yes: a manual EDP value must be typed **already without the 23% VAT**. Manual va
 ### "Podem incluir a VLOZ?"
 VLOZ is **not supported yet** (confirmed by Vasco, 30 Nov 2026). **Answer:** "De momento ainda não temos integração com a VLOZ."
 
+### "Adicionei a POP. Vai sincronizar automaticamente?"
+POP now syncs with the POP credentials the customer enters in Plataformas; after adding it, it syncs that same week. If the credentials are wrong it can't sync: ask the customer to correct them in Plataformas (never ask for or repeat the credentials) (confirmed by Raffa, 22 Dec 2026). The "Upload manual" answer below may be outdated: check with the team if a customer sees it.
+
 ### "Adicionei a POP mas diz 'Upload manual'. O que quer dizer?"
 POP has no automatic integration: it works by file upload, but **we do the upload for the customer**. **Answer:** "Quer dizer que a POP funciona por carregamento de ficheiro, mas somos nós que tratamos disso. Não precisa de fazer nada." (confirmed by Vasco, 17 Nov 2026)
 
