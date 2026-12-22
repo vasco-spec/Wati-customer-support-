@@ -39,11 +39,11 @@ Tell them about the new **Anúncios de Viaturas** feature (confirmed by Vasco, 7
 GalgoSheets doesn't rent vehicles, but we can point them to a rental company we know: Edax Rent (confirmed by Vasco, 14 Dec 2026).
 **Answer:** "Nós não alugamos viaturas, mas conhecemos uma empresa que aluga: a Edax Rent."
 
-### "I want to list my vehicles on the GalgoSheets public page" (lead, not yet a customer) (Anúncios de Viaturas)
-Listing needs a GalgoSheets account. Tell the lead to create one first, then explain where to publish, and end by suggesting a meeting (confirmed by Vasco, 11 Dec 2026). Reply in the lead's language, no prices.
-**Answer (two messages):** "To list your vehicles, first create your GalgoSheets account here: https://galgosheets-backoffice-v2.netlify.app/login" then "Then, in the back office, go to Viaturas (Vehicles) > Anúncios (Listings) > Publicar anúncio (Publish listing). Your vehicles will appear on our public page (viaturas.galgosheets.com) and interested drivers send you their requests there. Would you like a quick meeting so we can show you how it works? What day and time suit you?"
-
-**"Olá! Quero anunciar viaturas da minha frota na página pública da GalgoSheets."** is the pre-filled message from the button on viaturas.galgosheets.com. It is a real request: always answer it, even right after we sent the Anúncios explanation (confirmed by Vasco, 15 Dec 2026). Check with `procurar_empresa` whether they already have an account: if yes, send the back-office path (login link + Viaturas > Anúncios > Publicar anúncio); if not, the two-message lead answer above. End by offering a quick call and asking for a day and time.
+### A fleet wants to announce / list vehicles ("Quero anunciar viaturas da minha frota na página pública da GalgoSheets.", "quero anunciar um carro") (Anúncios de Viaturas)
+**New approach (confirmed by Vasco, 22 Dec 2026; replaces the old "create an account + Publicar anúncio + meeting" answer):** acknowledge it, thank them, and ask for their **email** and the **vehicle details**. Customer or lead, same answer. Reply in their language, no prices from us.
+**Answer:** "Obrigado pelo interesse em anunciar as suas viaturas na GalgoSheets. Para tratarmos do anúncio, pode enviar-nos o seu email e os dados da viatura: marca e modelo, ano, combustível, zona e valor por semana?"
+When they reply, ask Slack Threads to **post it on #vehicle-marketplace** (fleet name, contact, email and vehicle details). We never post on Slack directly: "post" = Slack Threads posts. Then tell the fleet: "Obrigado. Já temos tudo, vamos tratar do anúncio." (don't give a publication date).
+The pre-filled message "Olá! Quero anunciar viaturas da minha frota na página pública da GalgoSheets." comes from the button on viaturas.galgosheets.com. It is a real request: always answer it (confirmed by Vasco, 15 Dec 2026).
 
 ### "Onde vejo os motoristas que me contactaram pelo site?" (Anúncios de Viaturas)
 The drivers' requests are in the back office, on the /viaturas page, Anúncios section: select the listing and click "Ver detalhes" to see the name and phone each driver left (confirmed by Raffa, 11 Dec 2026).
