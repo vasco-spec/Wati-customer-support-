@@ -157,6 +157,7 @@ GalgoSheets **never pays drivers**: it only processes the platforms' data. When 
 ## Questions to Vasco in the session: tag him on Slack after 5 minutes (confirmed by Vasco, 18 Dec 2026)
 When we ask Vasco something in the Claude session (a decision, an OK, a confirmation) and he doesn't answer there within 5 minutes, ask the Slack Threads session to post the question in #cs (or #pedidos-contabilidade for accounting) tagging <@U07MAMVEG7N>, one case per message. His answer in the thread counts the same as an answer in the session.
 **No exceptions, and it applies to every open question** (confirmed by Vasco, 20 Dec 2026): if Vasco is in the session but leaves a question pending (he answers other things, or goes quiet), still ping him on Slack after a while. Otherwise the issue stays open. This includes access questions that reach him (see faq-1); only passwords and codes themselves never go to Slack.
+**All confirmations go to Slack, for every session** (confirmed by Vasco, 22 Dec 2026): anything that needs Vasco's confirmation is asked through Slack Threads in the right channel (#cs, #pedidos-contabilidade, #vehicle-marketplace…), not left waiting in a Claude session chat. This applies to the other sessions too (Available Vehicles, Contabilidade, etc.).
 
 ## Accounting Slack channels (confirmed by Vasco, 18 Dec 2026)
 - **#pedidos-contabilidade** (`C0CEHG1N718`): quote requests and new accounting requests.
