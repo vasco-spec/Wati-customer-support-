@@ -195,6 +195,7 @@ Whatever the Vehicle Marketplace / Available Vehicles session asks us to send to
 - Francisco has no WhatsApp access, so in **#vehicle-marketplace only**, posts for him include the driver's/fleet's phone number so he can call. This is the one exception to "no phone numbers in Slack"; everywhere else phone numbers stay out (confirmed by Vasco, 22 Dec 2026).
 - Every update on a possible driver↔fleet match (contact passed, owner confirmed availability/price, driver waiting, deal agreed, car no longer available) is posted in that match's **#vehicle-marketplace** thread, so Francisco can follow what happens (confirmed by Vasco, 22 Dec 2026).
 - Posts in **#vehicle-marketplace** never go out in Vasco's name (no Slack connector posting as him): they go through Slack Threads with the GalgoSheets Support bot (confirmed by Vasco, 22 Dec 2026).
+- Posts in **#vehicle-marketplace** are short and direct; when there is more than one item, use a bullet list (one item per bullet) (confirmed by Vasco, 23 Dec 2026).
 
 ## New accounts and account authorisation (confirmed by Vasco, 21 Dec 2026)
 
