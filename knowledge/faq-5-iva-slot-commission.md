@@ -45,3 +45,6 @@ There is a column **NãoCobraCombustivel** for this. When it is 1 for a driver, 
 
 ### "O Cálculo desconta a comissão outra vez" / Cálculo lower than the report for a commission driver
 Not a bug. Check whether the same percentage is set twice: as IVA (in the **IVA Plataforma** column) **and** as commission. The customer has to choose one: either 6% IVA in IVA Plataforma, or 6% commission (confirmed by Vasco, 16 Dec 2026).
+
+### "Qual é o retorno líquido da frota?" (commission fleets: how much the fleet really keeps)
+For a fleet working on commission, the net return is **Comissão − Carregamento − Via Verde**: the commission the fleet charges, minus the charging and Via Verde costs the fleet paid for that driver (confirmed by Vasco, 23 Dec 2026).
