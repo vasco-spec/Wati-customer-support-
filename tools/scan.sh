@@ -10,4 +10,4 @@ node -e '
 const d=JSON.parse(require("fs").readFileSync("open.json"));const a=Array.isArray(d)?d:(d.items||d.conversations||[]);
 console.log("open:",a.length);for(const c of a){const m=(c.context&&c.context.messages)||[];const l=m[m.length-1]||{};console.log(c.conversation_id,l.sent_at,l.direction,(l.text||"").slice(0,70).replace(/\n/g," "))}'
 touch skip.txt
-node "$T/closeinactive.mjs" 2.5 --skip "$(grep -v '^#' skip.txt | paste -sd,)" 2>&1 | grep -v -e UNDICI -e trace-warnings | grep -e CLOSED -e DUE -e ERR | sed 's/^/[close] /'
+node "$T/closeinactive.mjs" 2.5 --skip "$(grep -v '^#' skip.txt | paste -sd,)" 2>&1 | grep -v -e UNDICI -e trace-warnings | grep -e CLOSED -e DUE -e ERR -e UNANSWERED | sed 's/^/[close] /'

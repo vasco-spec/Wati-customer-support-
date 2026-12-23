@@ -65,7 +65,11 @@ for (const it of items) {
   const ageH = (now - new Date(last.created)) / 36e5;
   const txt = (last.text || "").trim();
   if (!last.owner) { // customer wrote last
-    if (ageH >= hours) await close(id, name, `${ageH.toFixed(1)}h, customer last`);
+    // Count only available hours (00:00-08:00 Lisbon don't count), so overnight messages are still open in the morning.
+    // A question or a longer message is never closed automatically: it is listed as UNANSWERED for a reply.
+    const availC = availableHours(new Date(last.created).getTime(), now);
+    if (txt.includes("?") || txt.length > 60 || !txt) { if (availC >= hours) console.log(`UNANSWERED ${name} | ${availC.toFixed(1)} avail h: "${txt.slice(0, 80).replace(/\n/g, " ")}" | ${id}`); }
+    else if (availC >= hours) await close(id, name, `${availC.toFixed(1)} avail h, customer last`);
   } else if (CLOSING.test(txt) && !txt.includes("?")) { // we closed the topic
     if (ageH >= hours) await close(id, name, `${ageH.toFixed(1)}h, our closing msg`);
   } else { // we are waiting for the customer
