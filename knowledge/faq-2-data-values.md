@@ -23,6 +23,11 @@ No: Tesla does not allow syncing through its app. There's a Wati quick reply wit
 **But:** if the fleet enrols in **Tesla for Business**, we can sync the charging. Sign-up link (PT): https://accounts.tesla.com/pt_PT/business/get-started. Tell them to let us know once it's done so we help connect it (confirmed by Vasco, 30 Nov 2026).
 **Tesla for Business is available to clients now** (confirmed by Vasco, 16 Dec 2026): the customer adds it in Plataformas like any other platform (see the rule below).
 
+### "Têm parceria com a Repsol? Consigo ligar o cartão Repsol frota?"
+Yes, Repsol frota is supported (confirmed by Vasco, 23 Dec 2026). The customer adds it like the other fuel cards.
+**Answer:** "Sim, o cartão Repsol frota é suportado. Para o ligar, vá a Plataformas > Adicionar Plataformas > Repsol e coloque as credenciais da sua conta Repsol frota."
+Note: `ver_plataformas` in the MCP only lists platforms a company has already connected, so it can't confirm which platforms are supported.
+
 ### "Quando vamos ter integração da Atlante?" / "Vou usar um cartão Atlante, conseguem integrar?"
 Not yet: we're waiting on Atlante to finish the integration on their side. They're slow, so **don't give an estimate** (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Ainda não. A integração com a Atlante depende deles e estamos à espera que a terminem do lado deles. Como está a ser lenta, não conseguimos dar uma previsão de data."
