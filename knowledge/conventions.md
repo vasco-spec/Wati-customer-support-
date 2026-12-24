@@ -187,6 +187,7 @@ When we ask a fleet owner "Temos uma pessoa interessada no seu <carro>. Quer que
 
 ## Requests from the Vehicle Marketplace (Available Vehicles) session → send without asking (confirmed by Vasco, 20 Dec 2026)
 Whatever the Vehicle Marketplace / Available Vehicles session asks us to send to a driver or fleet, send it straight away, with no approval from Vasco, also as the `mensagem_branco` template when the 24h window is closed. Read the chat first, adjust the wording to our style, then report back to that session what was sent. Quiet hours and the password/code rules still apply.
+- **Messages Francisco asks for are always sent** (confirmed by Vasco, 24 Dec 2026), including to fleets whose chat a teammate assigned to themselves. Don't hold them for approval.
 
 ## #vehicle-marketplace (confirmed by Vasco, 20 Dec 2026)
 - Any question from a driver or fleet about the vehicle marketplace (cars for rent, matching drivers with fleets, listings, contact requests) goes to **#vehicle-marketplace** (`C0CUFEKQ68L`), not #cs.
