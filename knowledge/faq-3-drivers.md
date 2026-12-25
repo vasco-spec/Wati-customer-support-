@@ -53,6 +53,10 @@ The drivers' requests are in the back office, on the /viaturas page, Anúncios s
 Yes: the 20% is only paid after the deal with the driver is closed (confirmed by Vasco, 8 Dec 2026).
 **Answer:** "Sim, os 20% só são pagos depois de o negócio com o motorista estar fechado."
 
+### "Qual a comissão?" (Anúncios de Viaturas)
+The commission is 20% of the rent the driver pays, so it depends on the value agreed for the car (confirmed by Vasco, 25 Dec 2026). It is only charged once the deal is closed (see above).
+**Answer:** "A comissão é de 20% do valor da renda que o motorista paga, por isso depende do valor acordado para cada viatura. Só é cobrada depois de o negócio com o motorista estar fechado."
+
 ### "O anúncio ficou sem foto" (Anúncios de Viaturas)
 The fleet doesn't add the photo. **At midnight the system runs a process that looks at the car names without an image and generates an image for them automatically** (confirmed by Raffa, 9 Dec 2026). So a listing published during the day gets its image that night.
 **Answer:** "Sobre a foto do anúncio: o sistema gera automaticamente, durante a noite, uma imagem para as viaturas que não têm foto. Se ainda não a vir amanhã, diga-me."
