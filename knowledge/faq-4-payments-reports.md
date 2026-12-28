@@ -301,6 +301,10 @@ A customer who picked "Revolut Business" but just wants a file must add a conta 
 **Answer:** "A opção "Revolut Business" é para a integração direta com a Revolut. Se quer apenas gerar um ficheiro para depois importar na Revolut, em "Adicionar conta" escolha o banco "Revolut" (em vez de "Revolut Business"). Assim já consegue selecionar os motoristas e gerar o ficheiro."
 **ABanca** is supported in Pagamentos em lote (live, confirmed by Raffa, 16 Dec 2026). It is NOT in the direct bank connection (Contabilidade → Movimentos → Ligar banco); there, import the statement with "Escolher ficheiros" (no date for the direct connection).
 
+### "Gerei o ficheiro de pagamentos em lote. Como o importo no banco?"
+Nothing goes to the bank automatically: the customer imports the generated XML file on the bank's site and authorises the transfers there. For **Santander** there is a step-by-step article: https://galgosheets.com/post14/ (sent by Vasco, 28 Dec 2026). Other banks: ask which bank, then escalate in #cs if there's no guide.
+**Answer:** "Não vai diretamente. Em Pagamentos em lote seleciona os motoristas e gera o ficheiro de pagamentos. Depois importa esse ficheiro no site do seu banco e autoriza lá as transferências. Este vídeo mostra como fazer: https://www.loom.com/share/dafdf7ce8ec04e7f879ae34a44490218" (Santander: add "Neste artigo vê como fazer no Santander: https://galgosheets.com/post14/")
+
 ### "O sistema envia as transferências automaticamente ou somos nós que selecionamos?"
 Nothing is sent automatically. With **"Revolut"** (file): select the drivers, generate the file, import it into Revolut. With **"Revolut Business"** (API): select the drivers and click **"Enviar pagamentos para a Revolut"**; only the selected drivers are paid, and drivers already paid that week are skipped (checked in the frontend code, 8 Dec 2026).
 **Answer (Revolut Business):** "Sim, é a pedido. Com a Revolut Business, em Pagamentos em lote seleciona os motoristas que quer pagar e clica em "Enviar pagamentos para a Revolut". Só são enviadas as transferências dos motoristas selecionados, e os que já foram pagos nessa semana são ignorados."
