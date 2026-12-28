@@ -36,3 +36,5 @@ T=/home/user/Wati-customer-support-/tools
 - `bcast.mjs <whatsappNumber> [pageSize]`: last messages of a contact including the text of campaigns (broadcasts) we sent, which `conv.mjs` hides. Read it before answering a reply to a campaign.
 
 - `skipreview.mjs` — read-only review of `./skip.txt` (lines: `<conv id> [date] [reason]`): marks each entry CLOSED-ALREADY / BAD-ID / STALE / CUSTOMER-LAST / ACTIVE so finished chats are taken off the list and can close. Used by the hourly "Skip list & chat closing review" routine.
+
+- `casedone.sh <conv> [--keep-open]` — case finished: removes the chat from `./skip.txt` (backup `skip.bak.*`) and closes it in Wati in one step. `scan.sh` prints `[close] SKIP-STALE <conv>` for skip.txt chats where we wrote last ≥2.5 h ago, so finished cases are caught on every check, not only in the hourly skip review.
