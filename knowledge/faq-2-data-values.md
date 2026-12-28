@@ -139,6 +139,10 @@ If the difference is in a week just closed, the Uber payments file can be **gene
 ### "A Via Verde não bate certo" / "o valor debitado é diferente"
 **Answer:** "A Via Verde nunca bate certo a 100% com a semana, porque o período de cobrança da Via Verde está sempre atrasado e há valores já cobrados anteriormente. Não fica a perder — os valores são cobrados ao motorista quando entram no extrato."
 
+### "O que está a ser cobrado?" / "Que valores de <plataforma> estão a ser cobrados?" (any question about charges)
+**Standing rule:** whenever anyone asks about charges (Via Verde, Prio, Bolt, Uber, fuel, any platform), always tell them they can see exactly what is being charged in the **green boxes at the top of Calcular Pagamentos** (one per platform, each with a "Ver dados" link) (confirmed by Vasco, 28 Dec 2026). Answer directly; don't escalate.
+**Answer:** "Pode ver exatamente o que está a ser cobrado nas caixas verdes no topo de Calcular Pagamentos. Cada plataforma tem a sua caixa: basta clicar em \"Ver dados\"."
+
 ### "Que datas da Via Verde estão a ser cobradas esta semana?"
 The customer opens the **Via Verde box at the top of the Cálculo** (Calcular Pagamentos) to see the dates of the charges included (confirmed by Vasco, 28 Dec 2026). Answer directly; don't escalate.
 **Answer:** "Para ver as datas dos valores da Via Verde que estão a ser cobrados, basta abrir a caixa da Via Verde no topo do Cálculo, em Calcular Pagamentos."
