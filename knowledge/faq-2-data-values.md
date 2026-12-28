@@ -139,6 +139,10 @@ If the difference is in a week just closed, the Uber payments file can be **gene
 ### "A Via Verde não bate certo" / "o valor debitado é diferente"
 **Answer:** "A Via Verde nunca bate certo a 100% com a semana, porque o período de cobrança da Via Verde está sempre atrasado e há valores já cobrados anteriormente. Não fica a perder — os valores são cobrados ao motorista quando entram no extrato."
 
+### "Que datas da Via Verde estão a ser cobradas esta semana?"
+The customer opens the **Via Verde box at the top of the Cálculo** (Calcular Pagamentos) to see the dates of the charges included (confirmed by Vasco, 28 Dec 2026). Answer directly; don't escalate.
+**Answer:** "Para ver as datas dos valores da Via Verde que estão a ser cobrados, basta abrir a caixa da Via Verde no topo do Cálculo, em Calcular Pagamentos."
+
 ### "Como adiciono uma nova plataforma?" (Via Verde, Prio, Bolt…)
 **Answer** (the team's quick reply, Nov 2026): "Para adicionar uma nova plataforma basta ir a Plataformas (https://galgosheets-backoffice-v2.netlify.app/platforms) e, no canto superior direito, clicar em 'Adicionar Plataformas'. Lá pode ver as plataformas que suportamos. Caso haja alguma que precise que nós suportemos é só dizer."
 For a platform without integration, see video-library.md (upload Excel/CSV).
