@@ -138,6 +138,10 @@ Three columns (confirmed by Vasco, 22 Dec 2026): **Caução** = charged this wee
 Check **when** they changed it: if it was changed **after this week's payment was started**, the Cálculo for the current week already has the old value. Changes in Veículos e Cartões only apply from the **next** week; for the current week, change the value directly in the Cálculo (confirmed by Vasco, 7 Dec 2026). Same logic for other Veículos e Cartões settings.
 **Answer:** "A Caução Semanal foi mudada para 0 € depois de já ter começado o pagamento desta semana, por isso o Cálculo desta semana ainda tinha os 50 €. As alterações em Veículos e Cartões só contam a partir da semana seguinte. Para a semana em curso, altera-se diretamente no Cálculo."
 
+### "Tiro a caução no Cálculo todas as semanas e todas as semanas volta"
+The driver has a value in **Caução Semanal** (Calcular Pagamentos > Veículos e Cartões), so it is charged again every week (confirmed by Vasco, 28 Dec 2026). Answer directly; don't escalate.
+**Answer:** "A caução aparece todas as semanas porque esse motorista tem um valor na coluna Caução Semanal, em Calcular Pagamentos > Veículos e Cartões. Se não quiser que seja descontada todas as semanas, basta retirar esse valor." To cancel the caução completely, see the next entry.
+
 ### "Quero cancelar/retirar a caução de um motorista" (e.g. set to 500€, at 250€, deleting doesn't stick)
 Two places: (1) **Mapa de Cauções**: delete the caução value registered in the **previous week**; (2) **Veículos e Cartões**: clear the driver's **Caução Semanal** and **Caução Total** columns (confirmed by Vasco, 23 Nov 2026).
 **Answer:** "Para cancelar a caução desse motorista: 1. No Mapa de Cauções, apague o valor da caução registado na semana anterior. 2. Em Veículos e Cartões, apague os valores das colunas Caução Semanal e Caução Total desse motorista."
