@@ -34,3 +34,5 @@ T=/home/user/Wati-customer-support-/tools
 | `kb-index.mjs` | Regenerates `knowledge/INDEX.md` (run inside the repo after editing `knowledge/`) |
 
 - `bcast.mjs <whatsappNumber> [pageSize]`: last messages of a contact including the text of campaigns (broadcasts) we sent, which `conv.mjs` hides. Read it before answering a reply to a campaign.
+
+- `skipreview.mjs` — read-only review of `./skip.txt` (lines: `<conv id> [date] [reason]`): marks each entry CLOSED-ALREADY / BAD-ID / STALE / CUSTOMER-LAST / ACTIVE so finished chats are taken off the list and can close. Used by the hourly "Skip list & chat closing review" routine.
