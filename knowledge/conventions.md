@@ -202,3 +202,7 @@ Whatever the Vehicle Marketplace / Available Vehicles session asks us to send to
 
 - **New accounts** are posted in Slack **#sales** (`C07USTM9LM8`) as "Nova conta criada" with company, email and phone. Look there to find a newly created account (the GalgoSheets MCP may not show it yet).
 - **Account authorisation:** if someone who is not the account holder asks about a company's account, confirm with the account holder that they are authorised before giving any account details (template `mensagem_branco` if the holder's window is closed).
+
+## Identify the customer's fleet (never ask the customer first)
+
+The fleet is already on the contact: **HubSpot** (contact › company) and the Wati contact's `company_name` attribute, which is synced from HubSpot. Look it up with `node tools/contact.mjs <phone>` (Wati) or the HubSpot contact search by phone, then `procurar_empresa` with that company name. `procurar_empresa` searches companies only, so a person's name returns nothing. Ask the customer "Qual é a frota?" only when neither HubSpot nor Wati has a company for that number (confirmed by Vasco, 28 Dec 2026).
