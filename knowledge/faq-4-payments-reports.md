@@ -198,6 +198,10 @@ Yes: create an instalment of type **"Bónus"** in the Mapa de Parcelamentos. **B
 **Answer:** "Dá para fazer no Mapa de Parcelamentos: crie um parcelamento do tipo "Bónus" (é o único tipo que soma ao motorista em vez de descontar) e escreva nas notas que é devolução de IVA."
 **Does a Bónus count towards the driver's recibos verdes?** Yes, and today there is no way to avoid it (e.g. for a devolução de IVA). Not something we can change right now (confirmed by Vasco, 7 Dec 2026).
 
+### "Pus o parcelamento (ex.: seguro) mas não aparece no relatório desta semana"
+The installment's week in the Mapa de Parcelamentos must be the **week being paid** (the week shown on the report, e.g. "Semana 21/12" is the one paid on Monday 28/12). An installment set on the column of the next Monday (e.g. 28/12) is only charged in **next week's** report. Fix: move the installment to the week being paid (confirmed by Vasco, 28 Dec 2026).
+**Answer:** "O parcelamento ficou na semana seguinte, por isso só seria cobrado no próximo relatório. Estamos a pagar a semana de 21/12: a prestação tem de estar nessa semana no Mapa de Parcelamentos."
+
 ### "Como faço parcelamentos?"
 **Answer:** "Para perceber como funciona o Mapa de Parcelamentos: https://www.loom.com/share/54f4510e203940308d50368ef019b3c8 — e para editar manualmente: https://www.loom.com/share/08d3bd480b18479aaff6d926928f0d7d"
 
