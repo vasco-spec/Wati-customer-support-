@@ -29,6 +29,10 @@ Check in which week it was charged (Mapa de Cauções / Dívidas shows the week)
 **Relatórios > 3 pontinhos > Editar relatório**: choose which lines the report shows (confirmed by Vasco, 21 Dec 2026).
 **Answer:** "Para escolher as linhas que aparecem no relatório (por exemplo gorjetas, portagens ou campanhas): vá a Relatórios > 3 pontinhos > Editar relatório."
 
+### "Antes aparecia o valor bruto Uber/Bolt no relatório e deixou de aparecer" / a line disappeared from the report
+The fleet most likely changed which lines the report shows. Point to **Relatórios > 3 pontinhos > Editar relatório** and send the report-editing video (confirmed by Vasco, 29 Dec 2026).
+**Answer:** "As linhas que aparecem no relatório, incluindo o valor bruto da Uber e da Bolt, são escolhidas em Relatórios > 3 pontinhos > Editar relatório. É provável que essas linhas tenham sido desmarcadas. Este vídeo mostra como editar os relatórios: https://www.loom.com/share/c8eb9feebf644eddab235c474b4a29cc"
+
 ### "Como insiro o logo da empresa nos relatórios?"
 **Configurações > Relatórios** has a logo upload. Also send the report-editing video (confirmed by Vasco, 21 Dec 2026).
 **Answer:** "Pode inserir o logo em Configurações > Relatórios, onde tem a opção para carregar o logo. Este vídeo mostra como editar os relatórios: https://www.loom.com/share/c8eb9feebf644eddab235c474b4a29cc"
