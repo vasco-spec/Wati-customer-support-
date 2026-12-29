@@ -369,3 +369,9 @@ Tell the customer how many were accepted and how many rejected, with the amounts
 
 ### "O que é 'Múltiplos períodos' nos cartões de abastecimento?"
 **Answer:** "\"Múltiplos períodos\" aparece quando há cobranças de períodos anteriores." If it's a specific platform (e.g. Prio), add that it has some values from previous weeks. (Confirmed by Vasco, 28 Dec 2026.)
+
+### "Existe uma lista com os nomes dos motoristas e a comissão de cada um (PDF/Excel)?"
+
+Yes. In **Calcular Pagamentos**, on a week that has already been calculated, click the **3 dots** ("Mais opções da semana") and choose **"Exportar para Excel"**. The file has one row per driver, with the commission (confirmed by Vasco, 29 Dec 2026).
+
+> Sim. Em Calcular Pagamentos, numa semana já calculada, clique nos 3 pontinhos ("Mais opções da semana") e escolha "Exportar para Excel". O ficheiro tem uma linha por motorista, com a comissão.
