@@ -119,7 +119,7 @@ How we work day to day: follow-ups, Slack escalation format, quiet hours, tone. 
 
 - Monday 08:00–21:00 (Lisbon): check every **3 minutes**, including the checks for active chats and open Slack pings (confirmed by Vasco, 28 Dec 2026).
 - Tuesday 08:00–13:00 (Lisbon): check every 5 minutes.
-- Other weekdays: every 30 minutes from 08:00 to midnight, plus one check at 05:00 and one at 07:00.
+- Other weekdays: every **10 minutes** from 08:00 to midnight, plus one check at 05:00 and one at 07:00 (confirmed by Vasco, 30 Dec 2026; was every 30 minutes).
 - Weekends: every hour.
 - While a conversation is active, keep an eye on it more often until it goes quiet.
 - **While a Slack ping is waiting for an answer** (a customer asked, we sent a holding reply and pinged #cs or #pedidos-contabilidade), check every 5 minutes (3 on Mondays) from 08:00 to 21:00, whatever the day, so the answer reaches the customer quickly. Go back to the normal schedule once every open ping is answered (Vasco, 2026-12-09).
