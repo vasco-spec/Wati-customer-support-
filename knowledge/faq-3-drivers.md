@@ -81,7 +81,7 @@ APTAD = Associação Portuguesa de Transportadores em Automóveis Descaracteriza
 
 ### "Os motoristas foram desativados com a nova lei TVDE porque a viatura está em nome de outra pessoa (ex.: a esposa). Dá para registar viaturas em nome de terceiros?"
 What has worked is registering a **right of use (direito de usufruto)** of the vehicle in the driver's name (confirmed by Vasco, 30 Dec 2026). This is a legal/registration matter outside the GalgoSheets app; don't promise the platforms will accept it.
-**Answer:** "O que vemos que tem funcionado é registar o direito de usufruto da viatura em nome do condutor."
+**Answer:** "O que vemos que tem funcionado é registar o direito de usufruto da viatura em nome do condutor. Isso faz-se na Conservatória do Registo Automóvel ou na Loja do Cidadão."
 
 ### "O motorista tem uma viatura da própria empresa dele (proprietária) e o aluguer não entra no relatório"
 If the driver's own company (set as the vehicle owner) pays the fleet a slot, fill in the **Slot** value to charge that company, instead of Aluguer (confirmed by Vasco, 7 Dec 2026).
