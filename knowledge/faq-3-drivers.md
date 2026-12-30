@@ -80,8 +80,9 @@ APTAD = Associação Portuguesa de Transportadores em Automóveis Descaracteriza
 **Answer:** "A APTAD é a associação que representa os operadores TVDE em Portugal (acompanha a nova lei TVDE, reúne com AMT, IMT e ACT e defende os operadores junto das plataformas). A GalgoSheets é parceira da APTAD, e o email foi para a dar a conhecer. A inscrição e a quota são feitas diretamente com a APTAD, não com a GalgoSheets. A adesão é opcional e não muda nada na sua conta GalgoSheets."
 
 ### "Os motoristas foram desativados com a nova lei TVDE porque a viatura está em nome de outra pessoa (ex.: a esposa). Dá para registar viaturas em nome de terceiros?"
-What has worked is registering a **right of use (direito de usufruto)** of the vehicle in the driver's name (confirmed by Vasco, 30 Dec 2026). This is a legal/registration matter outside the GalgoSheets app; don't promise the platforms will accept it.
+What has worked is registering a **right of use (direito de usufruto)** of the vehicle in the driver's name (confirmed by Vasco, 30 Dec 2026). This is a legal/registration matter outside the GalgoSheets app.
 **Answer:** "O que vemos que tem funcionado é registar o direito de usufruto da viatura em nome do condutor. Isso faz-se na Conservatória do Registo Automóvel ou na Loja do Cidadão."
+**Follow-up "Depois do registo do usufruto, já posso registar a viatura nas plataformas?":** yes (confirmed by Vasco, 30 Dec 2026). **Answer:** "Sim, depois de registar o direito de usufruto em nome do condutor já é possível registar a viatura nas plataformas."
 
 ### "O motorista tem uma viatura da própria empresa dele (proprietária) e o aluguer não entra no relatório"
 If the driver's own company (set as the vehicle owner) pays the fleet a slot, fill in the **Slot** value to charge that company, instead of Aluguer (confirmed by Vasco, 7 Dec 2026).
