@@ -79,6 +79,10 @@ Vasco's version (7 Dec 2026): if they want, the fleet can log in to each driver'
 APTAD = Associação Portuguesa de Transportadores em Automóveis Descaracterizados, the association of TVDE operators (100+ companies, ~15% of the market, member of CCP). GalgoSheets is a partner; the Nov 2026 email "A sua frota tem voz? Conheça a APTAD" introduced it, with the sign-up link https://inscricao.aptad.pt/. Membership and the fee are paid **directly to APTAD**, are optional and don't change the GalgoSheets account. Associates get "condições exclusivas junto de parceiros como a GalgoSheets": **don't promise any specific discount**; if asked what they are, ask Vasco.
 **Answer:** "A APTAD é a associação que representa os operadores TVDE em Portugal (acompanha a nova lei TVDE, reúne com AMT, IMT e ACT e defende os operadores junto das plataformas). A GalgoSheets é parceira da APTAD, e o email foi para a dar a conhecer. A inscrição e a quota são feitas diretamente com a APTAD, não com a GalgoSheets. A adesão é opcional e não muda nada na sua conta GalgoSheets."
 
+### "Os motoristas foram desativados com a nova lei TVDE porque a viatura está em nome de outra pessoa (ex.: a esposa). Dá para registar viaturas em nome de terceiros?"
+What has worked is registering a **right of use (direito de usufruto)** of the vehicle in the driver's name (confirmed by Vasco, 30 Dec 2026). This is a legal/registration matter outside the GalgoSheets app; don't promise the platforms will accept it.
+**Answer:** "O que vemos que tem funcionado é registar o direito de usufruto da viatura em nome do condutor."
+
 ### "O motorista tem uma viatura da própria empresa dele (proprietária) e o aluguer não entra no relatório"
 If the driver's own company (set as the vehicle owner) pays the fleet a slot, fill in the **Slot** value to charge that company, instead of Aluguer (confirmed by Vasco, 7 Dec 2026).
 **Answer:** "Se é a empresa [nome] que lhe paga uma slot, tem de preencher o valor de slot que quer cobrar à empresa (na coluna Slot do Cálculo), em vez do aluguer."
