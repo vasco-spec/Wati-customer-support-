@@ -43,6 +43,7 @@ GalgoSheets doesn't rent vehicles, but we can point them to a rental company we 
 **New approach (confirmed by Vasco, 22 Dec 2026; replaces the old "create an account + Publicar anúncio + meeting" answer):** acknowledge it, thank them, and ask for their **email** and the **vehicle details**. Customer or lead, same answer. Reply in their language, no prices from us.
 **Answer:** "Obrigado pelo interesse em anunciar as suas viaturas na GalgoSheets. Para tratarmos do anúncio, pode enviar-nos o seu email e os dados da viatura: marca e modelo, ano, combustível, zona e valor por semana?"
 When they reply, ask Slack Threads to **post it on #vehicle-marketplace** (fleet name, contact, email and vehicle details). We never post on Slack directly: "post" = Slack Threads posts. Then tell the fleet: "Obrigado. Já temos tudo, vamos tratar do anúncio." (don't give a publication date).
+**Not a GalgoSheets client** (no company in the GalgoSheets MCP `procurar_empresa` / not a customer in HubSpot): also ask Slack Threads to **ping Milton on #sales** (`C07USTM9LM8`), one message per lead, with the fleet name and what they want to announce: it is a sales lead (confirmed by Vasco, 31 Dec 2026). Same customer answer as above.
 The pre-filled message "Olá! Quero anunciar viaturas da minha frota na página pública da GalgoSheets." comes from the button on viaturas.galgosheets.com. It is a real request: always answer it (confirmed by Vasco, 15 Dec 2026).
 
 ### "Onde vejo os motoristas que me contactaram pelo site?" (Anúncios de Viaturas)
